@@ -1,0 +1,2063 @@
+[
+  {
+    "id": 1,
+    "title": "Epithelial tissue",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Epithelial tissue forms the outer layer of body surfaces and lines internal cavities and organs. It is categorized by cell shape (squamous, cuboidal, columnar) and layer arrangement (simple, stratified, pseudostratified). Epithelia serve various functions including protection, absorption, secretion, and filtration. They are avascular but supported by an underlying basement membrane, which separates them from connective tissue. Specialized junctions like tight junctions, desmosomes, and gap junctions enable cells to function cohesively.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Cell layers, nuclear shape and position, and the boundary with connective tissue."
+      },
+      {
+        "id": "pas",
+        "shows": "The basement membrane under every epithelium, plus brush borders and goblet-cell mucin."
+      },
+      {
+        "id": "ihc",
+        "shows": "Cytokeratins identify cells as epithelial."
+      },
+      {
+        "id": "silver",
+        "shows": "Cell outlines in surface views of squamous epithelium."
+      }
+    ],
+    "image": "https://media-us.amboss.com/media/thumbs/big_57062186d95c8.jpg",
+    "credit": {
+      "source": "media-us.amboss.com",
+      "url": "https://media-us.amboss.com/media/thumbs/big_57062186d95c8.jpg"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Connective tissue",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Connective tissue supports, binds, and protects other tissues and organs, with types including loose, dense, cartilage, bone, blood, and adipose. It consists of cells (fibroblasts, macrophages) embedded in an extracellular matrix of fibers (collagen, elastin) and ground substance. Loose connective tissue fills spaces between organs, while dense connective tissue provides tensile strength (e.g., tendons, ligaments). Connective tissue is highly diverse, playing roles in structural support, transport, and energy storage.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Fibroblast nuclei and pink collagen; elastic fibres are barely visible."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Collagen blue/green, clearly separated from cells."
+      },
+      {
+        "id": "elastic",
+        "shows": "Thin, branching elastic fibres in black."
+      },
+      {
+        "id": "toluidine",
+        "shows": "Mast cell granules turn purple-red (metachromasia)."
+      },
+      {
+        "id": "silver",
+        "shows": "Fine reticular fibres in black."
+      }
+    ],
+    "image": "https://images.fineartamerica.com/images-medium-large-5/3-areolar-connective-tissue-lm-science-stock-photography.jpg",
+    "credit": {
+      "source": "images.fineartamerica.com",
+      "url": "https://images.fineartamerica.com/images-medium-large-5/3-areolar-connective-tissue-lm-science-stock-photography.jpg"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Muscle tissue",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Muscle tissue is specialized for contraction and is classified into three types: skeletal, cardiac, and smooth. Skeletal muscle is striated, multinucleated, and voluntary, allowing body movement. Cardiac muscle is also striated but contains intercalated discs for synchronized contractions in the heart. Smooth muscle is non-striated, found in hollow organs, and controls involuntary movements like peristalsis. Each type of muscle tissue is rich in actin and myosin filaments, which enable contraction.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Smooth muscle: spindle cells with central, cigar-shaped nuclei and no striations."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Muscle red against blue collagen, ideal for gut and vessel walls."
+      },
+      {
+        "id": "ironhem",
+        "shows": "Striations of skeletal and cardiac muscle."
+      },
+      {
+        "id": "ihc",
+        "shows": "Desmin and smooth-muscle actin."
+      }
+    ],
+    "image": "https://www.pathologyoutlines.com/imgau/softtissuesmoothmuscleAli03.jpg",
+    "credit": {
+      "source": "pathologyoutlines.com",
+      "url": "https://www.pathologyoutlines.com/imgau/softtissuesmoothmuscleAli03.jpg"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Nervous tissue",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Nervous tissue consists of neurons and glial cells, specialized for communication and signal transmission. Neurons have a cell body, dendrites that receive signals, and an axon that transmits impulses. Glial cells, such as astrocytes, oligodendrocytes, and Schwann cells, provide structural and metabolic support to neurons. Nervous tissue forms the brain, spinal cord, and peripheral nerves, enabling complex processes like sensation, thought, and motor control. Synapses, where neurons connect, allow for the propagation of electrical and chemical signals.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Neuron cell bodies with large nuclei and nucleoli in pink neuropil."
+      },
+      {
+        "id": "nissl",
+        "shows": "Nissl bodies in the soma and dendrites, absent from the axon hillock."
+      },
+      {
+        "id": "golgi",
+        "shows": "The full silhouette of individual neurons."
+      },
+      {
+        "id": "luxol",
+        "shows": "Myelinated fibres in blue."
+      },
+      {
+        "id": "ihc",
+        "shows": "GFAP for astrocytes, neurofilament for axons."
+      }
+    ],
+    "image": "https://eugraph.com/histology/nervous/nervimag/crdsm400.jpg",
+    "credit": {
+      "source": "eugraph.com",
+      "url": "https://eugraph.com/histology/nervous/nervimag/crdsm400.jpg"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Bone",
+    "system": "Skeletal",
+    "year": 1,
+    "description": "Bone is a mineralized connective tissue that provides structural support and protection. It consists of osteocytes (bone cells) within lacunae, organized into concentric layers called lamellae around central Haversian canals. Osteoblasts build bone matrix, while osteoclasts resorb it, enabling bone remodeling. Compact bone is dense and forms the outer layer, while spongy bone, with trabeculae, is lighter and found at the ends of long bones. The bone matrix, rich in calcium phosphate, gives bone its strength and rigidity.",
+    "imageStain": "phase",
+    "imageNote": "Unstained ground section of compact bone (no dye; the bone is ground thin enough to see through).",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Decalcified bone: pink lamellae, osteocyte nuclei in lacunae, Haversian canals."
+      },
+      {
+        "id": "phase",
+        "shows": "This image: an unstained ground section showing osteons, lacunae and canaliculi."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Masson–Goldner separates mineralised bone (green) from osteoid (red)."
+      },
+      {
+        "id": "vonkossa",
+        "shows": "Mineralised bone in black."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Compact_bone_histology_2014.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Compact_bone_histology_2014.jpg"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Cartilage",
+    "system": "Skeletal",
+    "year": 1,
+    "description": "Cartilage is a flexible connective tissue that provides support and cushioning in joints, respiratory structures, and between bones. It is avascular and contains chondrocytes housed in lacunae within a matrix of collagen and elastin fibers, which give it resilience and flexibility. There are three types: hyaline (found in joints and trachea), elastic (in the ear and epiglottis), and fibrocartilage (in intervertebral discs). Cartilage's resilience allows it to withstand compression while maintaining structure.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Chondrocytes in lacunae, isogenous groups and a pale blue-purple territorial matrix."
+      },
+      {
+        "id": "toluidine",
+        "shows": "Matrix proteoglycans stain metachromatically."
+      },
+      {
+        "id": "safranin",
+        "shows": "Proteoglycan-rich matrix turns orange-red."
+      },
+      {
+        "id": "pas",
+        "shows": "The matrix is PAS positive."
+      },
+      {
+        "id": "alcian",
+        "shows": "Glycosaminoglycans of the matrix in blue."
+      }
+    ],
+    "image": "https://brightspotcdn.byu.edu/7d/23/21ff7e63475482a13d7a86cf3503/hyaline-cartilage-20x.jpg",
+    "credit": {
+      "source": "brightspotcdn.byu.edu",
+      "url": "https://brightspotcdn.byu.edu/7d/23/21ff7e63475482a13d7a86cf3503/hyaline-cartilage-20x.jpg"
+    }
+  },
+  {
+    "id": 7,
+    "title": "Adipose tissue",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Adipose tissue, or fat tissue, is a type of connective tissue that stores energy, provides insulation, and protects organs. It consists mainly of adipocytes, large cells filled with lipid droplets, which push the nucleus to the cell's periphery. White adipose tissue stores energy and insulates, while brown adipose tissue, rich in mitochondria, generates heat. Adipose tissue is found subcutaneously and around organs, serving both metabolic and structural roles in the body.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Signet-ring cells with a large empty vacuole and a flattened peripheral nucleus."
+      },
+      {
+        "id": "sudan",
+        "shows": "On frozen sections the lipid droplets turn red (Oil Red O)."
+      },
+      {
+        "id": "silver",
+        "shows": "Reticular fibres around each adipocyte."
+      }
+    ],
+    "image": "https://qph.cf2.quoracdn.net/main-qimg-8c5533c4f4f54a1a689df9cd3cc8c410-lq",
+    "credit": {
+      "source": "qph.cf2.quoracdn.net",
+      "url": "https://qph.cf2.quoracdn.net/main-qimg-8c5533c4f4f54a1a689df9cd3cc8c410-lq"
+    }
+  },
+  {
+    "id": 8,
+    "title": "Skin",
+    "system": "Integumentary",
+    "year": 2,
+    "description": "The skin consists of three main layers: the epidermis, dermis, and hypodermis. The epidermis is a keratinized stratified squamous epithelium, providing a protective barrier. Below it, the dermis contains dense connective tissue, blood vessels, nerve endings, and skin appendages such as sweat glands and hair follicles. The hypodermis, primarily adipose tissue, provides insulation and attaches the skin to underlying structures. Melanocytes within the epidermis produce melanin, contributing to skin pigmentation and UV protection.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Epidermal layers, dermal papillae, hair follicles and glands."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Dermal collagen blue, keratin and muscle red."
+      },
+      {
+        "id": "elastic",
+        "shows": "Elastic fibres of the dermis (reduced in sun-damaged skin)."
+      },
+      {
+        "id": "pas",
+        "shows": "Basement membrane at the dermo-epidermal junction."
+      },
+      {
+        "id": "ihc",
+        "shows": "S-100/Melan-A for melanocytes, CD1a for Langerhans cells."
+      }
+    ],
+    "image": "https://s3.us-east-2.amazonaws.com/yalehistology/skin/skin_layers.jpg",
+    "credit": {
+      "source": "s3.us-east-2.amazonaws.com",
+      "url": "https://s3.us-east-2.amazonaws.com/yalehistology/skin/skin_layers.jpg"
+    }
+  },
+  {
+    "id": 9,
+    "title": "Eye",
+    "system": "Sensory",
+    "year": 2,
+    "description": "The eye is composed of multiple layers, including the outer fibrous layer (cornea and sclera), the vascular layer (choroid, ciliary body, iris), and the inner sensory layer (retina). The cornea, a transparent layer, focuses light onto the retina and is composed of stratified epithelium and a thick stroma. The retina contains photoreceptor cells, ganglion cells, and a pigmented layer, converting light into neural signals. The lens, a biconvex structure, adjusts to focus light at various distances. The vitreous and aqueous humor provide structural support and nutrient transport.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Layers of the cornea, sclera, uvea and retina."
+      },
+      {
+        "id": "pas",
+        "shows": "Descemet's membrane and the lens capsule (thick basement membranes)."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Collagen of the cornea and sclera."
+      }
+    ],
+    "image": "https://digitalhistology.org/wp-content/uploads/h5p/content/29/images/file-5b43a8a5368e8.jpg",
+    "credit": {
+      "source": "digitalhistology.org",
+      "url": "https://digitalhistology.org/wp-content/uploads/h5p/content/29/images/file-5b43a8a5368e8.jpg"
+    }
+  },
+  {
+    "id": 10,
+    "title": "Retina",
+    "system": "Sensory",
+    "year": 2,
+    "description": "The retina is a multilayered sensory tissue that lines the back of the eye and is responsible for light detection and image formation. It contains photoreceptor cells (rods for low light and cones for color vision) in the outermost layer. The middle layers consist of bipolar, horizontal, and amacrine cells, which process and integrate visual information. Ganglion cells in the innermost layer send signals to the brain through the optic nerve. The retina also has supporting cells, like Müller cells, that help maintain structural and functional integrity.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "The ten retinal layers: alternating nuclear and plexiform layers."
+      },
+      {
+        "id": "nissl",
+        "shows": "Nuclear layers and ganglion cells."
+      },
+      {
+        "id": "ihc",
+        "shows": "Rhodopsin in rods, opsins in cones, GFAP in Müller cells."
+      }
+    ],
+    "image": "https://medcell.org/histology/sensory_systems_lab/images/retina.jpg",
+    "credit": {
+      "source": "medcell.org",
+      "url": "https://medcell.org/histology/sensory_systems_lab/images/retina.jpg"
+    }
+  },
+  {
+    "id": 11,
+    "title": "Kidneys",
+    "system": "Urinary",
+    "year": 2,
+    "description": "Kidneys are made up of functional units called nephrons, each containing a glomerulus and renal tubules. The glomerulus is a network of capillaries surrounded by Bowman's capsule, where blood filtration begins. The renal tubules are lined with cuboidal epithelium, responsible for reabsorbing water and ions back into the blood. Collecting ducts merge to form the renal pelvis, transporting urine to the ureter. The kidneys are surrounded by a fibrous capsule and have a highly organized cortex and medulla structure.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Glomeruli, proximal tubules (pink, brush border) and distal tubules."
+      },
+      {
+        "id": "pas",
+        "shows": "Glomerular and tubular basement membranes and the PCT brush border."
+      },
+      {
+        "id": "silver",
+        "shows": "Jones silver stain outlines glomerular basement membranes."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Interstitial collagen and fibrosis."
+      },
+      {
+        "id": "congo",
+        "shows": "Amyloid in glomeruli (pathology)."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Histology-kidney.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Histology-kidney.jpg"
+    }
+  },
+  {
+    "id": 12,
+    "title": "Liver",
+    "system": "Digestive",
+    "year": 2,
+    "description": "The liver is organized into hexagonal lobules with a central vein at the core. Hepatocytes, the liver's main cells, are arranged in plates radiating from the central vein and are involved in metabolic processes like detoxification and protein synthesis. Blood flows through sinusoids, specialized capillaries lined by endothelial cells and Kupffer cells (resident macrophages) that remove pathogens and debris. The portal triad, containing a branch of the hepatic artery, portal vein, and bile duct, is located at each lobule corner. Bile produced by hepatocytes flows into bile ducts, aiding in digestion.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Hepatocyte plates, sinusoids, central veins and portal triads."
+      },
+      {
+        "id": "pas",
+        "shows": "Glycogen in hepatocytes; disappears with diastase."
+      },
+      {
+        "id": "silver",
+        "shows": "Reticulin framework of the hepatic plates."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Portal tract collagen and fibrosis in cirrhosis."
+      },
+      {
+        "id": "prussian",
+        "shows": "Iron in hepatocytes and Kupffer cells."
+      },
+      {
+        "id": "sudan",
+        "shows": "Fat droplets in fatty liver (frozen sections)."
+      }
+    ],
+    "image": "https://www.aasld.org/sites/default/files/styles/lfn_article_image/public/lfn_migrated/wp-content/uploads/2020/06/Figure6.png?itok=TH6b2Xwa",
+    "credit": {
+      "source": "aasld.org",
+      "url": "https://www.aasld.org/sites/default/files/styles/lfn_article_image/public/lfn_migrated/wp-content/uploads/2020/06/Figure6.png?itok=TH6b2Xwa"
+    }
+  },
+  {
+    "id": 13,
+    "title": "Stomach",
+    "system": "Digestive",
+    "year": 2,
+    "description": "The stomach wall is lined by a mucosa with simple columnar epithelium, containing gastric pits and glands. These glands have various cell types: parietal cells that secrete hydrochloric acid, chief cells that produce pepsinogen, and mucous cells for protective mucus. The submucosa supports the mucosa and contains blood vessels and nerves. The muscularis externa, with three muscle layers (longitudinal, circular, and oblique), helps in the churning of food. The outer serosa is a connective tissue layer that attaches the stomach to surrounding structures.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Pink parietal cells and basophilic chief cells in the gastric glands."
+      },
+      {
+        "id": "pas",
+        "shows": "Neutral mucin of the surface mucous cells (magenta)."
+      },
+      {
+        "id": "alcian",
+        "shows": "Normal gastric mucin is Alcian blue negative, so blue goblet cells mean intestinal metaplasia."
+      },
+      {
+        "id": "ihc",
+        "shows": "Gastrin in G cells."
+      }
+    ],
+    "image": "https://medcell.org/histology/gi_tract_lab/images/stomach_pylorus.jpg",
+    "credit": {
+      "source": "medcell.org",
+      "url": "https://medcell.org/histology/gi_tract_lab/images/stomach_pylorus.jpg"
+    }
+  },
+  {
+    "id": 14,
+    "title": "Small intestine",
+    "system": "Digestive",
+    "year": 2,
+    "description": "The small intestine has three main regions: duodenum, jejunum, and ileum, each with unique structures to enhance nutrient absorption. The mucosa is lined with simple columnar epithelium, featuring villi and microvilli to increase surface area for absorption. Crypts of Lieberkühn are found between villi and house stem cells and enterocytes. The muscularis externa consists of two layers of smooth muscle that aid in peristalsis, while the serosa provides an outer protective layer. Peyer's patches in the ileum are lymphoid nodules that support immune function.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Villi, crypts, goblet cells and lamina propria."
+      },
+      {
+        "id": "pas",
+        "shows": "Goblet-cell mucin and the brush border (glycocalyx)."
+      },
+      {
+        "id": "alcian",
+        "shows": "Acidic mucin in goblet cells."
+      },
+      {
+        "id": "ihc",
+        "shows": "Chromogranin for enteroendocrine cells."
+      }
+    ],
+    "image": "https://www.pathologyoutlines.com/imgau/smallbowelnormalhistologyMicroOjukwu2.jpg",
+    "credit": {
+      "source": "pathologyoutlines.com",
+      "url": "https://www.pathologyoutlines.com/imgau/smallbowelnormalhistologyMicroOjukwu2.jpg"
+    }
+  },
+  {
+    "id": 15,
+    "title": "Large intestine",
+    "system": "Digestive",
+    "year": 2,
+    "description": "The large intestine absorbs water and salts, transforming liquid chyme into feces. Its mucosa is lined with simple columnar epithelium, with numerous goblet cells that secrete mucus for lubrication. There are no villi, but the mucosa forms deep crypts of Lieberkühn, which house cells involved in absorption and immune defense. The muscularis externa has three distinct bands of smooth muscle called taeniae coli, which help in moving the contents. The serosa surrounds the outer surface, contributing to its structure.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Straight crypts packed with goblet cells; no villi."
+      },
+      {
+        "id": "alcian",
+        "shows": "Abundant acidic (sialo- and sulpho-) mucins."
+      },
+      {
+        "id": "pas",
+        "shows": "Goblet cells in magenta."
+      },
+      {
+        "id": "trichrome",
+        "shows": "The muscularis mucosae and externa against collagen."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Colon.40X.H%26E._IMG_1598.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Colon.40X.H%26E._IMG_1598.jpg"
+    }
+  },
+  {
+    "id": 16,
+    "title": "Esophagus",
+    "system": "Digestive",
+    "year": 2,
+    "description": "The esophagus is a muscular tube that connects the pharynx to the stomach and functions in the transport of food. Its mucosa is lined with non-keratinized stratified squamous epithelium, which provides protection against abrasion. Beneath the epithelium, the submucosa contains mucus-secreting glands to lubricate the passage of food. The muscularis externa consists of both skeletal and smooth muscle, allowing voluntary and involuntary control over swallowing. The outer adventitia anchors the esophagus to surrounding tissues.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Stratified squamous non-keratinised epithelium, submucosal glands and muscularis."
+      },
+      {
+        "id": "pas",
+        "shows": "Glycogen in the squamous cells; mucous glands."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Skeletal versus smooth muscle against collagen."
+      }
+    ],
+    "image": "https://medcell.org/histology/gi_tract_lab/images/esophagus.jpg",
+    "credit": {
+      "source": "medcell.org",
+      "url": "https://medcell.org/histology/gi_tract_lab/images/esophagus.jpg"
+    }
+  },
+  {
+    "id": 17,
+    "title": "Tongue",
+    "system": "Digestive",
+    "year": 2,
+    "description": "The tongue is composed of skeletal muscle covered by a mucous membrane. Its dorsal surface has a variety of papillae (filiform, fungiform, circumvallate), each housing taste buds for gustatory sensation. The epithelium of the tongue is stratified squamous, with keratinization present in some areas for protection. The muscles within the tongue are organized in different planes, enabling precise movement for speech and swallowing. The ventral surface is smooth and contains a thin layer of non-keratinized epithelium.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Papillae, taste buds in the epithelium of circumvallate papillae, serous (von Ebner's) glands and skeletal muscle, as here."
+      },
+      {
+        "id": "ironhem",
+        "shows": "Cross-striations of the lingual muscle."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Muscle bundles separated by connective tissue."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Circuvallate_papilla.JPG?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Wikimedia Commons user (author's own picture)",
+      "url": "https://commons.wikimedia.org/wiki/File:Circuvallate_papilla.JPG"
+    }
+  },
+  {
+    "id": 18,
+    "title": "Blood",
+    "system": "Blood & immune",
+    "year": 1,
+    "description": "Blood is a specialized connective tissue composed of plasma (the liquid matrix) and formed elements: erythrocytes, leukocytes, and platelets. Erythrocytes (red blood cells) are responsible for oxygen transport via hemoglobin. Leukocytes (white blood cells) provide immune defense and are categorized into granulocytes and agranulocytes. Platelets, or thrombocytes, play a crucial role in blood clotting. Blood circulates throughout the body, delivering oxygen and nutrients while removing waste.",
+    "imageStain": "romanowsky",
+    "stains": [
+      {
+        "id": "romanowsky",
+        "shows": "The standard for smears, as here: red cells, platelets and each leukocyte type."
+      },
+      {
+        "id": "prussian",
+        "shows": "Iron granules in siderocytes."
+      },
+      {
+        "id": "phase",
+        "shows": "Living or unstained red cells."
+      }
+    ],
+    "image": "https://www.shutterstock.com/image-photo/red-blood-cell-smear-on-600nw-1421837909.jpg",
+    "credit": {
+      "source": "shutterstock.com",
+      "url": "https://www.shutterstock.com/image-photo/red-blood-cell-smear-on-600nw-1421837909.jpg"
+    }
+  },
+  {
+    "id": 19,
+    "title": "Red bone marrow",
+    "system": "Blood & immune",
+    "year": 1,
+    "description": "Found within the cavities of spongy bone, red bone marrow is responsible for producing blood cells. It contains hematopoietic stem cells, which give rise to erythrocytes, leukocytes, and platelets. The stroma consists of a network of reticular cells and fibers that support the developing blood cells. Blood sinusoids allow mature cells to enter circulation. Bone marrow is highly vascularized, enabling efficient transport of nutrients and waste products.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Haematopoietic cells, megakaryocytes and fat cells between bone trabeculae."
+      },
+      {
+        "id": "romanowsky",
+        "shows": "Marrow aspirate smears to count cell lineages."
+      },
+      {
+        "id": "prussian",
+        "shows": "Iron stores in macrophages."
+      },
+      {
+        "id": "silver",
+        "shows": "Reticulin network (increased in myelofibrosis)."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Trilineage_hematopoiesis,_annotated.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Trilineage_hematopoiesis,_annotated.jpg"
+    }
+  },
+  {
+    "id": 20,
+    "title": "Thymus",
+    "system": "Blood & immune",
+    "year": 2,
+    "description": "The thymus is divided into lobules, each with a cortex and medulla. The cortex contains immature T cells (thymocytes) that undergo selection processes, surrounded by epithelial cells and macrophages. The medulla houses mature T cells and has structures called Hassall's corpuscles, composed of concentric layers of epithelial cells. The thymus is essential for T cell maturation and immune function, particularly in early life. The organ is encapsulated by connective tissue, which extends into septa dividing the lobules.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Dark cortex, pale medulla and Hassall's corpuscles."
+      },
+      {
+        "id": "ihc",
+        "shows": "Cytokeratin in epithelial reticular cells, CD3 in thymocytes."
+      }
+    ],
+    "image": "https://medcell.org/histology/immune_system_lab/images/thymus_lobule.jpg",
+    "credit": {
+      "source": "medcell.org",
+      "url": "https://medcell.org/histology/immune_system_lab/images/thymus_lobule.jpg"
+    }
+  },
+  {
+    "id": 21,
+    "title": "Spleen",
+    "system": "Blood & immune",
+    "year": 2,
+    "description": "The spleen is surrounded by a connective tissue capsule that extends trabeculae into the organ. It has two main areas: red pulp, which filters old or damaged red blood cells, and white pulp, which contains lymphocytes and supports immune responses. The red pulp consists of splenic cords and sinusoids, where blood flows slowly, allowing macrophages to remove debris. The white pulp surrounds central arteries and resembles lymphoid tissue, with B and T cells organized in follicles and periarteriolar lymphoid sheaths. The spleen also stores platelets and serves as a blood reservoir.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "White pulp around central arterioles and red pulp with sinusoids."
+      },
+      {
+        "id": "silver",
+        "shows": "Reticular stroma and ring fibres around sinusoids."
+      },
+      {
+        "id": "prussian",
+        "shows": "Haemosiderin in red pulp macrophages."
+      },
+      {
+        "id": "ihc",
+        "shows": "CD3 (T cells, PALS) versus CD20 (B cells, follicles)."
+      }
+    ],
+    "image": "https://medcell.org/histology/immune_system_lab/images/spleen.jpg",
+    "credit": {
+      "source": "medcell.org",
+      "url": "https://medcell.org/histology/immune_system_lab/images/spleen.jpg"
+    }
+  },
+  {
+    "id": 22,
+    "title": "Lymphoid nodule",
+    "system": "Blood & immune",
+    "year": 2,
+    "description": "Lymphoid nodules are unencapsulated clusters of lymphocytes found in mucosal tissues, particularly in the respiratory and digestive tracts. They contain predominantly B cells in germinal centers and T cells in surrounding areas. The nodules are involved in local immune responses by capturing and presenting antigens. Germinal centers in the nodules allow for the proliferation and differentiation of B cells. They are important components of MALT (mucosa-associated lymphoid tissue), such as Peyer's patches in the intestines.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Germinal centre with a dark mantle zone."
+      },
+      {
+        "id": "ihc",
+        "shows": "CD20 B cells and Ki-67 in proliferating centroblasts."
+      },
+      {
+        "id": "silver",
+        "shows": "Reticular meshwork."
+      }
+    ],
+    "image": "https://histologyblog.com/wp-content/uploads/2012/04/lno-annotated-lp.jpg?w=584",
+    "credit": {
+      "source": "histologyblog.com",
+      "url": "https://histologyblog.com/wp-content/uploads/2012/04/lno-annotated-lp.jpg?w=584"
+    }
+  },
+  {
+    "id": 23,
+    "title": "Lungs",
+    "system": "Respiratory",
+    "year": 2,
+    "description": "The lungs contain alveoli, which are tiny air sacs lined with simple squamous epithelium for gas exchange. The respiratory bronchioles lead to alveolar ducts and sacs, where oxygen and carbon dioxide are exchanged across the alveolar-capillary membrane. Type II alveolar cells produce surfactant, which reduces surface tension and prevents alveolar collapse. Larger airways are lined by ciliated pseudostratified epithelium and contain mucus-producing goblet cells. The lungs are supported by elastic and collagen fibers, enabling expansion and recoil.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Thin alveolar walls, type I and II pneumocytes and macrophages."
+      },
+      {
+        "id": "elastic",
+        "shows": "Elastic fibres in alveolar walls and vessels."
+      },
+      {
+        "id": "prussian",
+        "shows": "Haemosiderin-laden macrophages ('heart failure cells')."
+      },
+      {
+        "id": "pas",
+        "shows": "Surfactant-related material in type II cells."
+      }
+    ],
+    "image": "https://www.pathologyoutlines.com/imgau/lungnontumorhistologyhashimoto04.jpg",
+    "credit": {
+      "source": "pathologyoutlines.com",
+      "url": "https://www.pathologyoutlines.com/imgau/lungnontumorhistologyhashimoto04.jpg"
+    }
+  },
+  {
+    "id": 24,
+    "title": "Urinary bladder",
+    "system": "Urinary",
+    "year": 2,
+    "description": "The bladder wall is lined by transitional epithelium, which allows it to expand as it fills with urine. Beneath the epithelium lies a lamina propria with connective tissue, blood vessels, and nerves. The muscular layer, called the detrusor muscle, consists of smooth muscle arranged in multiple layers, which contracts to expel urine. The outer adventitia anchors the bladder to surrounding tissues, except on the superior surface, which has a serosa. The bladder's specialized structure allows for both storage and controlled release of urine.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Urothelium with umbrella cells and a thick muscular wall."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Detrusor muscle bundles separated by collagen."
+      },
+      {
+        "id": "pas",
+        "shows": "Glycocalyx of umbrella cells."
+      }
+    ],
+    "image": "https://www.pathologyoutlines.com/imgau/bladderhistologyParwani03.jpg",
+    "credit": {
+      "source": "pathologyoutlines.com",
+      "url": "https://www.pathologyoutlines.com/imgau/bladderhistologyParwani03.jpg"
+    }
+  },
+  {
+    "id": 25,
+    "title": "Heart",
+    "system": "Cardiovascular",
+    "year": 2,
+    "description": "The heart wall consists of three layers: endocardium, myocardium, and epicardium. The myocardium is composed of cardiac muscle cells (cardiomyocytes) with intercalated discs, which allow synchronized contractions. The endocardium is a thin layer of endothelial cells that lines the heart chambers, while the epicardium is a connective tissue layer containing fat, vessels, and nerves. Valves, also lined by endocardium, control blood flow between chambers and major vessels. Coronary arteries supply oxygenated blood to the myocardium.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Branching cardiac muscle cells with central nuclei."
+      },
+      {
+        "id": "ironhem",
+        "shows": "Intercalated discs and striations."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Collagen scars after myocardial infarction."
+      },
+      {
+        "id": "pas",
+        "shows": "Glycogen-rich Purkinje fibres."
+      }
+    ],
+    "image": "https://histology.siu.edu/ssb/images/NM018b.jpg",
+    "credit": {
+      "source": "histology.siu.edu",
+      "url": "https://histology.siu.edu/ssb/images/NM018b.jpg"
+    }
+  },
+  {
+    "id": 26,
+    "title": "Blood vessels",
+    "system": "Cardiovascular",
+    "year": 2,
+    "description": "Blood vessels have three layers: the innermost layer, the tunica intima, consists of endothelial cells that regulate blood flow and permeability. The middle layer, the tunica media, contains smooth muscle and elastic fibers, enabling vasoconstriction and vasodilation to regulate blood pressure. The outer layer, the tunica adventitia, is made of connective tissue that anchors the vessel to surrounding tissues. Arteries have thicker walls compared to veins to withstand higher pressure, while veins contain valves to prevent backflow. Capillaries are the smallest vessels and have a single layer of endothelial cells for efficient nutrient and gas exchange.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Three tunics: intima, media and adventitia."
+      },
+      {
+        "id": "elastic",
+        "shows": "Internal and external elastic laminae and aortic lamellae."
+      },
+      {
+        "id": "vangieson",
+        "shows": "Collagen red, smooth muscle yellow."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Smooth muscle red against blue collagen."
+      }
+    ],
+    "image": "https://cdn.lecturio.com/assets/Cross-section-of-artery-and-vein-1200x844.jpg",
+    "credit": {
+      "source": "cdn.lecturio.com",
+      "url": "https://cdn.lecturio.com/assets/Cross-section-of-artery-and-vein-1200x844.jpg"
+    }
+  },
+  {
+    "id": 27,
+    "title": "Spinal cord",
+    "system": "Nervous system",
+    "year": 2,
+    "description": "The spinal cord has an outer white matter containing myelinated axons and an inner gray matter composed of neuron cell bodies and glial cells. The gray matter is arranged in an H-shaped configuration, with dorsal (sensory) and ventral (motor) horns. The central canal runs through the spinal cord, filled with cerebrospinal fluid. Meninges, including the dura mater, arachnoid mater, and pia mater, surround the spinal cord for protection. The spinal cord conducts sensory and motor information between the body and brain.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Butterfly-shaped grey matter, white matter and large motor neurons."
+      },
+      {
+        "id": "luxol",
+        "shows": "White matter blue, grey matter pale."
+      },
+      {
+        "id": "nissl",
+        "shows": "Anterior horn motor neurons."
+      },
+      {
+        "id": "silver",
+        "shows": "Axons in silver preparations (Bielschowsky)."
+      }
+    ],
+    "image": "https://medcell.org/histology/nervous_system_lab/images/spinal_cord.jpg",
+    "credit": {
+      "source": "medcell.org",
+      "url": "https://medcell.org/histology/nervous_system_lab/images/spinal_cord.jpg"
+    }
+  },
+  {
+    "id": 28,
+    "title": "Cerebellum",
+    "system": "Nervous system",
+    "year": 2,
+    "description": "The cerebellum has a highly organized structure with an outer gray matter layer (cerebellar cortex) and an inner white matter core. The cerebellar cortex contains three layers: the molecular layer (with parallel fibers and dendrites of Purkinje cells), the Purkinje cell layer (where Purkinje cells regulate motor coordination), and the granular layer (composed of tightly packed granule cells). The white matter consists of myelinated axons that carry signals between different parts of the cerebellum and other brain regions. The cerebellum plays a critical role in motor control, coordination, and balance.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Molecular layer, Purkinje cell layer and granular layer, as here."
+      },
+      {
+        "id": "nissl",
+        "shows": "Purkinje cell bodies and the densely packed granule cells."
+      },
+      {
+        "id": "golgi",
+        "shows": "The fan-shaped dendritic tree of Purkinje cells."
+      },
+      {
+        "id": "luxol",
+        "shows": "Myelinated white matter of the folia."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerebellar_cortex_-_intermed_mag.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Nephron",
+      "url": "https://commons.wikimedia.org/wiki/File:Cerebellar_cortex_-_intermed_mag.jpg"
+    }
+  },
+  {
+    "id": 29,
+    "title": "Ureter",
+    "system": "Urinary",
+    "year": 2,
+    "description": "The ureter is a muscular tube that transports urine from the kidneys to the bladder. Its mucosa is lined with transitional epithelium, which allows for stretching as urine passes through. The muscularis consists of smooth muscle, arranged in two layers: an inner longitudinal and outer circular layer that help propel urine via peristalsis. The outer adventitia consists of connective tissue that provides structural support. The ureter also has a distinctive circular, folded appearance when empty, which straightens out as it fills with urine.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Star-shaped lumen, urothelium and muscle layers."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Muscle layers versus connective tissue."
+      }
+    ],
+    "image": "https://cdn.lecturio.com/assets/Cross-sectional-histologic-view-of-the-ureter-1200x1006.jpg",
+    "credit": {
+      "source": "cdn.lecturio.com",
+      "url": "https://cdn.lecturio.com/assets/Cross-sectional-histologic-view-of-the-ureter-1200x1006.jpg"
+    }
+  },
+  {
+    "id": 30,
+    "title": "Urethra",
+    "system": "Urinary",
+    "year": 2,
+    "description": "The urethra is a tubular structure that conveys urine from the bladder to the outside of the body. It is lined by transitional epithelium near the bladder and changes to stratified squamous epithelium at its distal end. The mucosa also contains mucus-secreting glands that help protect the lining from the flow of urine. The muscularis is composed of smooth muscle, which is responsible for the voluntary and involuntary control of urination. The urethra's structure varies between males and females, with the male urethra also serving a reproductive function.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Urothelium changing to stratified columnar and squamous epithelium; urethral glands."
+      },
+      {
+        "id": "pas",
+        "shows": "Mucus in the glands of Littré."
+      }
+    ],
+    "image": "https://www.pathologyoutlines.com/imgau/urethranormalchavezzynger05.jpg",
+    "credit": {
+      "source": "pathologyoutlines.com",
+      "url": "https://www.pathologyoutlines.com/imgau/urethranormalchavezzynger05.jpg"
+    }
+  },
+  {
+    "id": 31,
+    "title": "Simple squamous epithelium",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "A single layer of flat, tile-like cells whose nuclei bulge slightly into the lumen. Seen here in surface view (a whole mount), where the polygonal cell borders form a mosaic. Because it is so thin, simple squamous epithelium is found wherever rapid diffusion or filtration is needed: the endothelium lining blood vessels, the mesothelium of the pleura and peritoneum, the alveoli of the lung and the parietal layer of Bowman's capsule.",
+    "stains": [
+      {
+        "id": "silver",
+        "shows": "Silver nitrate outlines the wavy borders of each flat cell in surface view (the classic way to show mesothelium and endothelium)."
+      },
+      {
+        "id": "he",
+        "shows": "In section only the flattened nuclei are visible, bulging into the lumen."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epithelial_Tissues_Simple_Squamous_Epithelium_%2841722161301%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Berkshire Community College Bioscience Image Library",
+      "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Squamous_Epithelium_(41722161301).jpg"
+    }
+  },
+  {
+    "id": 32,
+    "title": "Simple cuboidal epithelium",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "One layer of cells that are roughly as tall as they are wide, each with a round, central nucleus. In cross-section the cells form a neat ring around a small lumen, as in these kidney tubules. Simple cuboidal epithelium specialises in secretion and absorption and lines kidney tubules, thyroid follicles, the small ducts of many glands and the surface of the ovary.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Round central nuclei and pink cytoplasm, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Basement membrane and the brush border of proximal tubules."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epith_simple_cuboidal4.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Echinaceapallida",
+      "url": "https://commons.wikimedia.org/wiki/File:Epith_simple_cuboidal4.jpg"
+    }
+  },
+  {
+    "id": 33,
+    "title": "Simple columnar epithelium",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "A single row of tall cells with oval nuclei lined up near the base. The apical surface often carries microvilli (a brush border) for absorption, and goblet cells may be scattered between the absorptive cells. Simple columnar epithelium lines the stomach, the small and large intestine and the gallbladder; a ciliated form lines the uterine tube.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Tall cells with basal oval nuclei."
+      },
+      {
+        "id": "pas",
+        "shows": "Brush border and goblet cells magenta."
+      },
+      {
+        "id": "alcian",
+        "shows": "Acidic mucin of goblet cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epithelial_Tissues_Simple_Columnar_Epithelium_%2841723124791%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Berkshire Community College Bioscience Image Library",
+      "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(41723124791).jpg"
+    }
+  },
+  {
+    "id": 34,
+    "title": "Pseudostratified ciliated columnar epithelium",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Looks layered because its nuclei sit at different heights, but every cell touches the basement membrane, so it is truly a single layer. Only the tallest cells reach the surface, where they carry cilia; goblet cells add mucus. This 'respiratory epithelium' lines the nasal cavity, trachea and bronchi, where the mucociliary escalator sweeps trapped particles towards the pharynx. A non-ciliated variant with stereocilia lines the epididymis.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Nuclei at different levels and a fringe of cilia, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Goblet cells and the thick basement membrane."
+      },
+      {
+        "id": "alcian",
+        "shows": "Mucin in goblet cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Human_pseudostratified_ciliated_columnar_epithelium_13.png?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Assassin3577",
+      "url": "https://commons.wikimedia.org/wiki/File:Human_pseudostratified_ciliated_columnar_epithelium_13.png"
+    }
+  },
+  {
+    "id": 35,
+    "title": "Stratified cuboidal epithelium",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Usually just two layers of cuboidal cells surrounding a lumen. It is relatively rare and is typically found in the ducts of exocrine glands, such as the ducts of sweat glands, salivary glands and the mammary gland, where it provides a little more protection than a single layer while still allowing some secretion and absorption.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Two layers of cuboidal cells around a duct lumen, as here."
+      },
+      {
+        "id": "ihc",
+        "shows": "Cytokeratins and myoepithelial markers (p63) around glandular ducts."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epithelium-cuboidal_strat1.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Echinaceapallida",
+      "url": "https://commons.wikimedia.org/wiki/File:Epithelium-cuboidal_strat1.jpg"
+    }
+  },
+  {
+    "id": 36,
+    "title": "Dense regular connective tissue",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Thick bundles of type I collagen run parallel to each other, with rows of flattened fibroblast nuclei (tenocytes) squeezed between them. There is very little ground substance and few blood vessels, which explains why tendons heal slowly. The parallel arrangement gives enormous tensile strength in one direction, ideal for tendons, ligaments and aponeuroses.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Parallel pink collagen with rows of flat tenocyte nuclei, as here."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Collagen bundles in blue."
+      },
+      {
+        "id": "vangieson",
+        "shows": "Collagen red."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tendon_-_add_-_high_mag.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Nephron",
+      "url": "https://commons.wikimedia.org/wiki/File:Tendon_-_add_-_high_mag.jpg"
+    }
+  },
+  {
+    "id": 37,
+    "title": "Dense irregular connective tissue",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Coarse collagen bundles run in many directions, interwoven like felt, with relatively few cells. This arrangement resists stretching from any direction. It forms the reticular layer of the dermis, the capsules of organs such as the liver, spleen and lymph nodes, the periosteum and perichondrium, and the sheaths around nerves.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Interwoven pink collagen bundles, as here."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Collagen blue."
+      },
+      {
+        "id": "elastic",
+        "shows": "Scattered elastic fibres, e.g. in the dermis."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dense_irregular.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Echinaceapallida",
+      "url": "https://commons.wikimedia.org/wiki/File:Dense_irregular.jpg"
+    }
+  },
+  {
+    "id": 38,
+    "title": "Reticular connective tissue",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "A delicate three-dimensional network of thin reticular fibres (type III collagen), shown here in black with silver impregnation, which is why they are called argyrophilic. The fibres are made by reticular cells and form the supporting scaffold (stroma) of lymph nodes, spleen, bone marrow and the liver, holding free cells such as lymphocytes in place.",
+    "imageStain": "silver",
+    "stains": [
+      {
+        "id": "silver",
+        "shows": "Reticular fibres in black (argyrophilic), as in this image."
+      },
+      {
+        "id": "pas",
+        "shows": "Reticular fibres are also PAS positive."
+      },
+      {
+        "id": "he",
+        "shows": "Fibres are invisible in H&E; only the cells are seen."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Retikul%C3%A1rne_vl%C3%A1kna_v_retikul%C3%A1rnom_v%C3%A4zive_lymfatickej_uzliny%2C_Reticular_fibers_in_reticular_connective_tissue_%28lymph_node%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Falty14",
+      "url": "https://commons.wikimedia.org/wiki/File:Retikul%C3%A1rne_vl%C3%A1kna_v_retikul%C3%A1rnom_v%C3%A4zive_lymfatickej_uzliny,_Reticular_fibers_in_reticular_connective_tissue_(lymph_node).jpg"
+    }
+  },
+  {
+    "id": 39,
+    "title": "Elastic cartilage",
+    "system": "Skeletal",
+    "year": 1,
+    "description": "Chondrocytes sit in lacunae surrounded by a matrix packed with branching elastic fibres, which make the matrix look dense and dark around the lacunae. Like hyaline cartilage it has a perichondrium, but the elastic fibres let it bend and spring back to shape. It is found in the external ear (auricle), the external acoustic meatus, the auditory tube and the epiglottis.",
+    "stains": [
+      {
+        "id": "elastic",
+        "shows": "Elastic stains (Verhoeff, orcein, resorcin-fuchsin) colour the dense elastic fibres of the matrix black or purple."
+      },
+      {
+        "id": "he",
+        "shows": "Looks like hyaline cartilage with a perichondrium; fibres hard to see."
+      },
+      {
+        "id": "toluidine",
+        "shows": "Matrix proteoglycans."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Connective_Tissue_Elastic_Cartilage_%2841855666711%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Berkshire Community College Bioscience Image Library",
+      "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41855666711).jpg"
+    }
+  },
+  {
+    "id": 40,
+    "title": "Fibrocartilage",
+    "system": "Skeletal",
+    "year": 1,
+    "description": "A blend of dense connective tissue and cartilage: rows of chondrocytes lie between thick bundles of type I collagen, and there is no perichondrium. It resists both compression and tension, so it is found where tissues must absorb shock and pull: the intervertebral discs (annulus fibrosus), the pubic symphysis, the menisci of the knee and the sites where some tendons insert into bone.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Rows of chondrocytes between pink collagen bundles."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Type I collagen bundles blue."
+      },
+      {
+        "id": "safranin",
+        "shows": "Only the matrix immediately around the chondrocytes stains."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Connective_Tissue_Fibrocartilage_%2841140134634%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Berkshire Community College Bioscience Image Library",
+      "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(41140134634).jpg"
+    }
+  },
+  {
+    "id": 41,
+    "title": "Epiphyseal growth plate",
+    "system": "Skeletal",
+    "year": 1,
+    "description": "The growth plate is where long bones lengthen by endochondral ossification. From the epiphysis towards the shaft you can follow distinct zones: resting cartilage, proliferation (chondrocytes stacked in columns like coins), hypertrophy (swollen cells), calcified cartilage and finally ossification, where osteoblasts lay bone on the calcified cartilage remnants. When the plate closes after puberty, growth in length stops.",
+    "imageStain": "trichrome",
+    "stains": [
+      {
+        "id": "trichrome",
+        "shows": "Masson–Goldner trichrome, as in this image: cartilage, new bone and osteoid in contrasting colours."
+      },
+      {
+        "id": "safranin",
+        "shows": "Cartilage zones orange-red."
+      },
+      {
+        "id": "toluidine",
+        "shows": "Cartilage matrix metachromatic."
+      },
+      {
+        "id": "vonkossa",
+        "shows": "The zone of calcified cartilage in black."
+      },
+      {
+        "id": "he",
+        "shows": "Columns of proliferating and hypertrophic chondrocytes."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Proximal_tibia_Masson_Goldner_Trikrom_rabbit_600x_growth_zone.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Jn20 Jeppe Achton Nielsen",
+      "url": "https://commons.wikimedia.org/wiki/File:Proximal_tibia_Masson_Goldner_Trikrom_rabbit_600x_growth_zone.jpg"
+    }
+  },
+  {
+    "id": 42,
+    "title": "Skeletal muscle",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Long, cylindrical, multinucleated fibres with their many nuclei pushed to the periphery just under the sarcolemma. The regular arrangement of actin and myosin produces cross-striations (A and I bands). Fibres are wrapped in endomysium, grouped into fascicles by perimysium and the whole muscle is enclosed in epimysium. Skeletal muscle is under voluntary control.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Peripheral nuclei and cross-striations, as here."
+      },
+      {
+        "id": "ironhem",
+        "shows": "A and I bands clearly."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Fibres red, endomysium and perimysium blue."
+      },
+      {
+        "id": "ihc",
+        "shows": "Fibre typing (myosin isoforms) and dystrophin."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Skeletal_striated_muscle.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Nephron",
+      "url": "https://commons.wikimedia.org/wiki/File:Skeletal_striated_muscle.jpg"
+    }
+  },
+  {
+    "id": 43,
+    "title": "Cardiac muscle",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Branching, striated cells with one or two central nuclei, joined end to end by intercalated discs, which appear as dark transverse lines (highlighted in this stain). The discs contain adherens junctions and desmosomes that hold cells together and gap junctions that let the electrical impulse spread, so the heart contracts as a functional syncytium. Cardiac muscle is involuntary and has very limited regenerative capacity.",
+    "stains": [
+      {
+        "id": "ironhem",
+        "shows": "Intercalated discs as dark transverse lines."
+      },
+      {
+        "id": "he",
+        "shows": "Branching fibres with central nuclei; discs faintly visible."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Muscle red, collagen blue (fibrosis after infarction)."
+      },
+      {
+        "id": "ihc",
+        "shows": "Connexin-43 in gap junctions."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Muscle_Tissue_Intercalated_Discs_in_Cardiac_Muscle_%2841931906821%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Berkshire Community College Bioscience Image Library",
+      "url": "https://commons.wikimedia.org/wiki/File:Muscle_Tissue_Intercalated_Discs_in_Cardiac_Muscle_(41931906821).jpg"
+    }
+  },
+  {
+    "id": 44,
+    "title": "Peripheral nerve",
+    "system": "Nervous system",
+    "year": 1,
+    "description": "A peripheral nerve is a bundle of axons held together by three connective-tissue layers: endoneurium around each axon, perineurium around each fascicle (forming a blood-nerve barrier) and epineurium around the whole nerve. In longitudinal section the axons and their Schwann cells give a characteristic wavy appearance; myelinated axons show clear spaces where the lipid-rich myelin was dissolved during processing.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Wavy axons and Schwann cell nuclei within fascicles, as here."
+      },
+      {
+        "id": "luxol",
+        "shows": "Myelin sheaths blue."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Epineurium and perineurium collagen."
+      },
+      {
+        "id": "ihc",
+        "shows": "S-100 for Schwann cells, neurofilament for axons."
+      },
+      {
+        "id": "silver",
+        "shows": "Axons black."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peripheral_nerve%2C_cross_section.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Peripheral_nerve,_cross_section.jpg"
+    }
+  },
+  {
+    "id": 45,
+    "title": "Dorsal root (spinal) ganglion",
+    "system": "Nervous system",
+    "year": 1,
+    "description": "Large, round pseudounipolar sensory neuron cell bodies, each with a prominent nucleus and nucleolus, surrounded by a ring of small satellite cells. Bundles of nerve fibres run between the clusters of neurons. Unlike autonomic ganglia there are no synapses here: the ganglion simply houses the cell bodies of sensory neurons whose axons carry information from the body into the spinal cord.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Large round neurons with satellite cells, as here."
+      },
+      {
+        "id": "nissl",
+        "shows": "Nissl substance in sensory neurons."
+      },
+      {
+        "id": "ihc",
+        "shows": "S-100 in satellite cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SFEC-2012-EXP-DOG-SPINAL_GANGLION-H%26E009.JPG?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Merlin-UK",
+      "url": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-DOG-SPINAL_GANGLION-H%26E009.JPG"
+    }
+  },
+  {
+    "id": 46,
+    "title": "Neutrophil",
+    "system": "Blood & immune",
+    "year": 1,
+    "description": "The most common white blood cell (about 55–70% of leukocytes). It has a nucleus with 3–5 lobes connected by thin strands and pale, finely granular cytoplasm. Neutrophils are the first cells to arrive at sites of bacterial infection, where they phagocytose and kill microbes. A young form with a curved, unsegmented nucleus is called a band cell.",
+    "imageStain": "romanowsky",
+    "stains": [
+      {
+        "id": "romanowsky",
+        "shows": "Lobed purple nucleus and fine lilac granules, as in this smear."
+      },
+      {
+        "id": "pas",
+        "shows": "Glycogen in the cytoplasm."
+      },
+      {
+        "id": "ihc",
+        "shows": "Myeloperoxidase in granules."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Neutrophil_in_a_blood_smear.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "hematologist (derivative work: patient-doc)",
+      "url": "https://commons.wikimedia.org/wiki/File:Neutrophil_in_a_blood_smear.jpg"
+    }
+  },
+  {
+    "id": 47,
+    "title": "Eosinophil",
+    "system": "Blood & immune",
+    "year": 1,
+    "description": "Recognised by its bilobed nucleus and large, bright orange-red (eosinophilic) granules. The granules contain major basic protein and other enzymes toxic to parasites. Eosinophils make up about 1–4% of leukocytes and increase in parasitic infections and allergic conditions such as asthma, where they help modulate inflammation.",
+    "imageStain": "romanowsky",
+    "stains": [
+      {
+        "id": "romanowsky",
+        "shows": "Bilobed nucleus and large orange-red granules, as here."
+      },
+      {
+        "id": "he",
+        "shows": "In tissue sections the granules are also bright pink."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eosinophil_blood_smear.JPG?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Bobjgalindo",
+      "url": "https://commons.wikimedia.org/wiki/File:Eosinophil_blood_smear.JPG"
+    }
+  },
+  {
+    "id": 48,
+    "title": "Basophil",
+    "system": "Blood & immune",
+    "year": 1,
+    "description": "The rarest leukocyte (under 1%). Its large, dark purple-blue granules are so dense that they often hide the bilobed or S-shaped nucleus. The granules contain histamine and heparin, and the cell surface carries IgE receptors, so basophils, like tissue mast cells, take part in allergic and hypersensitivity reactions.",
+    "imageStain": "romanowsky",
+    "stains": [
+      {
+        "id": "romanowsky",
+        "shows": "Dense dark-blue granules hiding the nucleus, as here."
+      },
+      {
+        "id": "toluidine",
+        "shows": "Granules metachromatic (purple-red)."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%91%D0%B0%D0%B7%D0%BE%D1%84%D1%96%D0%BB%D0%B8.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Makysm",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%B7%D0%BE%D1%84%D1%96%D0%BB%D0%B8.jpg"
+    }
+  },
+  {
+    "id": 49,
+    "title": "Lymphocyte",
+    "system": "Blood & immune",
+    "year": 1,
+    "description": "A small, round cell, about the size of a red blood cell, with a dense, round nucleus that fills almost the whole cell and only a thin rim of pale blue cytoplasm. Lymphocytes make up 20–40% of leukocytes. They cannot be told apart by light microscopy, but include B cells (antibody production), T cells (cell-mediated immunity) and natural killer cells.",
+    "imageStain": "romanowsky",
+    "stains": [
+      {
+        "id": "romanowsky",
+        "shows": "Round dense nucleus with a thin rim of blue cytoplasm, as here."
+      },
+      {
+        "id": "ihc",
+        "shows": "CD3 (T cells), CD20 (B cells), CD56 (NK cells) to tell subtypes apart."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Blood-lymphocyte2.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Echinaceapallida",
+      "url": "https://commons.wikimedia.org/wiki/File:Blood-lymphocyte2.jpg"
+    }
+  },
+  {
+    "id": 50,
+    "title": "Monocyte",
+    "system": "Blood & immune",
+    "year": 1,
+    "description": "The largest white blood cell, with an indented, kidney- or horseshoe-shaped nucleus and abundant grey-blue cytoplasm that may contain fine vacuoles. Monocytes circulate for a few days and then migrate into tissues, where they mature into macrophages and related cells (Kupffer cells in the liver, alveolar macrophages in the lung, osteoclasts in bone).",
+    "imageStain": "romanowsky",
+    "stains": [
+      {
+        "id": "romanowsky",
+        "shows": "Kidney-shaped nucleus and grey-blue cytoplasm, as here."
+      },
+      {
+        "id": "ihc",
+        "shows": "CD14 and CD68."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Blood-monocyte2.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Echinaceapallida",
+      "url": "https://commons.wikimedia.org/wiki/File:Blood-monocyte2.jpg"
+    }
+  },
+  {
+    "id": 51,
+    "title": "Trachea",
+    "system": "Respiratory",
+    "year": 2,
+    "description": "The tracheal wall has four layers: a mucosa of pseudostratified ciliated columnar epithelium with goblet cells; a submucosa containing seromucous glands; C-shaped rings of hyaline cartilage that keep the airway open; and an adventitia. The open back of each ring is bridged by the trachealis smooth muscle, which lets the oesophagus expand during swallowing.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Respiratory epithelium, seromucous glands and hyaline cartilage, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Goblet cells and glands."
+      },
+      {
+        "id": "alcian",
+        "shows": "Cartilage matrix and mucous glands."
+      },
+      {
+        "id": "elastic",
+        "shows": "Elastic fibres in the lamina propria."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Trachea_%28mammal%29_histology_cross-section.png?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Magscope",
+      "url": "https://commons.wikimedia.org/wiki/File:Trachea_(mammal)_histology_cross-section.png"
+    }
+  },
+  {
+    "id": 52,
+    "title": "Bronchiole",
+    "system": "Respiratory",
+    "year": 2,
+    "description": "Small airways (under about 1 mm) that have no cartilage and no glands. Their wall is a relatively thick layer of smooth muscle, and the epithelium changes from ciliated columnar to simple cuboidal, with dome-shaped club (Clara) cells that secrete surfactant-like proteins and protect the epithelium. Constriction of this smooth muscle is what narrows the airways in asthma.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Folded epithelium and a ring of smooth muscle, with no cartilage, as here."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Smooth muscle red."
+      },
+      {
+        "id": "ihc",
+        "shows": "CC10 in club cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronquiolo_pulmonar.tif?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Alfonso Mora",
+      "url": "https://commons.wikimedia.org/wiki/File:Bronquiolo_pulmonar.tif"
+    }
+  },
+  {
+    "id": 53,
+    "title": "Thyroid gland",
+    "system": "Endocrine",
+    "year": 2,
+    "description": "The thyroid is built from spherical follicles lined by simple cuboidal follicular cells and filled with colloid, the stored form of thyroglobulin. Follicular cells take up iodide and produce T3 and T4; active glands have taller cells and scalloped colloid, as here. Parafollicular (C) cells, found between follicles, secrete calcitonin.",
+    "imageStain": "he",
+    "imageNote": "H&E-stained section photographed with phase-contrast optics, so the colours look grey rather than pink and purple.",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Cuboidal follicular cells and pink colloid (this section is H&E, photographed with phase contrast)."
+      },
+      {
+        "id": "pas",
+        "shows": "Colloid (thyroglobulin) is PAS positive."
+      },
+      {
+        "id": "ihc",
+        "shows": "Thyroglobulin in follicles, calcitonin in C cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Scalloped_Colloid_in_Follicles_of_the_Human_Thyroid_Gland_%2847435785862%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Berkshire Community College Bioscience Image Library",
+      "url": "https://commons.wikimedia.org/wiki/File:Scalloped_Colloid_in_Follicles_of_the_Human_Thyroid_Gland_(47435785862).jpg"
+    }
+  },
+  {
+    "id": 54,
+    "title": "Parathyroid gland",
+    "system": "Endocrine",
+    "year": 2,
+    "description": "Densely packed cords of cells with a rich capillary network and, in adults, increasing numbers of fat cells. Most cells are small chief cells with central nuclei, which secrete parathyroid hormone (PTH) to raise blood calcium. Larger oxyphil cells with abundant pink, mitochondria-rich cytoplasm appear after puberty; their function is unclear.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Chief cells with clear to pale cytoplasm and pink oxyphil cells, as here."
+      },
+      {
+        "id": "ihc",
+        "shows": "PTH in chief cells."
+      },
+      {
+        "id": "sudan",
+        "shows": "Lipid in chief cells and fat cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Parathyroid_oxyphil_and_chief_cells.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Mikael Häggström, M.D",
+      "url": "https://commons.wikimedia.org/wiki/File:Parathyroid_oxyphil_and_chief_cells.jpg"
+    }
+  },
+  {
+    "id": 55,
+    "title": "Adrenal gland",
+    "system": "Endocrine",
+    "year": 2,
+    "description": "Beneath the capsule the adrenal cortex has three zones, remembered as 'salt, sugar, sex': the zona glomerulosa (clusters of cells, aldosterone), the zona fasciculata (long columns of pale, lipid-filled cells, cortisol) and the zona reticularis (a network of cords, androgens). The central medulla contains chromaffin cells that secrete adrenaline and noradrenaline.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Three cortical zones and the medulla, as here."
+      },
+      {
+        "id": "sudan",
+        "shows": "Lipid-rich zona fasciculata cells on frozen sections."
+      },
+      {
+        "id": "ihc",
+        "shows": "Chromogranin in medullary chromaffin cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Adrenal_gland_%28cortex%29.JPG?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "author": "Jpogi at English Wikipedia",
+      "url": "https://commons.wikimedia.org/wiki/File:Adrenal_gland_(cortex).JPG"
+    }
+  },
+  {
+    "id": 56,
+    "title": "Pituitary gland: pars distalis",
+    "system": "Endocrine",
+    "year": 2,
+    "description": "The anterior pituitary is made of cords of cells separated by sinusoidal capillaries. Three cell types are distinguished by staining: acidophils (pink; growth hormone and prolactin), basophils (purple-blue; TSH, FSH, LH and ACTH) and chromophobes, which stain poorly. The posterior pituitary, by contrast, consists of unmyelinated axons from the hypothalamus and pituicytes.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Pink acidophils, purple basophils and pale chromophobes, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Basophils (glycoprotein hormones: TSH, FSH, LH) are PAS positive."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Acidophils and basophils in contrasting colours."
+      },
+      {
+        "id": "ihc",
+        "shows": "Specific hormones: GH, prolactin, ACTH, TSH, FSH, LH."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Histology_of_pars_distalis_of_the_anterior_pituitary_with_chromophobes%2C_basophils%2C_and_acidophils.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Mikael Häggström, M.D",
+      "url": "https://commons.wikimedia.org/wiki/File:Histology_of_pars_distalis_of_the_anterior_pituitary_with_chromophobes,_basophils,_and_acidophils.jpg"
+    }
+  },
+  {
+    "id": 57,
+    "title": "Pancreas: islet of Langerhans",
+    "system": "Digestive",
+    "year": 2,
+    "description": "Most of the pancreas is exocrine: acini of pyramidal cells with granular apices that secrete digestive enzymes. Scattered among them are pale islets of Langerhans, the endocrine part. Islets contain beta cells (insulin, the majority), alpha cells (glucagon), delta cells (somatostatin) and PP cells, all surrounded by a rich capillary network.",
+    "imageStain": "he",
+    "imageNote": "H&E-stained section photographed with phase-contrast optics, so the colours look grey rather than pink and purple.",
+    "stains": [
+      {
+        "id": "phase",
+        "shows": "Phase-contrast optics, used to photograph this H&E section, turn differences in refractive index into contrast."
+      },
+      {
+        "id": "he",
+        "shows": "Pale islets among basophilic acini with pink zymogen granules (this section is H&E, photographed with phase contrast)."
+      },
+      {
+        "id": "ihc",
+        "shows": "Insulin (beta cells) and glucagon (alpha cells)."
+      },
+      {
+        "id": "congo",
+        "shows": "Islet amyloid in type 2 diabetes (pathology)."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Islet_of_Langerhans_in_Human_Pancreas_by_Phase_Contrast_%2847674614782%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Berkshire Community College Bioscience Image Library",
+      "url": "https://commons.wikimedia.org/wiki/File:Islet_of_Langerhans_in_Human_Pancreas_by_Phase_Contrast_(47674614782).jpg"
+    }
+  },
+  {
+    "id": 58,
+    "title": "Gallbladder",
+    "system": "Digestive",
+    "year": 2,
+    "description": "The gallbladder concentrates bile. Its mucosa is thrown into folds and lined by tall simple columnar epithelium with a microvillous border, but it has no goblet cells and no muscularis mucosae or submucosa. Beneath the lamina propria lies an irregular layer of smooth muscle and then perimuscular connective tissue. Deep pockets of mucosa are called Rokitansky–Aschoff sinuses.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Folded mucosa with tall columnar cells and a thin muscle layer, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Brush border."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Muscle versus connective tissue."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gallbladder_-_intermed_mag.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Nephron",
+      "url": "https://commons.wikimedia.org/wiki/File:Gallbladder_-_intermed_mag.jpg"
+    }
+  },
+  {
+    "id": 59,
+    "title": "Vermiform appendix",
+    "system": "Digestive",
+    "year": 2,
+    "description": "In cross-section the appendix looks like a small colon with a narrow, often irregular lumen. Its mucosa has colonic-type glands with goblet cells, but the most striking feature is the ring of lymphoid follicles with germinal centres in the mucosa and submucosa, making it part of the gut-associated lymphoid tissue (GALT).",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Lymphoid follicles ringing colonic-type crypts, as here."
+      },
+      {
+        "id": "alcian",
+        "shows": "Goblet cells."
+      },
+      {
+        "id": "ihc",
+        "shows": "CD20 follicles and CD3 interfollicular T cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirm%C4%97lin%C4%97Atauga.JPG?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Andrjusgeo at Lithuanian Wikipedia",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirm%C4%97lin%C4%97Atauga.JPG"
+    }
+  },
+  {
+    "id": 60,
+    "title": "Duodenum: Brunner's glands",
+    "system": "Digestive",
+    "year": 2,
+    "description": "The duodenum has the villi and crypts of the small intestine, plus a feature found nowhere else: Brunner's glands, coiled mucous glands in the submucosa. They secrete an alkaline, bicarbonate-rich mucus that neutralises acidic chyme arriving from the stomach. Spotting submucosal glands in an intestinal section is the quickest way to identify the duodenum.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Pale mucous glands in the submucosa, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Brunner's gland mucus magenta."
+      },
+      {
+        "id": "alcian",
+        "shows": "Goblet cells in the villi."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Duodenal_glands_%28Br%C3%BCnner%27s_glands%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Leonardo M. Lustosa",
+      "url": "https://commons.wikimedia.org/wiki/File:Duodenal_glands_(Br%C3%BCnner%27s_glands).jpg"
+    }
+  },
+  {
+    "id": 61,
+    "title": "Salivary gland (mixed)",
+    "system": "Digestive",
+    "year": 2,
+    "description": "Salivary glands are compound tubuloacinar glands divided into lobules. Serous acini stain darker and secrete a watery, enzyme-rich fluid; mucous acini look pale and foamy; and in mixed glands such as the submandibular, serous demilunes cap the mucous acini. Striated ducts with basal striations (from mitochondria) modify the saliva. The parotid is purely serous; the sublingual mostly mucous.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Dark serous and pale mucous acini, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Mucous acini magenta; serous granules weakly positive."
+      },
+      {
+        "id": "alcian",
+        "shows": "Mucous acini blue."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Histology_of_mixed_salivary_gland.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "author": "Sahithi Adapala",
+      "url": "https://commons.wikimedia.org/wiki/File:Histology_of_mixed_salivary_gland.jpg"
+    }
+  },
+  {
+    "id": 62,
+    "title": "Lymph node",
+    "system": "Blood & immune",
+    "year": 2,
+    "description": "A bean-shaped organ surrounded by a capsule. The outer cortex contains lymphoid follicles (B cells), many with pale germinal centres; the paracortex below is the T-cell zone with high endothelial venules; and the medulla contains medullary cords and sinuses. Lymph enters through afferent vessels into the subcapsular sinus and leaves through the efferent vessel at the hilum.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Cortex with follicles, paracortex and medulla, as here."
+      },
+      {
+        "id": "silver",
+        "shows": "Reticular fibre framework and sinuses."
+      },
+      {
+        "id": "ihc",
+        "shows": "CD20 (follicles) and CD3 (paracortex)."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Normal_Lymph_Node.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "author": "Ed Uthman, MD",
+      "url": "https://commons.wikimedia.org/wiki/File:Normal_Lymph_Node.jpg"
+    }
+  },
+  {
+    "id": 63,
+    "title": "Epididymis",
+    "system": "Male reproductive",
+    "year": 2,
+    "description": "A single, highly coiled duct, so a section shows many profiles of the same tube. It is lined by pseudostratified columnar epithelium with long stereocilia (actually long microvilli) and surrounded by a thin layer of smooth muscle. The lumen often contains sperm. Here sperm mature and gain motility while fluid is absorbed.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Tall pseudostratified epithelium with stereocilia and sperm in the lumen, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Stereocilia glycocalyx and basement membrane."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epididymis_high_mag.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Nephron",
+      "url": "https://commons.wikimedia.org/wiki/File:Epididymis_high_mag.jpg"
+    }
+  },
+  {
+    "id": 64,
+    "title": "Prostate gland",
+    "system": "Male reproductive",
+    "year": 2,
+    "description": "Tubuloalveolar glands with irregular, folded lumens are embedded in a characteristic fibromuscular stroma rich in smooth muscle. The glandular epithelium varies from cuboidal to pseudostratified columnar. In older men the lumens often contain concentric, eosinophilic concretions (corpora amylacea), a classic identifying feature.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Folded glands in fibromuscular stroma, with corpora amylacea, as here."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Smooth muscle in the stroma."
+      },
+      {
+        "id": "ihc",
+        "shows": "PSA in glandular cells, p63 in basal cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Histology_of_normal_prostate.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Mikael Häggström, M.D",
+      "url": "https://commons.wikimedia.org/wiki/File:Histology_of_normal_prostate.jpg"
+    }
+  },
+  {
+    "id": 65,
+    "title": "Ductus (vas) deferens",
+    "system": "Male reproductive",
+    "year": 2,
+    "description": "Recognisable at low power by its tiny, star-shaped lumen surrounded by a very thick muscular wall. The mucosa is lined by pseudostratified columnar epithelium with stereocilia, and the muscularis has three layers of smooth muscle (inner longitudinal, middle circular, outer longitudinal) that contract powerfully during ejaculation.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Tiny lumen and a thick, three-layered smooth muscle wall, as here."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Muscle layers red against collagen."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Histology_of_vas_deferens.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Mikael Häggström, M.D",
+      "url": "https://commons.wikimedia.org/wiki/File:Histology_of_vas_deferens.jpg"
+    }
+  },
+  {
+    "id": 66,
+    "title": "Ovary: Graafian follicle",
+    "system": "Female reproductive",
+    "year": 2,
+    "description": "A mature (Graafian) follicle has a large fluid-filled antrum. The oocyte sits on a mound of granulosa cells called the cumulus oophorus and is surrounded by the zona pellucida and the corona radiata. Outside the granulosa layer lie the theca interna (steroid-producing cells) and theca externa. Follicles progress from primordial to primary, secondary and Graafian stages.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Antrum, cumulus oophorus, granulosa and theca layers, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "The zona pellucida stands out in magenta."
+      },
+      {
+        "id": "sudan",
+        "shows": "Lipid in theca interna and corpus luteum cells."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Graafian_Follicle%2C_Human_Ovary_%283595010317%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "author": "Ed Uthman from Houston, TX, USA",
+      "url": "https://commons.wikimedia.org/wiki/File:Graafian_Follicle,_Human_Ovary_(3595010317).jpg"
+    }
+  },
+  {
+    "id": 67,
+    "title": "Endometrium (proliferative phase)",
+    "system": "Female reproductive",
+    "year": 2,
+    "description": "The lining of the uterus consists of simple columnar epithelium, straight tubular glands and a cellular stroma. In the proliferative phase, driven by oestrogen, the glands are straight and narrow with mitotic figures. After ovulation progesterone makes them coiled and secretory. The superficial functional layer is shed at menstruation; the basal layer regenerates it.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Straight tubular glands in a cellular stroma, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Glycogen in secretory-phase glands."
+      },
+      {
+        "id": "ihc",
+        "shows": "Oestrogen and progesterone receptors; Ki-67 for proliferation."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Proliferative_phase_endometrium_--_intermed_mag.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Nephron",
+      "url": "https://commons.wikimedia.org/wiki/File:Proliferative_phase_endometrium_--_intermed_mag.jpg"
+    }
+  },
+  {
+    "id": 68,
+    "title": "Uterine (fallopian) tube",
+    "system": "Female reproductive",
+    "year": 2,
+    "description": "In cross-section the ampulla shows an elaborate, branching pattern of mucosal folds filling the lumen. The epithelium is simple columnar with two cell types: ciliated cells, which beat towards the uterus, and non-ciliated secretory (peg) cells that nourish the egg and sperm. The wall has smooth muscle for peristalsis. Fertilisation usually takes place in the ampulla.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Branching mucosal folds lined by ciliated and peg cells, as here."
+      },
+      {
+        "id": "ihc",
+        "shows": "Acetylated tubulin for cilia."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Normal_Fallopian_Tube%2C_Human_%282760475010%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "author": "Ed Uthman from Houston, TX, USA",
+      "url": "https://commons.wikimedia.org/wiki/File:Normal_Fallopian_Tube,_Human_(2760475010).jpg"
+    }
+  },
+  {
+    "id": 69,
+    "title": "Hair follicle",
+    "system": "Integumentary",
+    "year": 2,
+    "description": "A downgrowth of the epidermis into the dermis. At its base the hair bulb surrounds a connective-tissue papilla that supplies blood; matrix cells in the bulb divide to form the hair shaft. The shaft is enclosed by inner and outer root sheaths and a connective-tissue sheath. Sebaceous glands and the arrector pili muscle attach to the follicle, forming a pilosebaceous unit.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Hair bulb, papilla and root sheaths, as here."
+      },
+      {
+        "id": "trichrome",
+        "shows": "Connective-tissue sheath blue, keratin red."
+      },
+      {
+        "id": "sudan",
+        "shows": "Lipid in the attached sebaceous gland."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Histology_of_a_hair_follicle_at_two_levels.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "author": "Mikael Häggström, M.D",
+      "url": "https://commons.wikimedia.org/wiki/File:Histology_of_a_hair_follicle_at_two_levels.jpg"
+    }
+  },
+  {
+    "id": 70,
+    "title": "Goblet cells",
+    "system": "Basic tissues",
+    "year": 1,
+    "description": "Unicellular exocrine glands scattered among columnar cells in the respiratory and intestinal epithelium. Their apical cytoplasm is swollen with mucinogen granules, giving a 'wine-goblet' shape, while the nucleus is squeezed into the narrow base. In H&E they look pale and empty because the mucin is lost in processing; with PAS staining they turn bright magenta.",
+    "imageStain": "he",
+    "stains": [
+      {
+        "id": "he",
+        "shows": "Pale, empty-looking goblets between columnar cells, as here."
+      },
+      {
+        "id": "pas",
+        "shows": "Mucin turns bright magenta."
+      },
+      {
+        "id": "alcian",
+        "shows": "Acidic intestinal mucin turns blue."
+      },
+      {
+        "id": "ironhem",
+        "shows": "Nucleus compressed at the cell base."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Normal_epithelium_with_goblet_cells_-_3_--_very_high_mag_%28cropped%29.jpg?width=900",
+    "credit": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "author": "Nephron",
+      "url": "https://commons.wikimedia.org/wiki/File:Normal_epithelium_with_goblet_cells_-_3_--_very_high_mag_(cropped).jpg"
+    }
+  }
+]

@@ -1,127 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- meta tags -->
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Tamuna Javakhadze">
-    <meta name="description" content="student accomodation for international students">
-    <meta name="keywords" content="international student accomodation georgia dormitory dorm tbilisi campus">
-    
-    <!-- for facebook -->
-    <meta property="og:url" content="https://tamo23tamuna.github.io/final-project/">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="UniStay Georgia">
-    <meta property="og:description" content="Student accomodation in Tbilisi for international students">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1576495199011-eb94736d05d6?q=80&w=1472&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
-    
-    <title>HistoScope</title>
-    <link rel="icon" href="images/website-logo.png" type="image/png">
-    <link rel="stylesheet" href="./styles/style.css">
-    <link rel="stylesheet" href="./styles/fonts.css">
-    <link rel="stylesheet" href="./styles/reset.css">
-    <link rel="stylesheet" href="./styles/responsive.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slide Lab | HistoScope</title>
+  <meta name="description" content="Search and browse annotated histology slides of tissues and organs, filtered by body system.">
+  <meta name="author" content="Tamuna Javakhadze">
+  <meta name="theme-color" content="#6200ff">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HistoScope">
+  <meta property="og:title" content="Slide Lab | HistoScope">
+  <meta property="og:description" content="Search and browse annotated histology slides of tissues and organs, filtered by body system.">
+  <meta property="og:url" content="https://tamuna-javakhadze.github.io/final-project-3/lab.html">
+  <meta property="og:image" content="https://tamuna-javakhadze.github.io/final-project-3/images/hero-slider/1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles/main.css">
+  <script>
+    // Apply the saved (or system) theme before the page paints.
+    document.documentElement.dataset.theme = localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/lab-tabs.js"></script>
+  <script type="module" src="js/atlas.js"></script>
+  <script type="module" src="js/lab.js"></script>
 </head>
 <body>
-    <header class="header" id="header">
-        <div class="width header-wraper" id="header-wraper">
-            <a href="index.html">
-                <img src="images/Logo.png" class="logo-img" alt="logo-img">
-            </a>
-            <nav class="navigation">
-                <ul class="nav-ul" id="nav-ul">
-                    <li><a class="nav-li line-li" href ="index.html">Home</a></li>
-                    <li><a class="nav-li line-li" href ="lab.html">Lab</a></li>
-                    <li><a class="nav-li line-li" href ="pricing.html">Pricing</a></li>
-                    <li><a class="nav-li log-in" href ="login.html">Log In</a></li>
-                    <li><a class="nav-li register" href ="register.html">Register</a></li>
-                </ul>
-            </nav>
-            <div id="burger" class="burger">
-                <div class="line line1"></div>
-                <div class="line line2"></div>
-                <div class="line line3"></div>
-            </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="HistoScope home">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/><path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/></g><circle cx="31" cy="29" r="9" fill="currentColor"/><circle cx="31" cy="29" r="3.5" class="logo__nucleus"/></svg><span class="logo__word">Histo<b>Scope</b></span>
+      </a>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="chapters.html">Chapters</a></li>
+          <li><a class="nav__link" href="lab.html">Slide Lab</a></li>
+          <li><a class="nav__link" href="quiz.html">Quiz</a></li>
+          <li><a class="nav__link" href="stains.html">Stains</a></li>
+          <li><a class="nav__link" href="pricing.html">Pricing</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--outline" href="login.html">Log in</a>
+          <a class="btn btn--primary" href="register.html">Register</a>
         </div>
-    </header>
+      </nav>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch light/dark theme">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+      </button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-    <main>
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Slide Lab</span>
+        <h1>Explore tissues &amp; <span>organs</span></h1>
+        <p class="lead">Browse the tissue tree from groups down to specific tissue types, each with several micrographs and pointers explaining what you see, or search all 70 documented slides.</p>
+      </div>
+    </section>
 
+    <div class="container lab-tabs" role="tablist" aria-label="Slide Lab views">
+      <button type="button" role="tab" id="tab-browse" aria-controls="panel-browse" aria-selected="true"><i class="fa-solid fa-sitemap" aria-hidden="true"></i> Browse by tissue</button>
+      <button type="button" role="tab" id="tab-all" aria-controls="panel-all" aria-selected="false"><i class="fa-solid fa-grip" aria-hidden="true"></i> All slides (70)</button>
+    </div>
+
+    <section id="panel-browse" role="tabpanel" aria-labelledby="tab-browse" class="container" style="padding-bottom:5rem">
+      <div id="atlas"><div class="skeleton"></div></div>
+    </section>
+
+    <div id="panel-all" role="tabpanel" aria-labelledby="tab-all" hidden>
+    <div class="lab-toolbar">
+      <div class="container">
+        <form class="search" role="search" id="search-form">
+          <label for="search-input" class="visually-hidden">Search slides</label>
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input type="search" class="input" id="search-input" placeholder="Try “liver”, “goblet”, “PAS” or “silver”… (press / to focus)" autocomplete="off">
+          <button type="button" class="search__clear" id="search-clear" aria-label="Clear search" hidden><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </form>
+        <div class="lab-filters">
+          <div class="seg seg--sm" id="year-toggle" role="group" aria-label="Filter by year">
+            <button type="button" data-year="all" aria-pressed="true">All years</button>
+            <button type="button" data-year="1" aria-pressed="false">Year 1 · Tissues</button>
+            <button type="button" data-year="2" aria-pressed="false">Year 2 · Organs</button>
+          </div>
+          <div class="chips" id="chips" role="group" aria-label="Filter by body system"></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="container" style="padding-bottom:5rem">
+      <div class="lab-meta">
+        <p id="result-count" aria-live="polite">Loading slides…</p>
+        <label>
+          <span class="visually-hidden">Sort slides</span>
+          <select id="sort">
+            <option value="default">Curriculum order</option>
+            <option value="az">A → Z</option>
+            <option value="za">Z → A</option>
+          </select>
+        </label>
+      </div>
+      <div class="slide-grid" id="slide-grid">
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </section>
+    </div>
+
+    <dialog class="modal" id="slide-modal" aria-labelledby="modal-title">
+      <button type="button" class="icon-btn modal__close" data-close aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      <div class="modal__layout">
+        <div class="modal__img" id="modal-img"></div>
+        <div class="modal__body">
+          <span class="eyebrow" id="modal-system"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-desc"></p>
+          <div class="modal__stains" id="modal-stains"></div>
+          <p class="modal__credit" id="modal-credit"></p>
+          <div class="modal__nav">
+            <button type="button" class="btn btn--ghost" data-step="-1"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Previous</button>
+            <button type="button" class="btn btn--primary" data-step="1">Next <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo logo--footer" aria-label="HistoScope home"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/><path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/></g><circle cx="31" cy="29" r="9" fill="currentColor"/><circle cx="31" cy="29" r="3.5" class="logo__nucleus"/></svg><span class="logo__word">Histo<b>Scope</b></span></a>
+          <p>Learn microscopic anatomy with real slides, clear explanations and quick quizzes.</p>
+        </div>
         <div>
-            <i class="fa-solid fa-circle-up scroll-up" id="scroll-up-button"></i>
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="chapters.html">Chapters &amp; clinical notes</a></li>
+            <li><a href="lab.html">Slide Lab</a></li>
+            <li><a href="quiz.html">Quizzes</a></li>
+            <li><a href="stains.html">Staining methods</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+          </ul>
         </div>
-
-        <section class="filter-section">
-            <div class="width">
-                <h1 class="purple-title center">Search for organs and tissues</h1>
-                <div class="filter-input">
-                    <input type="text" class="input" id="filter-input" placeholder="search">
-                    <button class="filter-button" id="filter-button">Enter</button>
-                </div>
-                <div class="filter-result" id="filter">
-
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="width">
-            <div class="footer-wraper">
-                <div class="HistoScope-footer">
-                    <h2 class="footer-title">HistoScope</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">For medical students</a></li>
-                        <li><a href="">For Clinicians</a></li>
-                        <li><a href="">For institutions</a></li>
-                        <li><a href="">Pricing</a></li>
-                    </ul>
-                </div>
-                <div class="company-footer">
-                    <h2 class="footer-title">Company</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">About us</a></li>
-                        <li><a href="">Careers</a></li>
-                        <li><a href="">Blog</a></li>
-                        <li><a href="">Press</a></li>
-                    </ul>
-                </div>
-                <div class="language-footer">
-                    <h2 class="footer-title">HistoScope in</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">Georgian</a></li>
-                        <li><a href="">German</a></li>
-                        <li><a href="">French</a></li>
-                        <li><a href="">Spanish</a></li>
-                    </ul>
-                </div>
-                <div class="support-footer">
-                    <h2 class="footer-title">Support</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">Latest on COVID-19</a></li>
-                        <li><a href="">Help center</a></li>
-                        <li><a href="">Contact us</a></li>
-                        <li><a href="">FAQ</a></li>
-                    </ul>
-                </div>
-            </div>
-            <hr>
-            <div class="footer-media">
-                <i class="fa-brands fa-youtube"></i>
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-instagram"></i>
-                <i class="fa-brands fa-pinterest"></i>
-                <i class="fa-brands fa-x-twitter"></i>
-                <i class="fa-brands fa-tiktok"></i>
-            </div>
-            <div class="copyright">
-                <p>Copyright © 2024 HistoScope. All rights reserved.</p>
-            </div>
+        <div>
+          <h2>HistoScope</h2>
+          <ul>
+            <li><a href="index.html#team">Our experts</a></li>
+            <li><a href="index.html#stories">Student stories</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
         </div>
-    </footer>
-    <script src="js/lab.js"></script>
-    <script type="module" src="js/all.js"></script>
+        <div>
+          <h2>Account</h2>
+          <ul>
+            <li><a href="login.html">Log in</a></li>
+            <li><a href="register.html">Create an account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2024</span> HistoScope · A student project by Tamuna Javakhadze. Team, quotes and prices are demo content; no payments are taken.</p>
+        <p><a href="https://github.com/tamuna-javakhadze/HistoscopeClaude">Source on GitHub</a></p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

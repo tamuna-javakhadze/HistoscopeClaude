@@ -1,0 +1,392 @@
+[
+  {
+    "id": "he",
+    "name": "Hematoxylin & eosin (H&E)",
+    "group": "Routine",
+    "principle": "The standard stain of histology. Hematoxylin (with an aluminium mordant) behaves as a basic dye and binds acidic, basophilic structures such as DNA and RNA. Eosin is an acidic dye that binds basic proteins in the cytoplasm and extracellular matrix (eosinophilia).",
+    "results": [
+      {
+        "structure": "Nuclei, rough ER, ribosomes",
+        "colour": "blue-purple",
+        "swatch": "#3b2a8a"
+      },
+      {
+        "structure": "Cytoplasm, muscle, collagen",
+        "colour": "pink",
+        "swatch": "#f08fb8"
+      },
+      {
+        "structure": "Red blood cells",
+        "colour": "bright red-orange",
+        "swatch": "#e8455a"
+      }
+    ],
+    "uses": "Every tissue and organ; the first stain looked at in any slide box and in diagnostic pathology. Lipid, mucin and glycogen look empty or pale."
+  },
+  {
+    "id": "pas",
+    "name": "Periodic acid–Schiff (PAS)",
+    "group": "Histochemical",
+    "principle": "Periodic acid oxidises neighbouring hydroxyl groups of carbohydrates into aldehydes, which react with Schiff reagent to give a magenta colour. Digestion with diastase beforehand removes glycogen, so 'PAS with diastase' tells glycogen apart from mucins.",
+    "results": [
+      {
+        "structure": "Glycogen, neutral mucins, basement membranes, brush borders",
+        "colour": "magenta",
+        "swatch": "#c2187a"
+      },
+      {
+        "structure": "Nuclei (with hematoxylin counterstain)",
+        "colour": "blue",
+        "swatch": "#3b4aa0"
+      }
+    ],
+    "uses": "Goblet cells, gastric surface mucous cells, intestinal brush border, glomerular and tubular basement membranes, hepatocyte glycogen, fungal walls, cartilage matrix."
+  },
+  {
+    "id": "trichrome",
+    "name": "Masson's trichrome (and Masson–Goldner)",
+    "group": "Connective tissue",
+    "principle": "Three dyes of different molecular size compete for tissue. A red cytoplasmic dye (acid fuchsin/Ponceau) stains everything, phosphomolybdic acid then removes it from porous collagen, and aniline blue or light green fills the collagen. Iron hematoxylin stains nuclei.",
+    "results": [
+      {
+        "structure": "Collagen, bone matrix, mucus",
+        "colour": "blue or green",
+        "swatch": "#2a7fd4"
+      },
+      {
+        "structure": "Muscle, cytoplasm, keratin",
+        "colour": "red",
+        "swatch": "#d6263a"
+      },
+      {
+        "structure": "Nuclei",
+        "colour": "black-brown",
+        "swatch": "#2b1d1d"
+      }
+    ],
+    "uses": "Distinguishing collagen from smooth muscle (vessel walls, gut wall, dermis), fibrosis in liver, heart and kidney, osteoid and mineralised bone (Masson–Goldner)."
+  },
+  {
+    "id": "vangieson",
+    "name": "Van Gieson",
+    "group": "Connective tissue",
+    "principle": "A mixture of picric acid and acid fuchsin. Small picric acid molecules penetrate everywhere (yellow); the larger acid fuchsin is held only by dense collagen (red). Usually combined with Verhoeff's elastic stain (Verhoeff–Van Gieson, EVG).",
+    "results": [
+      {
+        "structure": "Collagen",
+        "colour": "red-pink",
+        "swatch": "#d8344f"
+      },
+      {
+        "structure": "Muscle, cytoplasm, red cells",
+        "colour": "yellow",
+        "swatch": "#e6c020"
+      },
+      {
+        "structure": "Elastic fibres (with Verhoeff)",
+        "colour": "black",
+        "swatch": "#111111"
+      }
+    ],
+    "uses": "Collagen versus smooth muscle in arteries, veins and the dermis; tendons and fascia."
+  },
+  {
+    "id": "elastic",
+    "name": "Elastic stains (Verhoeff, orcein, Weigert's resorcin-fuchsin)",
+    "group": "Connective tissue",
+    "principle": "Elastin has a strong affinity for iron–iodine hematoxylin complexes (Verhoeff), for orcein and for resorcin-fuchsin, which stay bound after differentiation while the rest of the tissue is decolourised.",
+    "results": [
+      {
+        "structure": "Elastic fibres and laminae",
+        "colour": "black (Verhoeff) or brown-purple (orcein)",
+        "swatch": "#2d1430"
+      }
+    ],
+    "uses": "Fenestrated lamellae of the aorta, internal and external elastic laminae of muscular arteries, elastic cartilage of the ear and epiglottis, elastic fibres of the lung and dermis."
+  },
+  {
+    "id": "silver",
+    "name": "Silver impregnation (reticulin)",
+    "group": "Metal impregnation",
+    "principle": "Silver salts are reduced to black metallic silver on certain structures. Reticular fibres (type III collagen with high carbohydrate content) are argyrophilic. Silver nitrate also outlines cell borders in surface preparations of epithelium.",
+    "results": [
+      {
+        "structure": "Reticular fibres, basement membranes",
+        "colour": "black",
+        "swatch": "#111111"
+      },
+      {
+        "structure": "Collagen type I",
+        "colour": "brown-gold",
+        "swatch": "#a8752a"
+      },
+      {
+        "structure": "Cell borders of epithelium (silver nitrate)",
+        "colour": "black lines",
+        "swatch": "#222222"
+      }
+    ],
+    "uses": "Stroma of lymph nodes, spleen, bone marrow and liver; surface view of simple squamous epithelium (mesothelium, endothelium)."
+  },
+  {
+    "id": "alcian",
+    "name": "Alcian blue",
+    "group": "Histochemical",
+    "principle": "A copper-containing cationic dye that binds acidic groups. At pH 2.5 it stains carboxylated and sulphated mucins; at pH 1.0 only sulphated ones. Often combined with PAS (AB-PAS) to separate acidic (blue) from neutral (magenta) mucins.",
+    "results": [
+      {
+        "structure": "Acidic mucins, glycosaminoglycans",
+        "colour": "turquoise blue",
+        "swatch": "#1aa3c2"
+      },
+      {
+        "structure": "Neutral mucins (with PAS)",
+        "colour": "magenta",
+        "swatch": "#c2187a"
+      }
+    ],
+    "uses": "Intestinal and respiratory goblet cells, salivary mucous acini, cartilage matrix, Wharton's jelly, mast cells."
+  },
+  {
+    "id": "toluidine",
+    "name": "Toluidine blue",
+    "group": "Metachromatic",
+    "principle": "A basic thiazine dye that stains acidic structures blue (orthochromatic). Densely packed sulphated glycosaminoglycans stack the dye molecules and shift the colour to purple-red (metachromasia).",
+    "results": [
+      {
+        "structure": "Nuclei, RNA",
+        "colour": "blue",
+        "swatch": "#2b5bc2"
+      },
+      {
+        "structure": "Mast cell granules, cartilage matrix",
+        "colour": "purple-red (metachromatic)",
+        "swatch": "#a32a8f"
+      }
+    ],
+    "uses": "Mast cells in connective tissue, cartilage matrix and the growth plate, semithin resin sections for electron microscopy, Nissl substance."
+  },
+  {
+    "id": "safranin",
+    "name": "Safranin O",
+    "group": "Histochemical",
+    "principle": "A cationic dye that binds proteoglycans in proportion to their concentration, usually counterstained with fast green.",
+    "results": [
+      {
+        "structure": "Cartilage matrix (proteoglycans)",
+        "colour": "orange-red",
+        "swatch": "#e6502a"
+      },
+      {
+        "structure": "Bone and other tissue (fast green)",
+        "colour": "green",
+        "swatch": "#2a9a5a"
+      }
+    ],
+    "uses": "Hyaline and articular cartilage, the growth plate, endochondral ossification, cartilage loss in osteoarthritis."
+  },
+  {
+    "id": "romanowsky",
+    "name": "Romanowsky stains (Wright, Giemsa, May–Grünwald–Giemsa)",
+    "group": "Blood",
+    "principle": "Mixtures of eosin with oxidised methylene blue (azures). Their combination produces the 'Romanowsky effect': purple chromatin and distinct colours for the granules of each leukocyte type.",
+    "results": [
+      {
+        "structure": "Nuclei",
+        "colour": "purple",
+        "swatch": "#5a2a9a"
+      },
+      {
+        "structure": "Red blood cells, eosinophil granules",
+        "colour": "pink-orange",
+        "swatch": "#f0907a"
+      },
+      {
+        "structure": "Basophil granules",
+        "colour": "dark blue-purple",
+        "swatch": "#2a1a6a"
+      },
+      {
+        "structure": "Lymphocyte and monocyte cytoplasm",
+        "colour": "pale blue",
+        "swatch": "#9ab8e8"
+      }
+    ],
+    "uses": "Peripheral blood smears and bone marrow aspirates: identifying neutrophils, eosinophils, basophils, lymphocytes, monocytes, platelets and blood parasites."
+  },
+  {
+    "id": "sudan",
+    "name": "Oil Red O / Sudan dyes",
+    "group": "Lipid",
+    "principle": "Lysochromes: fat-soluble dyes that are more soluble in lipid than in their solvent, so they move into fat droplets. They only work on frozen sections because paraffin processing dissolves lipid.",
+    "results": [
+      {
+        "structure": "Neutral fat (triglycerides)",
+        "colour": "red (Oil Red O, Sudan IV) or black (Sudan black)",
+        "swatch": "#d42a2a"
+      }
+    ],
+    "uses": "Adipose tissue, fatty change (steatosis) in the liver, lipid droplets in adrenal cortex and Leydig cells, myelin (Sudan black)."
+  },
+  {
+    "id": "luxol",
+    "name": "Luxol fast blue",
+    "group": "Neuro",
+    "principle": "A copper phthalocyanine dye that binds the phospholipids of myelin. Usually combined with cresyl violet (Klüver–Barrera) so that neurons are also visible.",
+    "results": [
+      {
+        "structure": "Myelin, white matter",
+        "colour": "blue",
+        "swatch": "#1a5fd4"
+      },
+      {
+        "structure": "Neurons and Nissl substance (cresyl violet)",
+        "colour": "violet",
+        "swatch": "#7a3ab8"
+      }
+    ],
+    "uses": "White versus grey matter in the spinal cord and brain, myelinated fibres in peripheral nerves, demyelinating disease."
+  },
+  {
+    "id": "nissl",
+    "name": "Nissl stain (cresyl violet)",
+    "group": "Neuro",
+    "principle": "Basic aniline dyes bind the RNA of rough endoplasmic reticulum, which forms the Nissl bodies of neurons, and the DNA of nuclei.",
+    "results": [
+      {
+        "structure": "Nissl bodies, neuronal cell bodies",
+        "colour": "violet-blue",
+        "swatch": "#6a3ab8"
+      },
+      {
+        "structure": "Glial nuclei",
+        "colour": "dark blue dots",
+        "swatch": "#2a2a7a"
+      }
+    ],
+    "uses": "Neuron cell bodies in the cerebral and cerebellar cortex, spinal cord grey matter (anterior horn motor neurons) and ganglia; cytoarchitecture of brain layers."
+  },
+  {
+    "id": "golgi",
+    "name": "Golgi method (silver chromate)",
+    "group": "Neuro",
+    "principle": "Tissue is hardened in potassium dichromate and then exposed to silver nitrate. Black silver chromate precipitates in a random few percent of neurons, filling them completely.",
+    "results": [
+      {
+        "structure": "Whole neurons: cell body, dendrites, spines, axon",
+        "colour": "black",
+        "swatch": "#111111"
+      },
+      {
+        "structure": "Background",
+        "colour": "yellow-brown",
+        "swatch": "#d8b060"
+      }
+    ],
+    "uses": "Showing the full shape of neurons such as cerebral pyramidal cells and cerebellar Purkinje cells, and astrocytes."
+  },
+  {
+    "id": "ironhem",
+    "name": "Iron hematoxylin (Heidenhain, Weigert)",
+    "group": "Special",
+    "principle": "Hematoxylin mordanted with iron salts gives an intense blue-black that resists acids. Heidenhain's version is progressively differentiated to pick out fine structures.",
+    "results": [
+      {
+        "structure": "Nuclei, striations (A bands), intercalated discs, mitochondria",
+        "colour": "blue-black",
+        "swatch": "#1a1a3a"
+      }
+    ],
+    "uses": "Cross-striations of skeletal and cardiac muscle, intercalated discs, cilia and basal bodies; nuclear counterstain in trichrome and Van Gieson."
+  },
+  {
+    "id": "prussian",
+    "name": "Perls' Prussian blue",
+    "group": "Pigments & minerals",
+    "principle": "Acid releases ferric iron from haemosiderin, which then reacts with potassium ferrocyanide to form insoluble blue ferric ferrocyanide.",
+    "results": [
+      {
+        "structure": "Ferric iron, haemosiderin",
+        "colour": "bright blue",
+        "swatch": "#1a4ad4"
+      },
+      {
+        "structure": "Nuclei (nuclear fast red)",
+        "colour": "red",
+        "swatch": "#c22a3a"
+      }
+    ],
+    "uses": "Iron stores in bone marrow macrophages, splenic red pulp, Kupffer cells and hepatocytes, 'heart failure cells' in the lung."
+  },
+  {
+    "id": "vonkossa",
+    "name": "Von Kossa",
+    "group": "Pigments & minerals",
+    "principle": "Silver ions replace calcium in calcium phosphate and carbonate deposits and are reduced to black metallic silver by light.",
+    "results": [
+      {
+        "structure": "Mineralised (calcified) matrix",
+        "colour": "black",
+        "swatch": "#111111"
+      },
+      {
+        "structure": "Osteoid and soft tissue (counterstain)",
+        "colour": "pink-red",
+        "swatch": "#e06070"
+      }
+    ],
+    "uses": "Mineralised versus unmineralised bone (osteoid), calcified cartilage at the growth plate, pathological calcification."
+  },
+  {
+    "id": "congo",
+    "name": "Congo red",
+    "group": "Pigments & minerals",
+    "principle": "The dye aligns along the beta-pleated sheets of amyloid fibrils, so stained deposits show apple-green birefringence under polarised light.",
+    "results": [
+      {
+        "structure": "Amyloid",
+        "colour": "pink-red; apple-green under polarised light",
+        "swatch": "#e04a6a"
+      }
+    ],
+    "uses": "Amyloid deposits in kidney glomeruli, vessels, heart, spleen and islets of Langerhans."
+  },
+  {
+    "id": "ihc",
+    "name": "Immunohistochemistry (IHC)",
+    "group": "Immuno",
+    "principle": "An antibody binds a specific protein in the section. A linked enzyme (usually peroxidase) converts DAB into a brown deposit, or a fluorescent label is used (immunofluorescence). Hematoxylin is the counterstain.",
+    "results": [
+      {
+        "structure": "Target antigen (DAB)",
+        "colour": "brown",
+        "swatch": "#8a5a2a"
+      },
+      {
+        "structure": "Nuclei (counterstain)",
+        "colour": "blue",
+        "swatch": "#3b4aa0"
+      }
+    ],
+    "uses": "Identifying cell types: insulin/glucagon in islets, hormones in pituitary cells, cytokeratin in epithelia, desmin in muscle, CD markers on lymphocytes, GFAP in astrocytes, S-100 in Schwann cells."
+  },
+  {
+    "id": "phase",
+    "name": "Phase-contrast & unstained preparations",
+    "group": "Technique",
+    "principle": "Not a stain: phase-contrast optics turn small differences in refractive index into differences in brightness, so living or unstained cells become visible. Ground sections of bone are also viewed unstained.",
+    "results": [
+      {
+        "structure": "Dense structures",
+        "colour": "dark",
+        "swatch": "#333333"
+      },
+      {
+        "structure": "Thin or watery structures",
+        "colour": "light with bright halos",
+        "swatch": "#dddddd"
+      }
+    ],
+    "uses": "Living cells in culture, fresh smears, unstained sections; ground bone sections showing osteons, lacunae and canaliculi."
+  }
+]

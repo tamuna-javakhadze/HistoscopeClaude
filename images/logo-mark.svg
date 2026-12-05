@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HistoScope">
+  <g stroke="#6200ff" stroke-width="3.5" stroke-linecap="round" fill="none">
+    <path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/>
+    <path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/>
+  </g>
+  <circle cx="31" cy="29" r="9" fill="#6200ff"/>
+  <circle cx="31" cy="29" r="3.5" fill="#00e69a"/>
+</svg>

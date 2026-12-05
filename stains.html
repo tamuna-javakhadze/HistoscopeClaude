@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staining methods | HistoScope</title>
+  <meta name="description" content="Histological staining methods explained: H&E, PAS, trichrome, silver, elastic, Romanowsky, Nissl, IHC and more, with colours and uses.">
+  <meta name="author" content="Tamuna Javakhadze">
+  <meta name="theme-color" content="#6200ff">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HistoScope">
+  <meta property="og:title" content="Staining methods | HistoScope">
+  <meta property="og:description" content="Histological staining methods explained: H&E, PAS, trichrome, silver, elastic, Romanowsky, Nissl, IHC and more, with colours and uses.">
+  <meta property="og:url" content="https://tamuna-javakhadze.github.io/final-project-3/stains.html">
+  <meta property="og:image" content="https://tamuna-javakhadze.github.io/final-project-3/images/hero-slider/1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles/main.css">
+  <script>
+    // Apply the saved (or system) theme before the page paints.
+    document.documentElement.dataset.theme = localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/stains.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="HistoScope home">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/><path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/></g><circle cx="31" cy="29" r="9" fill="currentColor"/><circle cx="31" cy="29" r="3.5" class="logo__nucleus"/></svg><span class="logo__word">Histo<b>Scope</b></span>
+      </a>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="chapters.html">Chapters</a></li>
+          <li><a class="nav__link" href="lab.html">Slide Lab</a></li>
+          <li><a class="nav__link" href="quiz.html">Quiz</a></li>
+          <li><a class="nav__link" href="stains.html">Stains</a></li>
+          <li><a class="nav__link" href="pricing.html">Pricing</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--outline" href="login.html">Log in</a>
+          <a class="btn btn--primary" href="register.html">Register</a>
+        </div>
+      </nav>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch light/dark theme">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+      </button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Staining methods</span>
+        <h1>How tissues get their <span>colours</span></h1>
+        <p class="lead">20 methods used in histology and pathology: how each one works, the colours it gives and which tissues and organs it is used for. Every slide in the Slide Lab links back here.</p>
+      </div>
+    </section>
+    <section class="container stains-layout" style="padding-bottom:5rem">
+      <aside class="stains-aside">
+        <div class="chips chips--wrap" id="stain-groups" role="group" aria-label="Filter by group"></div>
+        <nav aria-label="Stains"><ol id="stain-nav" class="stain-nav"></ol></nav>
+      </aside>
+      <div id="stain-guide" class="stain-guide"><div class="skeleton"></div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo logo--footer" aria-label="HistoScope home"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/><path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/></g><circle cx="31" cy="29" r="9" fill="currentColor"/><circle cx="31" cy="29" r="3.5" class="logo__nucleus"/></svg><span class="logo__word">Histo<b>Scope</b></span></a>
+          <p>Learn microscopic anatomy with real slides, clear explanations and quick quizzes.</p>
+        </div>
+        <div>
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="chapters.html">Chapters &amp; clinical notes</a></li>
+            <li><a href="lab.html">Slide Lab</a></li>
+            <li><a href="quiz.html">Quizzes</a></li>
+            <li><a href="stains.html">Staining methods</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>HistoScope</h2>
+          <ul>
+            <li><a href="index.html#team">Our experts</a></li>
+            <li><a href="index.html#stories">Student stories</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Account</h2>
+          <ul>
+            <li><a href="login.html">Log in</a></li>
+            <li><a href="register.html">Create an account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2024</span> HistoScope · A student project by Tamuna Javakhadze. Team, quotes and prices are demo content; no payments are taken.</p>
+        <p><a href="https://github.com/tamuna-javakhadze/HistoscopeClaude">Source on GitHub</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

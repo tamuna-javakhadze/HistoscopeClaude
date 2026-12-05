@@ -1,153 +1,81 @@
-// form
-const form = document.getElementById('form');
+// Register page
+import {
+  setupForm, setupPasswordToggles, setupDemoLinks, showFormError, setBusy, setFieldError,
+  PATTERNS, PASSWORD_RULES, passwordScore,
+} from "./forms.js";
+import { api, getMe } from "./api.js";
 
-form.addEventListener("submit", function(e){
-  e.preventDefault();
-  let error = {}
+const form = document.getElementById("register-form");
+const password = document.getElementById("password");
+const strength = document.getElementById("strength");
 
-  const firstNameValue = document.getElementById('first-name').value;
-  if(firstNameValue === ""){
-    error.firstname = "please fill out the field above";
-  }
+setupPasswordToggles();
+setupDemoLinks();
 
-  const lastNameValue = document.getElementById('last-name').value;
-  if(lastNameValue === ""){
-    error.lastname = "please fill out the field above";
-  }
+// Plan chosen on the pricing page (register.html?plan=premium&billing=yearly)
+const params = new URLSearchParams(location.search);
+const planId = ["free", "basic", "premium"].includes(params.get("plan")) ? params.get("plan") : "free";
+const billing = params.get("billing") === "yearly" && planId !== "free" ? "yearly" : "monthly";
+if (params.get("plan")) {
+  const note = document.getElementById("plan-note");
+  note.textContent = `Selected plan: ${planId[0].toUpperCase() + planId.slice(1)}${billing === "yearly" ? " (yearly)" : ""}`;
+  note.hidden = false;
+}
 
-  const emailValue = document.getElementById('email').value;
-  if(emailValue === ""){
-    error.email = "please fill out the field above";
-  }
+// Already logged in? Go to the account page.
+getMe().then(({ user }) => { if (user) location.replace("account.html"); });
 
-  const usernameValue = document.getElementById('username').value;
-  if(usernameValue === ""){
-    error.username = "please fill out the field above";
-  }
-
-  const passwordValue = document.getElementById('password').value;
-  if(passwordValue === ""){
-    error.password = "please fill out this field above";
-  }
-
-  const passwordValue2 = document.getElementById('password2').value;
-  if(passwordValue !== passwordValue2){
-    error.password2 = "password doesn't match";
-  }
-
-  // clear error text
-  document.querySelectorAll(".error").forEach((item) => {
-    item.innerText = "";
+// Live password-strength meter
+password.addEventListener("input", () => {
+  const value = password.value;
+  strength.dataset.score = value ? passwordScore(value) : 0;
+  strength.querySelectorAll("[data-rule]").forEach((li) => {
+    li.classList.toggle("ok", PASSWORD_RULES[li.dataset.rule](value));
   });
-
-  // show error text
-  for(let key in error){
-    let p = document.getElementById('error_' + key);
-    if(p){
-      p.textContent = error[key];
-    }
-  }
-  
-  // submit
-  if(Object.keys(error).length == 0){
-    form.submit();
-  }
 });
 
-// email regex
-const emailInput = document.getElementById('email');
+document.getElementById("password2").dataset.depends = "password";
 
-emailInput.addEventListener('keyup', function(){
-  const emailInputValue = emailInput.value;
-  const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
-  const emailError = document.getElementById('error-email');
+const required = (label) => (v) => (v ? "" : `Please enter your ${label}.`);
 
-  if(emailInputValue.match(emailRegex)){
-    emailError.innerText = "email is valid";
-    emailError.style.color = "green";
-    emailInput.style.border = "solid 2px green";
-  }else{
-    emailError.innerText = "email is invalid";
-    emailError.style.color = "red";
-    emailInput.style.border = "solid 2px red";
+// Server field names -> input ids
+const FIELD_IDS = { firstName: "first-name", lastName: "last-name", email: "email", username: "username", password: "password", terms: "terms" };
+
+setupForm(form, {
+  "first-name": required("first name"),
+  "last-name": required("last name"),
+  email: (v) => (!v ? "Please enter your email." : PATTERNS.email.test(v) ? "" : "That doesn't look like a valid email address."),
+  username: (v) => (!v ? "Please choose a username." :
+    PATTERNS.username.test(v) ? "" : "3–20 characters: letters, numbers, dots, dashes or underscores (no spaces)."),
+  password: (v) => (!v ? "Please choose a password." :
+    passwordScore(v) === 4 ? "" : "Your password needs to meet all four requirements above."),
+  password2: (v, f) => (!v ? "Please repeat your password." :
+    v === f.password.value.trim() ? "" : "Passwords don't match."),
+  terms: (v) => (v ? "" : "Please accept the terms to continue."),
+}, async (data) => {
+  showFormError(form, "");
+  setBusy(form, true, "Creating your account…");
+  try {
+    await api("/register", {
+      method: "POST",
+      body: {
+        firstName: data.get("first-name"),
+        lastName: data.get("last-name"),
+        email: data.get("email"),
+        username: data.get("username"),
+        password: data.get("password"),
+        terms: data.get("terms") === "on",
+        plan: planId,
+        billing,
+      },
+    });
+    location.href = "account.html?welcome=1";
+  } catch (err) {
+    // e.g. "email already exists": show it under the right field
+    const fields = Object.entries(err.fields || {});
+    fields.forEach(([name, message]) => setFieldError(form, FIELD_IDS[name], message));
+    showFormError(form, err.message);
+    setBusy(form, false);
+    if (fields.length) document.getElementById(FIELD_IDS[fields[0][0]])?.focus();
   }
-  if(emailInputValue === ""){
-    emailError.innerHTML = "";
-    emailInput.style.border = "solid 1px #ddd";
-  }
-});
-
-// password regex
-const passwordInput = document.getElementById('password');
-
-passwordInput.addEventListener('keyup', function(){
-  const passwordValue = passwordInput.value;
-  const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
-  const passwordError = document.getElementById('error-password');
-
-  if(passwordValue.match(passwordRegex)){
-    passwordError.innerText = "password is valid"
-    passwordError.style.color = "green";
-    passwordInput.style.border = "solid 2px green";
-  }else{
-    passwordError.innerText = "password must contain at least 8 characters, 1 uppercase/lowercase letter, 1 digit and 1 special character(e.g., !@#$%^&*)";
-    passwordError.style.color = "red";
-    passwordInput.style.border = "solid 2px red";
-  }
-  if(passwordValue === ""){
-    passwordError.innerHTML = "";
-    passwordInput.style.border = "solid 1px #ddd";
-  }
-})
-
-// username regex
-const usernameInput = document.getElementById('username');
-
-usernameInput.addEventListener('keyup', function(){
-    const usernameValue = usernameInput.value;
-    const usernameRegex = /^[^\s]+$/;
-    const usernameError = document.getElementById('error-username');
-  
-    if(usernameValue.match(usernameRegex)){
-      usernameError.innerText = "username is valid"
-      usernameError.style.color = "green";
-      usernameInput.style.border = "solid 2px green";
-    }else{
-      usernameError.innerText = "username must not contain empty spaces";
-      usernameError.style.color = "red";
-      usernameInput.style.border = "solid 2px red";
-    }
-    if(usernameValue === ""){
-      usernameError.innerHTML = "";
-      usernameInput.style.border = "solid 1px #ddd";
-    }
-});
-
-// show/hide icon
-const icon1 = document.getElementById('show-icon1');
-const icon2 = document.getElementById('show-icon2');
-
-icon1.addEventListener("click", function(){
-    const passwordValue = document.getElementById('password');
-    if(passwordValue.type == "password"){
-        passwordValue.setAttribute("type", "text");
-        icon1.classList.remove("fa-eye");
-        icon1.classList.add("fa-eye-slash");
-    }else{
-        passwordValue.setAttribute("type", "password");
-        icon1.classList.add("fa-eye");
-        icon1.classList.remove("fa-eye-slash");
-    }
-});
-icon2.addEventListener("click", function(){
-    const passwordValue2 = document.getElementById('password2');
-    if(passwordValue2.type == "password"){
-        passwordValue2.setAttribute("type", "text");
-        icon2.classList.remove("fa-eye");
-        icon2.classList.add("fa-eye-slash");
-    }else{
-        passwordValue2.setAttribute("type", "password");
-        icon2.classList.add("fa-eye");
-        icon2.classList.remove("fa-eye-slash");
-    }
 });

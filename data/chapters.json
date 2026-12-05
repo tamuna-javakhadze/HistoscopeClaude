@@ -1,0 +1,1045 @@
+[
+  {
+    "id": 1,
+    "title": "Histology & its methods of study",
+    "year": 1,
+    "summary": "Histology is the study of tissues and how their cells and extracellular matrix are organised. Because living tissue is too thick and colourless to study directly, it is fixed, embedded, cut into thin sections and stained. Light microscopy, electron microscopy and molecule-specific methods such as immunohistochemistry and in situ hybridisation each answer different questions, and every technique leaves artefacts that must be recognised when sections are interpreted.",
+    "keyPoints": [
+      "Routine preparation: fixation (usually formalin), dehydration, clearing, paraffin embedding, sectioning at a few micrometres and staining.",
+      "Frozen sections are fast and preserve lipids and enzymes, which makes them useful during surgery.",
+      "Basophilic structures (nuclei, rough ER) bind basic dyes such as hematoxylin; acidophilic structures bind acidic dyes such as eosin.",
+      "Transmission EM resolves structures about 1000 times smaller than light microscopy; scanning EM shows surfaces in three dimensions.",
+      "Immunohistochemistry uses labelled antibodies to locate a specific protein; in situ hybridisation locates specific DNA or RNA sequences.",
+      "A section is a thin two-dimensional slice: a single structure can look completely different depending on the plane of section."
+    ],
+    "clinical": [
+      {
+        "title": "Biopsies and frozen sections",
+        "text": "Tissue removed during surgery can be frozen and sectioned within minutes, so a pathologist can tell the surgeon whether a lesion is malignant or whether the margins are clear while the patient is still on the table. The definitive diagnosis is then made on paraffin sections."
+      },
+      {
+        "title": "Histochemistry in diagnosis",
+        "text": "Special stains answer specific clinical questions: Perls' Prussian blue shows iron overload or deficiency in marrow and liver, PAS with diastase distinguishes glycogen from mucin, and Congo red identifies amyloid deposits."
+      },
+      {
+        "title": "Immunohistochemistry and tumour typing",
+        "text": "When a tumour is poorly differentiated, antibodies against cell-type proteins (cytokeratins for epithelia, desmin for muscle, CD markers for lymphocytes) reveal its origin and guide treatment. Hormone-receptor staining of breast cancer decides whether hormonal therapy will help."
+      },
+      {
+        "title": "In situ hybridisation for viruses",
+        "text": "Labelled probes can detect viral DNA inside infected cells, for example human papillomavirus in genital warts and cervical lesions, linking a histological finding to its infectious cause."
+      }
+    ],
+    "slides": []
+  },
+  {
+    "id": 2,
+    "title": "The cytoplasm",
+    "year": 1,
+    "summary": "Cells share a common set of membrane-bound organelles and a cytoskeleton, but differentiated cells emphasise different ones: plasma cells are full of rough ER, steroid-secreting cells of smooth ER and mitochondria, and phagocytes of lysosomes. Understanding organelles explains staining patterns in the light microscope and the mechanisms of many diseases.",
+    "keyPoints": [
+      "The plasma membrane is a lipid bilayer with integral and peripheral proteins; receptors on it trigger intracellular signalling.",
+      "Rough ER synthesises secretory and membrane proteins; smooth ER makes lipids and steroids, detoxifies drugs and stores calcium.",
+      "The Golgi apparatus modifies, sorts and packages proteins; lysosomes digest material using acid hydrolases.",
+      "Proteasomes degrade ubiquitin-tagged proteins; peroxisomes oxidise fatty acids and break down hydrogen peroxide.",
+      "Mitochondria produce ATP, contain their own circular DNA and are inherited from the mother.",
+      "The cytoskeleton consists of microtubules (transport, cilia, mitotic spindle), actin microfilaments (movement, microvilli) and cell-type-specific intermediate filaments.",
+      "Inclusions include glycogen, lipid droplets and pigments such as lipofuscin, melanin and haemosiderin."
+    ],
+    "clinical": [
+      {
+        "title": "Lysosomal storage diseases",
+        "text": "A missing lysosomal enzyme lets its substrate accumulate inside cells. In Tay-Sachs disease gangliosides build up in neurons; in Gaucher disease glucocerebroside fills macrophages; in I-cell disease enzymes are not tagged with mannose-6-phosphate and are secreted instead of reaching lysosomes."
+      },
+      {
+        "title": "Mitochondrial disorders",
+        "text": "Mutations in mitochondrial DNA are inherited through the mother and affect tissues with high energy demands. In MERRF, skeletal muscle shows 'ragged red fibres' packed with abnormal mitochondria, accompanied by epilepsy and weakness."
+      },
+      {
+        "title": "Microtubule drugs in cancer",
+        "text": "Colchicine, vinblastine and taxol interfere with microtubule assembly or disassembly. By stopping the mitotic spindle they halt rapidly dividing cancer cells, which is why they are used in chemotherapy (and why hair and gut lining are side-effect targets)."
+      },
+      {
+        "title": "Protein aggregates and quality control",
+        "text": "When proteasomes and ER quality control fail, misfolded proteins accumulate as aggregates. These deposits are a feature of neurodegenerative disorders such as Alzheimer and Parkinson disease."
+      },
+      {
+        "title": "Intermediate filaments in diagnosis",
+        "text": "Because each cell type expresses its own intermediate filament (keratins in epithelia, vimentin in mesenchymal cells, desmin in muscle, GFAP in astrocytes), staining for them helps identify the origin of a metastatic tumour."
+      }
+    ],
+    "slides": []
+  },
+  {
+    "id": 3,
+    "title": "The nucleus",
+    "year": 1,
+    "summary": "The nucleus contains the genome packaged as chromatin, surrounded by a double nuclear envelope with pores. Cells pass through a regulated cycle of growth, DNA replication and mitosis, controlled by cyclins and checkpoints. Meiosis produces haploid gametes, and apoptosis removes unwanted cells without inflammation. Errors in any of these processes underlie cancer and chromosomal disorders.",
+    "keyPoints": [
+      "Heterochromatin is condensed and transcriptionally inactive; euchromatin is open and active. The nucleolus makes ribosomal RNA.",
+      "The nuclear lamina (lamins) supports the envelope; nuclear pores control traffic between nucleus and cytoplasm.",
+      "Cell cycle: G1 (growth), S (DNA replication), G2 (preparation) and M (mitosis); quiescent cells sit in G0.",
+      "Mitosis: prophase, metaphase, anaphase and telophase, followed by cytokinesis.",
+      "Meiosis has two divisions; crossing-over in prophase I creates genetic diversity and the result is four haploid cells.",
+      "Apoptosis is programmed cell death driven by caspases: the cell shrinks, chromatin condenses and fragments, and phagocytes remove apoptotic bodies.",
+      "Stem cells in niches renew tissues; tissues are classed as static, stable or continuously renewing."
+    ],
+    "clinical": [
+      {
+        "title": "Barr body and karyotyping",
+        "text": "In female cells one X chromosome is inactivated and appears as a dark Barr body at the nuclear edge. Counting Barr bodies and karyotyping cultured fetal cells help diagnose sex-chromosome and other chromosomal abnormalities."
+      },
+      {
+        "title": "Non-disjunction and Down syndrome",
+        "text": "If homologous chromosomes or sister chromatids fail to separate during meiosis, a gamete receives an extra chromosome. Trisomy 21 (Down syndrome) is the commonest example and becomes more frequent with maternal age."
+      },
+      {
+        "title": "Oncogenes and tumour suppressors",
+        "text": "Mutated proto-oncogenes drive uncontrolled proliferation, while loss of tumour-suppressor genes removes the brakes. Retinoblastoma, an eye cancer of children, revealed the RB gene that normally blocks the G1-to-S transition."
+      },
+      {
+        "title": "Apoptosis and cancer",
+        "text": "Many cancer cells switch off apoptosis genes (for example by overexpressing anti-apoptotic BCL-2), so damaged cells survive and accumulate further mutations."
+      },
+      {
+        "title": "Lamin mutations and progeria",
+        "text": "Mutations in the gene for lamin A destabilise the nuclear envelope and cause a form of progeria, a syndrome of dramatically premature ageing."
+      },
+      {
+        "title": "Nuclear features of malignancy",
+        "text": "Malignant cells often have enlarged, irregular, very dark (hyperchromatic) nuclei, prominent nucleoli and abnormal mitoses, features pathologists use to grade tumours."
+      }
+    ],
+    "slides": []
+  },
+  {
+    "id": 4,
+    "title": "Epithelial tissue",
+    "year": 1,
+    "summary": "Epithelia are sheets of tightly joined cells that cover surfaces, line cavities and form glands. They rest on a basement membrane, have no blood vessels and are polarised, with distinct apical, lateral and basal domains. They are classified by the number of layers and the shape of the surface cells, and their apical specialisations (microvilli, stereocilia, cilia) reflect their functions.",
+    "keyPoints": [
+      "Junctions: tight junctions seal, adherens junctions and desmosomes anchor, gap junctions communicate, hemidesmosomes attach to the basal lamina.",
+      "Covering epithelia: simple squamous, cuboidal and columnar; pseudostratified; stratified squamous (keratinised or not), cuboidal and columnar; transitional (urothelium).",
+      "Microvilli increase absorptive surface; cilia (9+2 axoneme) move fluid; stereocilia are long microvilli in the epididymis and inner ear.",
+      "Glands are exocrine (with ducts) or endocrine (into blood); secretion is merocrine, apocrine or holocrine.",
+      "Myoepithelial cells contract to expel secretion from glands.",
+      "Epithelia are renewed continuously by stem cells, quickly in the gut and skin."
+    ],
+    "clinical": [
+      {
+        "title": "Blistering diseases",
+        "text": "In pemphigus vulgaris autoantibodies attack desmosomal cadherins, so cells of the epidermis and oral mucosa separate and fragile blisters form. In bullous pemphigoid the antibodies target hemidesmosomes, lifting the whole epidermis off the dermis."
+      },
+      {
+        "title": "Bacterial toxins and tight junctions",
+        "text": "Some bacterial enterotoxins bind tight-junction proteins (claudins) and open the paracellular route, causing fluid loss into the gut lumen and diarrhoea."
+      },
+      {
+        "title": "Celiac disease",
+        "text": "Gluten triggers an immune reaction in the small-intestinal mucosa; microvilli and then villi are lost, the absorptive surface shrinks and malabsorption follows."
+      },
+      {
+        "title": "Kartagener syndrome (primary ciliary dyskinesia)",
+        "text": "Mutations in dynein arms make cilia and flagella immotile. Patients have chronic sinus and lung infections because mucus is not cleared, male infertility from immotile sperm, and often situs inversus."
+      },
+      {
+        "title": "Metaplasia in smokers",
+        "text": "Chronic irritation from smoking increases goblet cells and can replace ciliated respiratory epithelium with stratified squamous epithelium. This metaplasia is reversible but reduces mucus clearance."
+      },
+      {
+        "title": "Carcinomas and dysplasia",
+        "text": "Malignant tumours of epithelia are carcinomas (adenocarcinomas when glandular). Dysplasia, disordered growth confined above the basement membrane, can progress to carcinoma in situ and then invasive cancer once the basement membrane is breached."
+      }
+    ],
+    "slides": [
+      1,
+      31,
+      32,
+      33,
+      34,
+      35,
+      70,
+      24
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Connective tissue",
+    "year": 1,
+    "summary": "Connective tissue supports and binds other tissues. It consists of cells (resident fibroblasts plus wandering immune cells) and an extracellular matrix of fibres and ground substance. Its composition varies from loose areolar tissue to dense regular tendon, and it is the site of inflammation, repair and many inherited disorders of collagen and elastin.",
+    "keyPoints": [
+      "Fibroblasts make collagen, elastic fibres and ground substance; macrophages, mast cells, plasma cells and leukocytes defend.",
+      "Collagen type I (skin, bone, tendon), II (cartilage), III (reticular fibres), IV (basal lamina).",
+      "Collagen synthesis needs hydroxylation of proline and lysine, which requires vitamin C.",
+      "Elastic fibres are elastin deposited on a fibrillin scaffold.",
+      "Ground substance: glycosaminoglycans, proteoglycans and adhesive glycoproteins such as fibronectin and laminin.",
+      "Types: loose (areolar), dense irregular, dense regular, reticular and mucous connective tissue."
+    ],
+    "clinical": [
+      {
+        "title": "Scurvy",
+        "text": "Without vitamin C, collagen cannot be hydroxylated and forms unstable fibres. Gums bleed, wounds fail to heal, teeth loosen and capillaries rupture easily."
+      },
+      {
+        "title": "Ehlers-Danlos and osteogenesis imperfecta",
+        "text": "Defects in collagen genes or processing enzymes produce hyperextensible skin and lax joints (Ehlers-Danlos syndromes) or fragile bones (osteogenesis imperfecta, a type I collagen disorder)."
+      },
+      {
+        "title": "Marfan syndrome",
+        "text": "Mutations in fibrillin-1 weaken elastic fibres. Patients are tall with long limbs and lax joints, the lens may dislocate, and the aorta can dilate and rupture."
+      },
+      {
+        "title": "Keloids",
+        "text": "Some people, especially those with darker skin, produce excessive collagen in healing skin wounds, forming raised scars that extend beyond the original wound."
+      },
+      {
+        "title": "Mast cells, histamine and allergy",
+        "text": "Cross-linking of IgE on mast cells releases histamine and other mediators that increase vascular permeability and contract smooth muscle, producing hives, oedema and, if systemic, anaphylaxis."
+      },
+      {
+        "title": "Oedema",
+        "text": "When more fluid leaves capillaries than lymphatics and venules can remove (raised venous pressure, low plasma protein, blocked lymph vessels or inflammation), water accumulates in the connective tissue as oedema."
+      }
+    ],
+    "slides": [
+      2,
+      36,
+      37,
+      38
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Adipose tissue",
+    "year": 1,
+    "summary": "Adipose tissue stores energy as triglyceride, insulates, cushions organs and acts as an endocrine organ. White fat cells are unilocular, with a single large lipid droplet, and secrete leptin and other adipokines. Brown fat cells are multilocular and rich in mitochondria containing thermogenin, producing heat, especially in newborns.",
+    "keyPoints": [
+      "White adipocytes: one lipid droplet pushes the nucleus to the edge ('signet ring' look in sections).",
+      "Lipoprotein lipase on capillaries frees fatty acids for storage; hormone-sensitive lipase releases them when energy is needed.",
+      "Leptin signals satiety to the hypothalamus; adipose tissue also secretes adiponectin and inflammatory cytokines.",
+      "Brown adipocytes: many small droplets, many mitochondria and uncoupling protein 1 (thermogenin) for non-shivering heat production.",
+      "Sympathetic noradrenaline stimulates lipolysis and brown-fat thermogenesis."
+    ],
+    "clinical": [
+      {
+        "title": "Obesity",
+        "text": "Adult obesity mainly involves enlargement of existing adipocytes (hypertrophy), whereas excess nutrition in childhood can also increase their number. Most obese people have high leptin levels but are resistant to its effect."
+      },
+      {
+        "title": "Adipokines and metabolic disease",
+        "text": "Visceral fat secretes inflammatory cytokines and less adiponectin, contributing to insulin resistance, type 2 diabetes and atherosclerosis."
+      },
+      {
+        "title": "Lipomas and liposarcomas",
+        "text": "Benign tumours of white fat cells (lipomas) are common soft lumps under the skin; malignant liposarcomas are rare."
+      },
+      {
+        "title": "Brown fat in newborns",
+        "text": "Neonates rely on brown fat around the neck, shoulders and kidneys to stay warm without shivering, which is why premature babies with little brown fat are prone to hypothermia."
+      }
+    ],
+    "slides": [
+      7
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Cartilage",
+    "year": 1,
+    "summary": "Cartilage is a firm, flexible connective tissue made by chondrocytes that sit in lacunae within an extracellular matrix rich in collagen and proteoglycans. It has no blood vessels, nerves or lymphatics, so nutrients diffuse from the surrounding perichondrium or synovial fluid. Hyaline, elastic and fibrocartilage differ in their fibres and locations.",
+    "keyPoints": [
+      "Hyaline cartilage: type II collagen and aggrecan; found in articular surfaces, airways, costal cartilage and the fetal skeleton.",
+      "Elastic cartilage: adds elastic fibres; found in the auricle, external auditory canal, auditory tube and epiglottis.",
+      "Fibrocartilage: type I collagen bundles, no perichondrium; intervertebral discs, pubic symphysis and menisci.",
+      "Growth is appositional (from the perichondrium) or interstitial (division of chondrocytes, forming isogenous groups).",
+      "Avascularity means cartilage repairs very poorly; damaged areas are replaced by fibrocartilage or scar."
+    ],
+    "clinical": [
+      {
+        "title": "Osteoarthritis",
+        "text": "With age and wear, articular hyaline cartilage loses proteoglycans, cracks and thins. Joints become painful and stiff, and bone may rub on bone."
+      },
+      {
+        "title": "Poor cartilage repair",
+        "text": "Because chondrocytes are trapped and there are no blood vessels to bring repair cells, injured articular cartilage heals mainly with inferior fibrocartilage; transplants of cultured chondrocytes are one experimental solution."
+      },
+      {
+        "title": "Genetic cartilage disorders",
+        "text": "Mutations affecting type II collagen, aggrecan or growth-plate signalling (such as FGFR3 in achondroplasia) produce short limbs and joint deformities."
+      },
+      {
+        "title": "Chondromas and chondrosarcomas",
+        "text": "Cartilage cells can form benign chondromas or slow-growing malignant chondrosarcomas that still produce recognisable cartilage matrix."
+      },
+      {
+        "title": "Calcification with age",
+        "text": "Hyaline cartilage, for example in the costal cartilages and larynx, tends to calcify in older people, which can be seen on X-ray."
+      }
+    ],
+    "slides": [
+      6,
+      39,
+      40
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Bone",
+    "year": 1,
+    "summary": "Bone is a mineralised connective tissue that supports the body, protects organs, houses marrow and stores calcium and phosphate. Osteoblasts make the matrix, osteocytes maintain it and sense load, and osteoclasts resorb it. Bone forms by intramembranous or endochondral ossification and is constantly remodelled throughout life under mechanical and hormonal control.",
+    "keyPoints": [
+      "Matrix: type I collagen (osteoid) mineralised with hydroxyapatite.",
+      "Osteoblasts line forming surfaces; osteocytes in lacunae communicate through canaliculi; osteoclasts are multinucleated, monocyte-derived and resorb bone in Howship's lacunae.",
+      "Compact bone is organised in osteons (Haversian systems) with central canals linked by Volkmann's canals; spongy bone forms trabeculae.",
+      "Periosteum and endosteum contain osteoprogenitor cells for growth and repair.",
+      "Intramembranous ossification forms flat skull bones; endochondral ossification replaces a cartilage model and lengthens bones at the growth plate.",
+      "PTH (via osteoblast RANKL) raises blood calcium by stimulating resorption; calcitonin inhibits osteoclasts."
+    ],
+    "clinical": [
+      {
+        "title": "Osteoporosis",
+        "text": "When resorption outpaces formation, bone mass falls and trabeculae thin. It is common after menopause (loss of oestrogen) and with immobilisation, and leads to vertebral, hip and wrist fractures."
+      },
+      {
+        "title": "Osteopetrosis",
+        "text": "Defective osteoclasts that cannot resorb bone (for example lacking a ruffled border) produce dense but brittle 'marble bones' that crowd out the marrow, causing anaemia and infections."
+      },
+      {
+        "title": "Rickets and osteomalacia",
+        "text": "Lack of vitamin D or calcium prevents mineralisation of osteoid. Children develop rickets with soft, bent bones and wide disorganised growth plates; adults develop osteomalacia."
+      },
+      {
+        "title": "Osteogenesis imperfecta",
+        "text": "Mutations in type I collagen genes make bones fragile, so patients suffer many fractures; blue sclerae and hearing loss are common."
+      },
+      {
+        "title": "Fracture repair",
+        "text": "A haematoma forms, then a soft callus of fibrocartilage bridges the gap, is replaced by woven bone (hard callus) and is finally remodelled into lamellar bone."
+      },
+      {
+        "title": "Hormones and growth",
+        "text": "Excess growth hormone before growth plates close causes gigantism, and after closure acromegaly; deficiency causes pituitary dwarfism. Sex steroids close the growth plates at puberty."
+      },
+      {
+        "title": "Rheumatoid arthritis and disc herniation",
+        "text": "In rheumatoid arthritis the synovial membrane becomes chronically inflamed and erodes cartilage and bone. In the spine, degeneration of the annulus fibrosus lets the nucleus pulposus herniate and press on nerve roots."
+      }
+    ],
+    "slides": [
+      5,
+      41
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Nerve tissue & the nervous system",
+    "year": 1,
+    "summary": "Nerve tissue consists of neurons, which conduct and process signals, and glial cells, which support, insulate and protect them. The central nervous system (brain and spinal cord) has grey and white matter wrapped in meninges and protected by a blood-brain barrier; the peripheral nervous system contains nerves and ganglia. Peripheral axons can regenerate, central ones largely cannot.",
+    "keyPoints": [
+      "Neurons: cell body with Nissl substance, dendrites receiving input and one axon starting at the axon hillock; classified as multipolar, bipolar or pseudounipolar.",
+      "Synapses transmit signals chemically using neurotransmitters released from vesicles.",
+      "CNS glia: astrocytes, oligodendrocytes (CNS myelin), microglia and ependymal cells. PNS glia: Schwann cells and satellite cells.",
+      "Myelin speeds conduction; impulses jump between nodes of Ranvier (saltatory conduction).",
+      "Meninges: dura, arachnoid and pia; CSF is made by the choroid plexus.",
+      "Nerves are wrapped in endoneurium, perineurium (blood-nerve barrier) and epineurium."
+    ],
+    "clinical": [
+      {
+        "title": "Parkinson disease",
+        "text": "Loss of dopamine-producing neurons in the substantia nigra causes tremor, rigidity and slow movement; affected neurons often contain protein aggregates called Lewy bodies."
+      },
+      {
+        "title": "Multiple sclerosis",
+        "text": "An autoimmune attack destroys CNS myelin and oligodendrocytes in patches (plaques), slowing or blocking conduction and producing episodes of visual, motor and sensory loss."
+      },
+      {
+        "title": "Alzheimer disease",
+        "text": "Extracellular amyloid plaques and intracellular neurofibrillary tangles of tau protein accompany loss of neurons and synapses in the cerebral cortex, causing progressive dementia."
+      },
+      {
+        "title": "Local anaesthetics",
+        "text": "Drugs such as lidocaine block voltage-gated sodium channels in the axon membrane, preventing action potentials so pain signals do not reach the brain."
+      },
+      {
+        "title": "Astrocytomas",
+        "text": "Most primary brain tumours arise from astrocytes and can be identified by GFAP staining; neurons themselves rarely form tumours in adults."
+      },
+      {
+        "title": "Hydrocephalus",
+        "text": "If CSF absorption is impaired or its outflow from the ventricles is blocked, the ventricles enlarge. In infants the skull expands; without treatment brain tissue is compressed."
+      },
+      {
+        "title": "Peripheral nerve regeneration",
+        "text": "After a cut, the distal axon degenerates but Schwann cells form guiding columns; regrowth succeeds only if the cut ends are aligned. Misdirected sprouts may form a painful neuroma."
+      }
+    ],
+    "slides": [
+      4,
+      27,
+      28,
+      44,
+      45
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Muscle tissue",
+    "year": 1,
+    "summary": "Muscle cells convert chemical energy into contraction using actin and myosin. Skeletal muscle is striated, multinucleated and voluntary; cardiac muscle is striated, branched and joined by intercalated discs; smooth muscle is non-striated and controls hollow organs and vessels. Their structure explains how they contract, how fast they fatigue and how well they regenerate.",
+    "keyPoints": [
+      "Sarcomere (Z line to Z line): A band (myosin length, constant), I band and H zone shorten during contraction.",
+      "Excitation-contraction coupling: action potential, T-tubules, calcium release from sarcoplasmic reticulum, calcium binds troponin, cross-bridges cycle.",
+      "Skeletal muscle triads sit at the A-I junction; cardiac dyads sit at the Z line.",
+      "Connective tissue wrappings: endomysium, perimysium, epimysium.",
+      "Smooth muscle uses dense bodies and calmodulin/myosin light-chain kinase instead of troponin.",
+      "Regeneration: skeletal muscle via satellite cells, smooth muscle by cell division, cardiac muscle hardly at all."
+    ],
+    "clinical": [
+      {
+        "title": "Myasthenia gravis",
+        "text": "Autoantibodies block and destroy acetylcholine receptors at neuromuscular junctions. Muscles weaken with use, typically starting with drooping eyelids and double vision."
+      },
+      {
+        "title": "Muscular dystrophies",
+        "text": "In Duchenne muscular dystrophy, an X-linked lack of dystrophin weakens the link between the cytoskeleton and the extracellular matrix; fibres are damaged during contraction and replaced by fat and fibrous tissue."
+      },
+      {
+        "title": "Myocardial infarction",
+        "text": "Blockage of a coronary artery kills cardiac muscle, which cannot regenerate and is replaced by a collagen scar; muscle proteins such as troponin leak into the blood and confirm the diagnosis."
+      },
+      {
+        "title": "Hypertrophy and atrophy",
+        "text": "Exercise enlarges skeletal muscle fibres (hypertrophy) by adding myofibrils; disuse or denervation shrinks them (atrophy)."
+      },
+      {
+        "title": "Leiomyomas",
+        "text": "Benign smooth muscle tumours are very common, especially in the uterus (fibroids), where they can cause heavy bleeding and pain."
+      }
+    ],
+    "slides": [
+      3,
+      25,
+      42,
+      43
+    ]
+  },
+  {
+    "id": 11,
+    "title": "The circulatory system",
+    "year": 2,
+    "summary": "The circulatory system comprises the heart, blood vessels and lymphatic vessels. Vessel walls have three tunics (intima, media, adventitia) whose thickness and composition change with function: elastic arteries smooth out pressure, muscular arteries distribute blood, arterioles control resistance, capillaries exchange material, and veins and lymphatics return fluid to the heart.",
+    "keyPoints": [
+      "Heart wall: endocardium, myocardium and epicardium; conducting system from the sinoatrial node to Purkinje fibres.",
+      "Elastic arteries have fenestrated elastic lamellae; muscular arteries a thick smooth-muscle media with internal and external elastic laminae.",
+      "Capillaries: continuous (most tissues, blood-brain barrier), fenestrated (kidney, endocrine glands, gut) and sinusoidal (liver, spleen, marrow).",
+      "Postcapillary venules are where leukocytes leave the blood.",
+      "Veins have thin walls, a thick adventitia and valves.",
+      "Lymphatic capillaries are blind-ended and highly permeable; larger lymphatics have valves."
+    ],
+    "clinical": [
+      {
+        "title": "Atherosclerosis",
+        "text": "Lipid-laden macrophages (foam cells), smooth muscle and fibrous tissue build plaques in the intima of large arteries. Plaques narrow the lumen and can rupture, triggering thrombosis, heart attack or stroke."
+      },
+      {
+        "title": "Endothelial injury and thrombosis",
+        "text": "Healthy endothelium prevents clotting; damage exposes collagen so platelets adhere and a thrombus forms, which may block the vessel or break off as an embolus."
+      },
+      {
+        "title": "Hypertension",
+        "text": "Raised peripheral resistance, mostly at the level of arterioles, thickens their walls and strains the heart, kidneys and brain."
+      },
+      {
+        "title": "Diabetic microangiopathy",
+        "text": "Chronic hyperglycaemia thickens capillary basement membranes throughout the body, damaging the retina, kidney glomeruli and peripheral nerves."
+      },
+      {
+        "title": "Valve disease",
+        "text": "Rheumatic fever and degenerative changes can scar heart valves so that they narrow (stenosis) or fail to close (regurgitation)."
+      },
+      {
+        "title": "Lymphatics and cancer spread",
+        "text": "Tumour cells and pathogens enter leaky lymphatic capillaries and are carried to lymph nodes, which is why nodes are examined when staging cancer. Blocked lymphatics cause lymphoedema."
+      }
+    ],
+    "slides": [
+      25,
+      26
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Blood",
+    "year": 1,
+    "summary": "Blood consists of plasma and formed elements: erythrocytes, leukocytes and platelets. Erythrocytes carry oxygen in haemoglobin, leukocytes defend the body after leaving the circulation, and platelets start clotting. Blood smears stained with Romanowsky stains let each cell type be identified and counted, a basic tool of clinical diagnosis.",
+    "keyPoints": [
+      "Plasma contains water, albumin, globulins (including antibodies), fibrinogen and dissolved solutes; serum is plasma without clotting factors.",
+      "Erythrocytes: biconcave, anucleate, about 7.5 µm, living about 120 days and removed by the spleen.",
+      "Granulocytes: neutrophils (most numerous, phagocytose bacteria), eosinophils (parasites, allergy), basophils (histamine, heparin).",
+      "Agranulocytes: lymphocytes (B, T and NK cells) and monocytes (become macrophages).",
+      "Platelets are fragments of megakaryocytes with granules that promote clotting.",
+      "Normal differential count roughly: neutrophils 60%, lymphocytes 30%, monocytes 5%, eosinophils 2-4%, basophils under 1%."
+    ],
+    "clinical": [
+      {
+        "title": "Anaemia",
+        "text": "A low red-cell mass reduces oxygen delivery, causing fatigue and pallor. Causes include blood loss, iron deficiency (small, pale cells), vitamin B12 or folate deficiency (large cells) and haemolysis."
+      },
+      {
+        "title": "Sickle cell disease",
+        "text": "A single amino-acid change in haemoglobin makes it polymerise at low oxygen, deforming red cells into sickles that block small vessels and are destroyed early, causing painful crises and anaemia."
+      },
+      {
+        "title": "Neutrophil defects",
+        "text": "Inherited defects in adhesion or killing (for example chronic granulomatous disease, lacking the oxidative burst) cause repeated bacterial infections."
+      },
+      {
+        "title": "Eosinophilia and anaphylaxis",
+        "text": "Eosinophils increase in allergy and parasitic worm infections. In anaphylaxis, mast cells and basophils release mediators throughout the body, dilating vessels and narrowing airways."
+      },
+      {
+        "title": "Leukaemias and lymphomas",
+        "text": "Malignant clones of white cells crowd the marrow (leukaemias) or form masses in lymphoid tissues (lymphomas), causing anaemia, infections and bleeding."
+      },
+      {
+        "title": "Aspirin and platelets",
+        "text": "Aspirin irreversibly blocks platelet cyclooxygenase so thromboxane is not produced; because platelets have no nucleus, the effect lasts their whole lifespan, which is why it is used to prevent heart attacks."
+      }
+    ],
+    "slides": [
+      18,
+      46,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Hemopoiesis",
+    "year": 1,
+    "summary": "All blood cells arise from pluripotent haemopoietic stem cells in red bone marrow. Under the control of growth factors (colony-stimulating factors, erythropoietin, thrombopoietin), stem cells give rise to myeloid and lymphoid progenitors, which mature through recognisable stages before entering the blood through marrow sinusoids.",
+    "keyPoints": [
+      "Red marrow consists of haemopoietic cords between sinusoids, supported by reticular cells and fibres; yellow marrow is mostly fat.",
+      "Erythropoiesis: proerythroblast, basophilic, polychromatophilic and orthochromatic erythroblasts, then reticulocyte; the nucleus is extruded.",
+      "Granulopoiesis: myeloblast, promyelocyte (azurophilic granules), myelocyte (specific granules), metamyelocyte, band and segmented cell.",
+      "Megakaryocytes are large polyploid cells that shed platelets into sinusoids.",
+      "Lymphocytes originate in marrow; T cells mature in the thymus.",
+      "Erythropoietin comes mainly from the kidney; thrombopoietin from the liver."
+    ],
+    "clinical": [
+      {
+        "title": "Growth factors as drugs",
+        "text": "Recombinant erythropoietin treats the anaemia of kidney failure, and granulocyte colony-stimulating factor speeds recovery of neutrophils after chemotherapy or for stem-cell collection."
+      },
+      {
+        "title": "Left shift",
+        "text": "Many band (immature) neutrophils in the blood indicate that the marrow is releasing cells early, usually in response to acute bacterial infection."
+      },
+      {
+        "title": "Neutrophilia and neutropenia",
+        "text": "A rise in blood neutrophils can come from new production or simply from cells moving out of the marginated pool along vessel walls, for example after exercise or steroids. Too few neutrophils leaves patients open to serious infection."
+      },
+      {
+        "title": "Leukaemias and myeloproliferative disorders",
+        "text": "Malignant clones of marrow cells crowd out normal haemopoiesis, causing anaemia, infections and bleeding, and spill immature cells into the blood."
+      },
+      {
+        "title": "Thrombocytopenia",
+        "text": "Too few platelets, from marrow failure, immune destruction or ineffective megakaryocyte production, causes small skin haemorrhages (petechiae) and easy bleeding."
+      },
+      {
+        "title": "Bone marrow transplantation",
+        "text": "Haemopoietic stem cells from a donor can repopulate the marrow of patients whose own marrow has failed or been destroyed by treatment."
+      }
+    ],
+    "slides": [
+      19
+    ]
+  },
+  {
+    "id": 14,
+    "title": "The immune system & lymphoid organs",
+    "year": 2,
+    "summary": "The immune system combines innate defences (barriers, phagocytes, complement, NK cells) with adaptive immunity carried out by B and T lymphocytes that recognise specific antigens. Lymphocytes are produced in primary lymphoid organs (bone marrow and thymus) and meet antigens in secondary organs: lymph nodes, spleen and mucosa-associated lymphoid tissue.",
+    "keyPoints": [
+      "Antigen-presenting cells show peptides on MHC class II to CD4 helper T cells; all nucleated cells use MHC class I to present to CD8 cytotoxic T cells.",
+      "B cells become antibody-secreting plasma cells; memory cells give faster secondary responses.",
+      "Thymus: cortex of developing T cells and medulla with Hassall's corpuscles; positive and negative selection; blood-thymus barrier in the cortex.",
+      "Lymph node: cortex (B-cell follicles), paracortex (T cells, high endothelial venules), medulla (cords and sinuses); filters lymph.",
+      "Spleen: white pulp (PALS of T cells, follicles of B cells) and red pulp (cords and sinusoids) that filters blood and removes old red cells.",
+      "MALT includes tonsils, Peyer's patches and the appendix."
+    ],
+    "clinical": [
+      {
+        "title": "HIV and AIDS",
+        "text": "HIV infects and kills CD4 helper T cells. As their number falls, both cellular and antibody responses collapse and opportunistic infections and tumours appear."
+      },
+      {
+        "title": "DiGeorge syndrome",
+        "text": "Failure of the third and fourth pharyngeal pouches leaves the thymus and parathyroids underdeveloped, causing T-cell deficiency and low blood calcium."
+      },
+      {
+        "title": "Transplant rejection",
+        "text": "Grafts from genetically different donors (allografts) are attacked by recipient T cells recognising foreign MHC molecules, so matching and immunosuppression are needed."
+      },
+      {
+        "title": "Sentinel lymph node",
+        "text": "Cancer cells spreading through lymphatics usually reach one first node; removing and examining it shows whether the tumour has begun to spread."
+      },
+      {
+        "title": "Lymphomas",
+        "text": "Malignant proliferations of lymphocytes usually present as painless enlarged lymph nodes; the pattern of cells (for example Reed-Sternberg cells in Hodgkin lymphoma) determines the type."
+      },
+      {
+        "title": "Splenomegaly and splenectomy",
+        "text": "The spleen enlarges in infections such as mononucleosis, in lymphomas and in portal hypertension, and may rupture after trauma. Without a spleen, patients are vulnerable to encapsulated bacteria."
+      }
+    ],
+    "slides": [
+      20,
+      21,
+      22,
+      62
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Digestive tract",
+    "year": 2,
+    "summary": "From oesophagus to anal canal, the digestive tract has four layers (mucosa, submucosa, muscularis externa, serosa or adventitia), but the mucosa is specialised in each region: protective in the oral cavity and oesophagus, secretory in the stomach, absorptive in the small intestine and water-absorbing in the colon. The enteric nervous system coordinates motility and secretion.",
+    "keyPoints": [
+      "Oral cavity: stratified squamous epithelium, tongue papillae and taste buds, teeth (enamel, dentin, pulp).",
+      "Oesophagus: non-keratinised stratified squamous epithelium; skeletal muscle above, smooth muscle below.",
+      "Stomach: surface mucous cells; gastric glands with parietal cells (HCl, intrinsic factor), chief cells (pepsinogen) and enteroendocrine cells.",
+      "Small intestine: plicae, villi and microvilli; enterocytes, goblet cells, Paneth cells and stem cells in crypts; Brunner's glands in the duodenum; Peyer's patches in the ileum.",
+      "Large intestine: no villi, straight crypts full of goblet cells, teniae coli.",
+      "Enteric plexuses: submucosal (Meissner) and myenteric (Auerbach)."
+    ],
+    "clinical": [
+      {
+        "title": "Hirschsprung disease",
+        "text": "Failure of neural-crest cells to colonise the distal colon leaves a segment without enteric ganglia; it cannot relax, so the bowel above it dilates (megacolon)."
+      },
+      {
+        "title": "Gastro-oesophageal reflux and Barrett oesophagus",
+        "text": "Repeated acid reflux damages the oesophageal epithelium; it may be replaced by columnar epithelium with goblet cells (Barrett metaplasia), which increases the risk of adenocarcinoma."
+      },
+      {
+        "title": "Pernicious anaemia",
+        "text": "Autoimmune destruction of parietal cells removes intrinsic factor, so vitamin B12 cannot be absorbed in the ileum and a megaloblastic anaemia develops."
+      },
+      {
+        "title": "Peptic ulcers",
+        "text": "When acid and pepsin overwhelm mucosal defences, often because of Helicobacter pylori or anti-inflammatory drugs, ulcers form in the stomach or duodenum and may bleed or perforate."
+      },
+      {
+        "title": "Celiac disease",
+        "text": "Immune reaction to gluten flattens the villi of the small intestine, reducing absorption and causing diarrhoea, weight loss and deficiencies."
+      },
+      {
+        "title": "Crohn disease and colorectal cancer",
+        "text": "Crohn disease causes patchy inflammation through the whole thickness of the bowel wall, usually in the ileum. Most colorectal cancers develop from benign adenomatous polyps, which is why polyps are removed during colonoscopy."
+      },
+      {
+        "title": "Carcinoid tumours",
+        "text": "Tumours of enteroendocrine cells can secrete serotonin and other amines, causing flushing and diarrhoea, especially when they spread to the liver."
+      }
+    ],
+    "slides": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      59,
+      60
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Organs associated with the digestive tract",
+    "year": 2,
+    "summary": "The salivary glands, pancreas, liver and biliary system pour their secretions into the gut. Salivary glands produce saliva from serous and mucous acini; the exocrine pancreas secretes digestive enzymes while islets secrete hormones; the liver processes absorbed nutrients, detoxifies, makes plasma proteins and produces bile, which the gallbladder stores and concentrates.",
+    "keyPoints": [
+      "Salivary glands: parotid (serous), submandibular (mixed, mostly serous), sublingual (mostly mucous); intercalated and striated ducts.",
+      "Exocrine pancreas: acinar cells with zymogen granules, centroacinar cells; secretion controlled by secretin and CCK.",
+      "Liver: plates of hepatocytes between sinusoids lined by fenestrated endothelium and Kupffer cells; space of Disse with stellate cells.",
+      "Classic lobule (central vein), portal lobule (bile flow) and liver acinus (zones 1-3 by oxygen supply).",
+      "Hepatocytes conjugate bilirubin in smooth ER, store glycogen and secrete bile into canaliculi.",
+      "Gallbladder: simple columnar epithelium that absorbs water and concentrates bile."
+    ],
+    "clinical": [
+      {
+        "title": "Dry mouth and mumps",
+        "text": "Reduced saliva (xerostomia) from radiation, drugs or Sjögren syndrome causes dental decay and difficulty swallowing; mumps virus inflames the parotid glands."
+      },
+      {
+        "title": "Acute pancreatitis",
+        "text": "Premature activation of pancreatic enzymes inside the gland, often due to gallstones or alcohol, digests the pancreas itself, causing severe pain and raised blood amylase and lipase."
+      },
+      {
+        "title": "Pancreatic cancer",
+        "text": "Most pancreatic cancers arise from duct cells, frequently in the head of the gland, where they can block the common bile duct and cause painless jaundice."
+      },
+      {
+        "title": "Cirrhosis",
+        "text": "Chronic injury (alcohol, viral hepatitis, fatty liver) activates stellate cells to lay down collagen; fibrous bands and regenerating nodules disturb blood flow, causing portal hypertension and liver failure."
+      },
+      {
+        "title": "Fatty liver",
+        "text": "Triglyceride droplets accumulate in hepatocytes with alcohol abuse, obesity or diabetes; the change is reversible at first but can progress to inflammation and fibrosis."
+      },
+      {
+        "title": "Jaundice",
+        "text": "Bilirubin accumulates when red cells are destroyed too fast, when hepatocytes cannot conjugate it (as in some newborns) or when bile flow is obstructed."
+      },
+      {
+        "title": "Gallstones",
+        "text": "When bile becomes supersaturated with cholesterol or pigment, stones form in the gallbladder; they can block the cystic or common bile duct and cause pain, inflammation or pancreatitis."
+      }
+    ],
+    "slides": [
+      12,
+      57,
+      58,
+      61
+    ]
+  },
+  {
+    "id": 17,
+    "title": "The respiratory system",
+    "year": 2,
+    "summary": "The respiratory system has a conducting portion that cleans, warms and moistens air (nasal cavity, larynx, trachea, bronchi, bronchioles) and a respiratory portion where gas is exchanged (respiratory bronchioles, alveolar ducts and alveoli). Along the airways cartilage and glands disappear, smooth muscle becomes prominent and the epithelium thins from pseudostratified to cuboidal and finally squamous.",
+    "keyPoints": [
+      "Respiratory epithelium: ciliated columnar cells, goblet cells, brush cells and basal stem cells.",
+      "Olfactory epithelium contains bipolar olfactory neurons, supporting cells and basal cells.",
+      "Trachea: C-shaped hyaline cartilage rings and seromucous glands; bronchi have cartilage plates.",
+      "Bronchioles: no cartilage or glands, smooth muscle, club cells.",
+      "Alveoli: type I cells (gas exchange), type II cells (surfactant, repair), alveolar macrophages.",
+      "Blood-air barrier: type I cell, fused basal laminae and capillary endothelium."
+    ],
+    "clinical": [
+      {
+        "title": "Smoking and the airways",
+        "text": "Smoke paralyses cilia, increases goblet cells and mucus and can convert respiratory epithelium to squamous epithelium, setting the stage for chronic bronchitis and lung cancer."
+      },
+      {
+        "title": "Asthma",
+        "text": "Chronic inflammation with eosinophils makes bronchiolar smooth muscle hyper-reactive; attacks of bronchoconstriction, mucus plugging and oedema obstruct airflow, especially on breathing out."
+      },
+      {
+        "title": "Emphysema",
+        "text": "Destruction of alveolar walls, often from smoking-driven protease activity or alpha-1 antitrypsin deficiency, enlarges air spaces and reduces the surface for gas exchange and elastic recoil."
+      },
+      {
+        "title": "Infant respiratory distress syndrome",
+        "text": "Premature babies may lack mature type II cells and surfactant; alveoli collapse, breathing is laboured and hyaline membranes form. Steroids before birth and surfactant treatment help."
+      },
+      {
+        "title": "Heart failure cells",
+        "text": "In congestive heart failure, red cells leak into alveoli and are eaten by alveolar macrophages, which fill with haemosiderin and stain blue with Prussian blue."
+      },
+      {
+        "title": "Pneumothorax and lung cancer",
+        "text": "Air in the pleural cavity collapses the lung. Lung cancers include squamous cell carcinoma (strongly linked to smoking, from metaplastic bronchial epithelium), adenocarcinoma and small cell carcinoma."
+      }
+    ],
+    "slides": [
+      23,
+      51,
+      52
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Skin",
+    "year": 2,
+    "summary": "Skin is the body's largest organ: a keratinised stratified squamous epidermis on a connective-tissue dermis, above the subcutaneous hypodermis. It protects against injury, water loss and infection, regulates temperature, synthesises vitamin D and senses touch, pain and temperature. Hair, nails, sweat glands and sebaceous glands develop from the epidermis.",
+    "keyPoints": [
+      "Epidermal layers: basale, spinosum, granulosum, lucidum (thick skin only) and corneum.",
+      "Non-keratinocyte cells: melanocytes (pigment), Langerhans cells (antigen presentation), Merkel cells (touch).",
+      "Dermis: papillary layer (loose connective tissue) and reticular layer (dense irregular connective tissue).",
+      "Receptors: free nerve endings, Meissner corpuscles (light touch), Pacinian corpuscles (pressure, vibration), Ruffini endings (stretch).",
+      "Glands: eccrine sweat glands, apocrine glands opening into hair follicles, sebaceous (holocrine) glands.",
+      "Hair grows from the matrix of the hair bulb; arrector pili muscles raise the hair."
+    ],
+    "clinical": [
+      {
+        "title": "Skin cancers",
+        "text": "Basal cell carcinoma (commonest, locally invasive) and squamous cell carcinoma arise from keratinocytes, mostly in sun-exposed skin. Melanoma arises from melanocytes and spreads early; changes in a mole's size, shape or colour need checking."
+      },
+      {
+        "title": "Psoriasis",
+        "text": "Keratinocytes proliferate and move through the epidermis much faster than normal, producing thick, scaly, red plaques with retained nuclei in the stratum corneum."
+      },
+      {
+        "title": "Albinism",
+        "text": "A defect in melanin synthesis (often tyrosinase) leaves melanocytes present but unable to make pigment, so skin, hair and eyes are pale and very sensitive to sunlight."
+      },
+      {
+        "title": "Blistering disorders",
+        "text": "Antibodies against hemidesmosomes cause subepidermal blisters (bullous pemphigoid); antibodies against desmosomes cause fragile intraepidermal blisters (pemphigus)."
+      },
+      {
+        "title": "Acne",
+        "text": "Excess keratin and sebum block pilosebaceous ducts; bacteria proliferate and inflammation produces comedones, papules and pustules, mainly during adolescence."
+      },
+      {
+        "title": "Cystic fibrosis and sweat",
+        "text": "Defective CFTR chloride channels prevent sweat ducts from reabsorbing salt, so patients' sweat is unusually salty, the basis of the sweat test."
+      },
+      {
+        "title": "Ageing skin and wound repair",
+        "text": "With age collagen cross-links and elastic fibres are lost, so skin wrinkles and sags. Wounds are re-epithelialised from hair follicles and glands, so deep burns that destroy these appendages heal slowly."
+      }
+    ],
+    "slides": [
+      8,
+      69
+    ]
+  },
+  {
+    "id": 19,
+    "title": "The urinary system",
+    "year": 2,
+    "summary": "The kidneys filter blood, reabsorb what the body needs and secrete or excrete wastes, controlling water, electrolyte and acid-base balance and blood pressure. Each nephron consists of a renal corpuscle (glomerulus and Bowman's capsule) followed by a tubule specialised segment by segment. Urine then passes through the ureters, bladder and urethra, lined largely by urothelium.",
+    "keyPoints": [
+      "Filtration barrier: fenestrated endothelium, glomerular basement membrane and podocyte slit diaphragms.",
+      "Proximal tubule: brush border, reabsorbs most of the filtrate; loop of Henle builds the medullary concentration gradient.",
+      "Distal tubule and macula densa; juxtaglomerular cells secrete renin.",
+      "Collecting ducts: principal cells respond to ADH (aquaporin-2) and aldosterone; intercalated cells handle acid-base balance.",
+      "Mesangial cells support glomerular capillaries and clear trapped material.",
+      "Ureters, bladder and proximal urethra are lined by urothelium with umbrella cells."
+    ],
+    "clinical": [
+      {
+        "title": "Glomerulonephritis",
+        "text": "Immune complexes or antibodies damaging the glomeruli cause inflammation; depending on the type, patients may have blood and protein in the urine, reduced filtration and hypertension."
+      },
+      {
+        "title": "Proteinuria and diabetic nephropathy",
+        "text": "In diabetes the glomerular basement membrane thickens and mesangial matrix expands; the filter leaks albumin and gradually scars (glomerulosclerosis), a leading cause of kidney failure."
+      },
+      {
+        "title": "Polycystic kidney disease",
+        "text": "Inherited mutations cause numerous expanding cysts that replace normal kidney tissue, leading to enlarged kidneys and renal failure in adulthood."
+      },
+      {
+        "title": "Kidney stones",
+        "text": "Stones usually form in the renal pelvis from calcium salts and can lodge in the ureter, causing severe colicky pain and blood in the urine."
+      },
+      {
+        "title": "Urinary tract infections",
+        "text": "Bacteria ascending the urethra cause cystitis, which is more common in women because of the shorter urethra, and may reach the kidney (pyelonephritis)."
+      },
+      {
+        "title": "Sickle cell nephropathy",
+        "text": "In the low-oxygen, hypertonic renal medulla, sickled red cells block the vasa recta, damaging the medulla and impairing urine concentration."
+      }
+    ],
+    "slides": [
+      11,
+      24,
+      29,
+      30
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Endocrine glands",
+    "year": 2,
+    "summary": "Endocrine glands secrete hormones into a rich capillary network. The pituitary links the hypothalamus to target glands; the adrenal cortex makes steroids and the medulla catecholamines; pancreatic islets control blood glucose; the thyroid stores its hormone as colloid in follicles; the parathyroids regulate calcium; and the pineal gland secretes melatonin.",
+    "keyPoints": [
+      "Anterior pituitary: acidophils (GH, prolactin), basophils (TSH, FSH, LH, ACTH), chromophobes; controlled through the hypophyseal portal system.",
+      "Posterior pituitary: axons from hypothalamic nuclei store ADH and oxytocin in Herring bodies.",
+      "Adrenal cortex: glomerulosa (aldosterone), fasciculata (cortisol), reticularis (androgens); medulla: chromaffin cells.",
+      "Islets: beta (insulin), alpha (glucagon), delta (somatostatin), PP cells.",
+      "Thyroid follicles store thyroglobulin; parafollicular C cells secrete calcitonin.",
+      "Parathyroid chief cells secrete PTH; the pineal gland contains corpora arenacea."
+    ],
+    "clinical": [
+      {
+        "title": "Pituitary adenomas",
+        "text": "Benign tumours of somatotrophs cause gigantism in children and acromegaly in adults; corticotroph adenomas cause Cushing disease; large tumours can press on the optic chiasm and cause visual field loss."
+      },
+      {
+        "title": "Diabetes insipidus",
+        "text": "Lack of ADH (from the hypothalamus or posterior pituitary) or kidney unresponsiveness to it causes large volumes of dilute urine and intense thirst."
+      },
+      {
+        "title": "Addison disease and Cushing syndrome",
+        "text": "Autoimmune destruction of the adrenal cortex causes fatigue, low blood pressure and skin pigmentation (Addison). Excess cortisol causes central obesity, muscle wasting, thin skin and high blood sugar (Cushing)."
+      },
+      {
+        "title": "Pheochromocytoma",
+        "text": "A tumour of adrenal chromaffin cells releases bursts of adrenaline and noradrenaline, causing episodes of severe hypertension, sweating and palpitations."
+      },
+      {
+        "title": "Diabetes mellitus",
+        "text": "Type 1 results from autoimmune destruction of beta cells; type 2 from insulin resistance with gradual beta-cell failure. Both cause hyperglycaemia and long-term vascular damage."
+      },
+      {
+        "title": "Goitre and thyroid disease",
+        "text": "Iodine deficiency raises TSH and enlarges the gland (goitre). In Graves disease antibodies stimulate the TSH receptor, causing hyperthyroidism and bulging eyes; in Hashimoto thyroiditis the gland is destroyed, causing hypothyroidism."
+      },
+      {
+        "title": "Parathyroid disorders",
+        "text": "Too little PTH (often after neck surgery) lowers blood calcium and causes muscle spasms (tetany); too much, usually from an adenoma, raises calcium and thins bone."
+      }
+    ],
+    "slides": [
+      53,
+      54,
+      55,
+      56
+    ]
+  },
+  {
+    "id": 21,
+    "title": "The male reproductive system",
+    "year": 2,
+    "summary": "The testes produce sperm in seminiferous tubules and testosterone in interstitial Leydig cells. Sperm mature and are stored in the epididymis, then pass through the ductus deferens and urethra together with secretions of the seminal vesicles, prostate and bulbourethral glands. Hormonal control involves FSH acting on Sertoli cells and LH acting on Leydig cells.",
+    "keyPoints": [
+      "Spermatogenesis: spermatogonia, primary and secondary spermatocytes, spermatids; spermiogenesis shapes the sperm.",
+      "Sertoli cells support germ cells, form the blood-testis barrier and secrete androgen-binding protein and inhibin.",
+      "Leydig cells secrete testosterone under LH control.",
+      "Epididymis: pseudostratified epithelium with stereocilia; ductus deferens: very thick three-layered muscle wall.",
+      "Seminal vesicles secrete fructose-rich fluid; the prostate has fibromuscular stroma and corpora amylacea.",
+      "Erection depends on parasympathetic nitric oxide release that relaxes smooth muscle in erectile tissue."
+    ],
+    "clinical": [
+      {
+        "title": "Testicular tumours",
+        "text": "Most testicular cancers arise from germ cells (seminomas and non-seminomas), mainly in young men; they are often curable if detected early."
+      },
+      {
+        "title": "Cryptorchidism and hydrocele",
+        "text": "Undescended testes, kept at body temperature, have impaired spermatogenesis and a higher cancer risk. Fluid accumulating around the testis (hydrocele) is the commonest cause of painless scrotal swelling."
+      },
+      {
+        "title": "Male infertility",
+        "text": "Poor semen quality (low count, poor motility or abnormal shape) is frequent and often of unknown cause; varicocele, infection and hormonal problems are recognised factors."
+      },
+      {
+        "title": "Orchitis",
+        "text": "Inflammation of the testis, for example after mumps in adults, can damage seminiferous tubules and reduce fertility."
+      },
+      {
+        "title": "Vasectomy",
+        "text": "Cutting and tying the ductus deferens in the spermatic cord is a simple form of contraception; sperm are still produced but resorbed."
+      },
+      {
+        "title": "Prostate disorders",
+        "text": "Benign prostatic hyperplasia enlarges the periurethral (transition) zone and obstructs urination in older men; prostatic adenocarcinoma usually arises in the peripheral zone and is monitored with PSA and biopsy."
+      },
+      {
+        "title": "Erectile dysfunction",
+        "text": "Drugs such as sildenafil prolong the action of nitric-oxide-generated cGMP, enhancing smooth muscle relaxation in the erectile tissue."
+      }
+    ],
+    "slides": [
+      63,
+      64,
+      65
+    ]
+  },
+  {
+    "id": 22,
+    "title": "The female reproductive system",
+    "year": 2,
+    "summary": "The ovaries produce oocytes and steroid hormones; follicles develop from primordial to Graafian stages and, after ovulation, form a corpus luteum. The uterine tube captures the egg and is the usual site of fertilisation. The endometrium changes through the menstrual cycle to prepare for implantation, and the placenta forms after implantation. Mammary glands develop for lactation.",
+    "keyPoints": [
+      "Follicles: primordial, primary (zona pellucida forms), secondary/antral, Graafian; theca interna makes androgens converted to oestrogen by granulosa cells.",
+      "Corpus luteum secretes progesterone; it becomes a corpus albicans unless pregnancy occurs (hCG).",
+      "Uterine tube: ciliated and peg cells; ampulla is the site of fertilisation.",
+      "Endometrium: functional and basal layers; proliferative (oestrogen), secretory (progesterone) and menstrual phases.",
+      "Placenta: chorionic villi covered by syncytiotrophoblast and cytotrophoblast, bathed in maternal blood.",
+      "Cervix: mucous endocervix and squamous ectocervix meeting at the transformation zone; vagina: glycogen-rich stratified squamous epithelium."
+    ],
+    "clinical": [
+      {
+        "title": "Polycystic ovary syndrome",
+        "text": "Many follicles arrest and form cysts while excess androgens are produced, causing irregular cycles, infertility and hirsutism; it is linked to insulin resistance."
+      },
+      {
+        "title": "Ectopic pregnancy",
+        "text": "If the embryo implants in the uterine tube (often after scarring from infection), the tube can rupture and bleed severely. Implantation low in the uterus near the cervix causes placenta praevia."
+      },
+      {
+        "title": "Endometriosis",
+        "text": "Endometrial tissue growing outside the uterus, for example on the ovaries or peritoneum, responds to the cycle and causes pain, bleeding and infertility."
+      },
+      {
+        "title": "Cervical cancer screening",
+        "text": "Most cervical cancers start in the transformation zone after infection with high-risk HPV. Cytology smears and HPV testing detect dysplasia early, and vaccination prevents infection."
+      },
+      {
+        "title": "Atrophic vaginitis",
+        "text": "Low oestrogen after menopause thins the vaginal epithelium and reduces glycogen, causing dryness, irritation and infections."
+      },
+      {
+        "title": "Lactation and breast cancer",
+        "text": "Suckling triggers oxytocin release, which contracts myoepithelial cells to eject milk. Most breast cancers are carcinomas of the terminal duct-lobular unit, invasive ductal carcinoma being the commonest."
+      }
+    ],
+    "slides": [
+      66,
+      67,
+      68
+    ]
+  },
+  {
+    "id": 23,
+    "title": "The eye & ear: special sense organs",
+    "year": 2,
+    "summary": "The eye focuses light through the cornea and lens onto the retina, where rods and cones convert it into nerve signals carried by the optic nerve. The ear collects sound through the external and middle ear; the cochlea converts it into nerve impulses, while the vestibular apparatus senses head position and movement. Hair cells with stereocilia are the receptors in both the cochlea and vestibular organs.",
+    "keyPoints": [
+      "Eye wall: fibrous layer (sclera, cornea), vascular uvea (choroid, ciliary body, iris) and retina.",
+      "Cornea: epithelium, Bowman's layer, avascular collagen stroma, Descemet's membrane and endothelium.",
+      "Ciliary processes secrete aqueous humour, drained through the trabecular meshwork and canal of Schlemm; the ciliary muscle changes lens shape.",
+      "Retina: pigment epithelium, photoreceptors, bipolar, ganglion, horizontal and amacrine cells; the fovea has only cones.",
+      "Middle ear ossicles amplify sound; the auditory tube equalises pressure.",
+      "Cochlea: organ of Corti on the basilar membrane; vestibule: maculae (gravity, linear acceleration) and cristae (rotation)."
+    ],
+    "clinical": [
+      {
+        "title": "Refractive surgery and presbyopia",
+        "text": "Reshaping the cornea with a laser corrects short- or long-sightedness. With age the lens loses elasticity, so near focus fails (presbyopia) and reading glasses are needed."
+      },
+      {
+        "title": "Glaucoma",
+        "text": "When drainage of aqueous humour is impeded, intraocular pressure rises and gradually damages the optic nerve, causing peripheral visual loss and eventually blindness if untreated."
+      },
+      {
+        "title": "Cataract",
+        "text": "Denaturation of lens crystallins with age, diabetes or UV exposure makes the lens cloudy; it is treated by replacing the lens with an artificial one."
+      },
+      {
+        "title": "Retinal detachment and macular degeneration",
+        "text": "The neural retina can separate from the pigment epithelium, which lies loosely against it, causing sudden visual loss. Age-related macular degeneration destroys central vision in the elderly."
+      },
+      {
+        "title": "Colour blindness and conjunctivitis",
+        "text": "Inherited defects in cone opsins (usually X-linked) cause red-green colour blindness. Inflammation of the conjunctiva from infection or allergy causes 'pink eye'."
+      },
+      {
+        "title": "Otitis media",
+        "text": "Infections spreading from the throat along the auditory tube inflame the middle ear, especially in children, causing pain and temporary conductive hearing loss."
+      },
+      {
+        "title": "Vertigo",
+        "text": "Displaced otoconia moving in the semicircular canals cause brief spinning with head movements (benign paroxysmal positional vertigo); vestibular neuritis and Ménière disease cause longer episodes."
+      },
+      {
+        "title": "Deafness and cochlear implants",
+        "text": "Conductive deafness comes from external or middle ear problems; sensorineural deafness from damaged hair cells or the cochlear nerve, often due to noise or age. Cochlear implants stimulate the nerve directly."
+      }
+    ],
+    "slides": [
+      9,
+      10
+    ]
+  }
+]

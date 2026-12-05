@@ -1,219 +1,292 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- meta tags -->
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Tamuna Javakhadze">
-    <meta name="description" content="student accomodation for international students">
-    <meta name="keywords" content="international student accomodation georgia dormitory dorm tbilisi campus">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HistoScope | Learn histology the visual way</title>
+  <meta name="description" content="Master microscopic anatomy with real histology slides, clear explanations and image-based quizzes.">
+  <meta name="author" content="Tamuna Javakhadze">
+  <meta name="theme-color" content="#6200ff">
 
-    <!-- for facebook -->
-    <meta property="og:url" content="https://tamo23tamuna.github.io/final-project/">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="UniStay Georgia">
-    <meta property="og:description" content="Student accomodation in Tbilisi for international students">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1576495199011-eb94736d05d6?q=80&w=1472&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HistoScope">
+  <meta property="og:title" content="HistoScope | Learn histology the visual way">
+  <meta property="og:description" content="Master microscopic anatomy with real histology slides, clear explanations and image-based quizzes.">
+  <meta property="og:url" content="https://tamuna-javakhadze.github.io/final-project-3/">
+  <meta property="og:image" content="https://tamuna-javakhadze.github.io/final-project-3/images/hero-slider/1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <title>HistoScope</title>
-    <link rel="icon" href="images/website-logo.png" type="image/png">
-    <link rel="stylesheet" href="./styles/style.css">
-    <link rel="stylesheet" href="./styles/fonts.css">
-    <link rel="stylesheet" href="./styles/reset.css">
-    <link rel="stylesheet" href="./styles/responsive.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles/main.css">
+  <script>
+    // Apply the saved (or system) theme before the page paints.
+    document.documentElement.dataset.theme = localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/home.js"></script>
 </head>
 <body>
-    <header class="header" id="header">
-        <div class="width header-wraper" id="header-wraper">
-            <a href="index.html">
-                <img src="images/Logo.png" class="logo-img" alt="logo-img">
-            </a>
-            <nav class="navigation">
-                <ul class="nav-ul" id="nav-ul">
-                    <li><a class="nav-li line-li" href ="index.html">Home</a></li>
-                    <li><a class="nav-li line-li" href ="lab.html">Lab</a></li>
-                    <li><a class="nav-li line-li" href ="pricing.html">Pricing</a></li>
-                    <li><a class="nav-li log-in" href ="login.html">Log In</a></li>
-                    <li><a class="nav-li register" href ="register.html">Register</a></li>
-                </ul>
-            </nav>
-            <div id="burger" class="burger">
-                <div class="line line1"></div>
-                <div class="line line2"></div>
-                <div class="line line3"></div>
-            </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="HistoScope home">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/><path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/></g><circle cx="31" cy="29" r="9" fill="currentColor"/><circle cx="31" cy="29" r="3.5" class="logo__nucleus"/></svg><span class="logo__word">Histo<b>Scope</b></span>
+      </a>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="chapters.html">Chapters</a></li>
+          <li><a class="nav__link" href="lab.html">Slide Lab</a></li>
+          <li><a class="nav__link" href="quiz.html">Quiz</a></li>
+          <li><a class="nav__link" href="stains.html">Stains</a></li>
+          <li><a class="nav__link" href="pricing.html">Pricing</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--outline" href="login.html">Log in</a>
+          <a class="btn btn--primary" href="register.html">Register</a>
         </div>
-    </header>
+      </nav>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch light/dark theme">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+      </button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-    <main>
-        <div class="cookie-wrapper" id="cookie-wrapper">
-            <div class="cookieBanner">
-                <p class="cookie-text">We use cookies to improve your experience. Do you accept cookies?</p>
-                <button class="cookie-button accept" id="acceptCookies">Accept</button>
-                <button class="cookie-button decline" id="declineCookies">Decline</button>
-                <button class="close-button" id="cookie-close">
-                    <i class="fa-solid fa-circle-xmark"></i>
-                </button>
-            </div>
+  <main id="main">
+    <section class="hero" aria-roledescription="carousel" aria-label="Highlights">
+      <div class="hero__slides" aria-hidden="true">
+          <div class="hero__slide is-active" style="background-image:url(images/hero-slider/1.jpg)"></div>
+          <div class="hero__slide" style="background-image:url(images/hero-slider/2.jpg)"></div>
+          <div class="hero__slide" style="background-image:url(images/hero-slider/3.jpg)"></div>
+          <div class="hero__slide" style="background-image:url(images/hero-slider/4.jpg)"></div>
+          <div class="hero__slide" style="background-image:url(images/hero-slider/5.jpg)"></div>
+          <div class="hero__slide" style="background-image:url(images/hero-slider/6.jpg)"></div>
+      </div>
+      <div class="container">
+        <div class="hero__content">
+          <span class="eyebrow">Microscopic anatomy, made simple</span>
+          <h1 class="hero__title">Learn <mark>histology</mark> the visual way</h1>
+          <p class="hero__text">Your complete guide to mastering microscopic anatomy: real slides, clear explanations and quizzes that get you exam-ready.</p>
+          <div class="hero__cta">
+            <a href="register.html" class="btn btn--mint btn--lg">Create your free account</a>
+            <a href="lab.html" class="btn btn--outline btn--lg"><i class="fa-solid fa-microscope" aria-hidden="true"></i> Explore the Slide Lab</a>
+          </div>
+          <dl class="hero__stats">
+            <div><dt class="visually-hidden">Chapters</dt><dd><strong>23</strong><span>chapters with clinical notes</span></dd></div>
+            <div><dt class="visually-hidden">Slides</dt><dd><strong>70</strong><span>documented slides</span></dd></div>
+            <div><dt class="visually-hidden">Quiz questions</dt><dd><strong>333+</strong><span>quiz questions</span></dd></div>
+            <div><dt class="visually-hidden">Staining methods</dt><dd><strong>20</strong><span>staining methods</span></dd></div>
+          </dl>
         </div>
-        
-        <div id="scroll-up-button">
-            <i class="fa-solid fa-circle-up scroll-up"></i>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" type="button" data-slider="prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+        <div class="slider-dots" role="group" aria-label="Choose image"></div>
+        <button class="slider-btn" type="button" data-slider="next" aria-label="Next image"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        <button class="slider-btn" type="button" data-slider="toggle" aria-label="Pause slideshow"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container features">
+        <div class="features__art reveal">
+          <svg viewBox="0 0 400 400" role="img" aria-label="Illustration of stained cells seen through a microscope">
+            <defs>
+              <radialGradient id="tissue" cx="40%" cy="35%" r="75%">
+                <stop offset="0" stop-color="#ffe3ef"/><stop offset=".7" stop-color="#ff9cc4"/><stop offset="1" stop-color="#e05596"/>
+              </radialGradient>
+              <clipPath id="lens"><circle cx="200" cy="200" r="170"/></clipPath>
+            </defs>
+            <circle cx="200" cy="200" r="196" fill="#17122b"/>
+            <g clip-path="url(#lens)">
+              <rect width="400" height="400" fill="url(#tissue)"/>
+              <path d="M30 240 C 120 180, 210 300, 380 210" stroke="#fff" stroke-opacity=".5" stroke-width="18" fill="none"/>
+              <g transform="rotate(96 144 88)"><ellipse cx="144" cy="88" rx="23" ry="14" fill="#ffb3d1" opacity=".55"/><ellipse cx="144" cy="88" rx="14" ry="6" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(78 157 59)"><ellipse cx="157" cy="59" rx="22" ry="14" fill="#ffb3d1" opacity=".55"/><ellipse cx="157" cy="59" rx="13" ry="6" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(113 176 305)"><ellipse cx="176" cy="305" rx="19" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="176" cy="305" rx="10" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(8 343 225)"><ellipse cx="343" cy="225" rx="21" ry="19" fill="#ffb3d1" opacity=".55"/><ellipse cx="343" cy="225" rx="12" ry="11" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(56 315 133)"><ellipse cx="315" cy="133" rx="19" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="315" cy="133" rx="10" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(67 301 98)"><ellipse cx="301" cy="98" rx="23" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="301" cy="98" rx="14" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(122 215 60)"><ellipse cx="215" cy="60" rx="18" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="215" cy="60" rx="9" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(54 177 141)"><ellipse cx="177" cy="141" rx="23" ry="16" fill="#ffb3d1" opacity=".55"/><ellipse cx="177" cy="141" rx="14" ry="8" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(95 294 264)"><ellipse cx="294" cy="264" rx="20" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="294" cy="264" rx="11" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(21 320 273)"><ellipse cx="320" cy="273" rx="20" ry="19" fill="#ffb3d1" opacity=".55"/><ellipse cx="320" cy="273" rx="11" ry="11" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(7 174 282)"><ellipse cx="174" cy="282" rx="19" ry="16" fill="#ffb3d1" opacity=".55"/><ellipse cx="174" cy="282" rx="10" ry="8" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(56 254 285)"><ellipse cx="254" cy="285" rx="23" ry="18" fill="#ffb3d1" opacity=".55"/><ellipse cx="254" cy="285" rx="14" ry="10" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(151 262 230)"><ellipse cx="262" cy="230" rx="23" ry="16" fill="#ffb3d1" opacity=".55"/><ellipse cx="262" cy="230" rx="14" ry="8" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(126 342 192)"><ellipse cx="342" cy="192" rx="23" ry="14" fill="#ffb3d1" opacity=".55"/><ellipse cx="342" cy="192" rx="14" ry="6" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(69 247 358)"><ellipse cx="247" cy="358" rx="25" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="247" cy="358" rx="16" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(21 254 47)"><ellipse cx="254" cy="47" rx="22" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="254" cy="47" rx="13" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(15 81 119)"><ellipse cx="81" cy="119" rx="21" ry="18" fill="#ffb3d1" opacity=".55"/><ellipse cx="81" cy="119" rx="12" ry="10" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(156 184 216)"><ellipse cx="184" cy="216" rx="25" ry="18" fill="#ffb3d1" opacity=".55"/><ellipse cx="184" cy="216" rx="16" ry="10" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(172 129 173)"><ellipse cx="129" cy="173" rx="21" ry="18" fill="#ffb3d1" opacity=".55"/><ellipse cx="129" cy="173" rx="12" ry="10" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(87 88 96)"><ellipse cx="88" cy="96" rx="20" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="88" cy="96" rx="11" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(66 229 124)"><ellipse cx="229" cy="124" rx="18" ry="16" fill="#ffb3d1" opacity=".55"/><ellipse cx="229" cy="124" rx="9" ry="8" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(111 221 345)"><ellipse cx="221" cy="345" rx="24" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="221" cy="345" rx="15" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(157 256 57)"><ellipse cx="256" cy="57" rx="25" ry="18" fill="#ffb3d1" opacity=".55"/><ellipse cx="256" cy="57" rx="16" ry="10" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(114 295 166)"><ellipse cx="295" cy="166" rx="21" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="295" cy="166" rx="12" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(0 107 92)"><ellipse cx="107" cy="92" rx="21" ry="14" fill="#ffb3d1" opacity=".55"/><ellipse cx="107" cy="92" rx="12" ry="6" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(27 156 48)"><ellipse cx="156" cy="48" rx="25" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="156" cy="48" rx="16" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(153 121 151)"><ellipse cx="121" cy="151" rx="21" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="121" cy="151" rx="12" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(18 358 189)"><ellipse cx="358" cy="189" rx="22" ry="14" fill="#ffb3d1" opacity=".55"/><ellipse cx="358" cy="189" rx="13" ry="6" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(4 150 125)"><ellipse cx="150" cy="125" rx="25" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="150" cy="125" rx="16" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(5 344 209)"><ellipse cx="344" cy="209" rx="19" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="344" cy="209" rx="10" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(47 209 353)"><ellipse cx="209" cy="353" rx="25" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="209" cy="353" rx="16" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(140 157 93)"><ellipse cx="157" cy="93" rx="24" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="157" cy="93" rx="15" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(153 145 111)"><ellipse cx="145" cy="111" rx="24" ry="19" fill="#ffb3d1" opacity=".55"/><ellipse cx="145" cy="111" rx="15" ry="11" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(93 298 302)"><ellipse cx="298" cy="302" rx="24" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="298" cy="302" rx="15" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(47 154 49)"><ellipse cx="154" cy="49" rx="18" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="154" cy="49" rx="9" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(178 262 346)"><ellipse cx="262" cy="346" rx="22" ry="19" fill="#ffb3d1" opacity=".55"/><ellipse cx="262" cy="346" rx="13" ry="11" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(35 346 157)"><ellipse cx="346" cy="157" rx="20" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="346" cy="157" rx="11" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(86 105 240)"><ellipse cx="105" cy="240" rx="25" ry="18" fill="#ffb3d1" opacity=".55"/><ellipse cx="105" cy="240" rx="16" ry="10" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(164 249 296)"><ellipse cx="249" cy="296" rx="19" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="249" cy="296" rx="10" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(142 290 280)"><ellipse cx="290" cy="280" rx="22" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="290" cy="280" rx="13" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(72 146 296)"><ellipse cx="146" cy="296" rx="26" ry="16" fill="#ffb3d1" opacity=".55"/><ellipse cx="146" cy="296" rx="17" ry="8" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(27 343 272)"><ellipse cx="343" cy="272" rx="19" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="343" cy="272" rx="10" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(176 330 298)"><ellipse cx="330" cy="298" rx="19" ry="18" fill="#ffb3d1" opacity=".55"/><ellipse cx="330" cy="298" rx="10" ry="10" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(3 250 152)"><ellipse cx="250" cy="152" rx="22" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="250" cy="152" rx="13" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(78 351 248)"><ellipse cx="351" cy="248" rx="22" ry="19" fill="#ffb3d1" opacity=".55"/><ellipse cx="351" cy="248" rx="13" ry="11" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(53 319 304)"><ellipse cx="319" cy="304" rx="20" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="319" cy="304" rx="11" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(24 117 228)"><ellipse cx="117" cy="228" rx="20" ry="16" fill="#ffb3d1" opacity=".55"/><ellipse cx="117" cy="228" rx="11" ry="8" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(163 331 153)"><ellipse cx="331" cy="153" rx="22" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="331" cy="153" rx="13" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(94 175 334)"><ellipse cx="175" cy="334" rx="22" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="175" cy="334" rx="13" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(144 46 181)"><ellipse cx="46" cy="181" rx="19" ry="14" fill="#ffb3d1" opacity=".55"/><ellipse cx="46" cy="181" rx="10" ry="6" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(59 95 192)"><ellipse cx="95" cy="192" rx="24" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="95" cy="192" rx="15" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(101 206 218)"><ellipse cx="206" cy="218" rx="24" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="206" cy="218" rx="15" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(101 120 129)"><ellipse cx="120" cy="129" rx="24" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="120" cy="129" rx="15" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(91 283 332)"><ellipse cx="283" cy="332" rx="22" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="283" cy="332" rx="13" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(86 204 262)"><ellipse cx="204" cy="262" rx="22" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="204" cy="262" rx="13" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(47 341 264)"><ellipse cx="341" cy="264" rx="25" ry="19" fill="#ffb3d1" opacity=".55"/><ellipse cx="341" cy="264" rx="16" ry="11" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(22 219 342)"><ellipse cx="219" cy="342" rx="25" ry="15" fill="#ffb3d1" opacity=".55"/><ellipse cx="219" cy="342" rx="16" ry="7" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(121 181 63)"><ellipse cx="181" cy="63" rx="20" ry="14" fill="#ffb3d1" opacity=".55"/><ellipse cx="181" cy="63" rx="11" ry="6" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(119 291 327)"><ellipse cx="291" cy="327" rx="19" ry="18" fill="#ffb3d1" opacity=".55"/><ellipse cx="291" cy="327" rx="10" ry="10" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(150 345 167)"><ellipse cx="345" cy="167" rx="22" ry="19" fill="#ffb3d1" opacity=".55"/><ellipse cx="345" cy="167" rx="13" ry="11" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(35 92 178)"><ellipse cx="92" cy="178" rx="22" ry="16" fill="#ffb3d1" opacity=".55"/><ellipse cx="92" cy="178" rx="13" ry="8" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(79 142 271)"><ellipse cx="142" cy="271" rx="18" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="142" cy="271" rx="9" ry="9" fill="#7a2bff" opacity=".85"/></g><g transform="rotate(12 46 146)"><ellipse cx="46" cy="146" rx="23" ry="17" fill="#ffb3d1" opacity=".55"/><ellipse cx="46" cy="146" rx="14" ry="9" fill="#7a2bff" opacity=".85"/></g>
+              <ellipse cx="140" cy="110" rx="90" ry="40" fill="#fff" opacity=".18" transform="rotate(-30 140 110)"/>
+            </g>
+            <circle cx="200" cy="200" r="170" fill="none" stroke="#00e69a" stroke-width="6"/>
+            <circle cx="200" cy="200" r="183" fill="none" stroke="#6200ff" stroke-width="10" stroke-dasharray="4 10"/>
+          </svg>
         </div>
-
-        <section class="hero-page">
-            <div class="slider-wraper">
-                <button class="arrow" id="arrow-left">
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-
-                <div class="slider-content" id="slider-content">
-                </div>
-
-                <button class="arrow" id="arrow-right">
-                    <i class="fa-solid fa-chevron-right"></i>
-                </button>
-            </div>
-            <div class="hero-page-wraper">
-                <h1 class="hero-title">Learn histology</h1>
-                <h2 class="hero-description">your complete guide to mastering microscopic anatomy</h2>
-                <a href="./register.html" class="button-a"><div class="button button-hero">Create your free account</div></a>
-            </div>
-        </section>
-
-        <section class="promote-section">
-            <div class="width promote slide-up">
-                <div>
-                    <img src="images/promotional.png" alt="img">
-                </div>
-                <div>
-                    <h2 class="purple-title we-offer">We offer</h2>
-                    <ul class="ul-promote">
-                        <li class="li-promote big-text">1000s of high quality <b>histology slides</b> and illustrations</li>
-                        <li class="li-promote big-text">1000s of detailed histology <b>articles</b></li>
-                        <li class="li-promote big-text">High-quality <b>videos</b> created by histology experts</li>
-                        <li class="li-promote big-text">All types of <b>histological methods</b></li>
-                        <li class="li-promote big-text">Reviewed by <b>experts</b> of medicine</li>
-                        <li class="li-promote big-text">High-quality <b>quizes</b> to test your knowledge</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <hr class="width">
-
-        <section class="team-section">
-            <div class="width team-flex slide-up">
-                <h2 class="purple-title center">Our experts</h2>
-                <p class="big-text center">Our team consists of diverse, talented individuals to 
-                    create HistoScope's unique, interdisciplinary perspective on histology education.
-                </p>
-                <div id="team">
-
-                </div>
-                <button id="loadmore" class="button">More</button>
-            </div>
-        </section>
-
-        <section class="testimonials-section">
-            <div class="width slide-up">
-                <h2 class="green-title center testimonial-title">Students around the world use HistoScope to excel in their exams and on the wards.</h2>
-                <div class="testimonials-wraper">
-                    <div class="testimonial">
-                        <img src="images/testimonial-1.png" alt="img">
-                        <p class="small-text testimonial-text">
-                            <b>"When students ask me questions about a concept or an idea one of the things I like to do is send them to the HistoScope website so that they can get the best information. Quick, short, succinct, cover[age] of the material. That's usually my first go-to for them.”</b>
-                        </p>
-                        <p class="small-text">- James Van Rhee, Program Director and Associate Professor, Yale School of Medicine PA Online Program</p>
-                    </div>
-
-                    <div class="testimonial">
-                        <img src="images/testimonial-2.png" alt="img">
-                        <p class="small-text testimonial-text">
-                            <b>"During histology I was passing but I was like, “Oh, this feels so hard!” A lot of medical students feel super overwhelmed by the breadth of information. When I started using HistoScope, I started getting 90s! 92, 94… wow, look at me! Having everything organized is going to make your life so much easier."</b>
-                        </p>
-                        <p class="small-text">- Lisa Stewart, Medical student, University of Miami</p>
-                    </div>
-
-                    <div class="testimonial">
-                        <img src="images/testimonial-3.png" alt="img">
-                        <p class="small-text testimonial-text">
-                            <b>"HistoScope is fantastic because of the growing pace of the library. They're so agile and responsive to emerging things. It's not just the quality of the education materials, but the digital footprint students leave. That helps with analytics to have a much deeper insight into each students' progress, excellence, achievement of mastery."</b>
-                        </p>
-                        <p class="small-text">- Jennifer Moore, Associate Dean for Educational Informatics, NYU Grossman School of Medicine</p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="faq-section">
-            <div class="width faq slide-up">
-                <h2 class="purple-title center">FAQs</h2>
-
-                <div class="faq-wraper" id="accordion">
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="width">
-            <div class="footer-wraper">
-                <div class="footer-block">
-                    <h2 class="footer-title">HistoScope</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">For medical students</a></li>
-                        <li><a href="">For Clinicians</a></li>
-                        <li><a href="">For institutions</a></li>
-                        <li><a href="">Pricing</a></li>
-                    </ul>
-                </div>
-                <div class="footer-block">
-                    <h2 class="footer-title">Company</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">About us</a></li>
-                        <li><a href="">Careers</a></li>
-                        <li><a href="">Blog</a></li>
-                        <li><a href="">Press</a></li>
-                    </ul>
-                </div>
-                <div class="footer-block">
-                    <h2 class="footer-title">HistoScope in</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">Georgian</a></li>
-                        <li><a href="">German</a></li>
-                        <li><a href="">French</a></li>
-                        <li><a href="">Spanish</a></li>
-                    </ul>
-                </div>
-                <div class="footer-block">
-                    <h2 class="footer-title">Support</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">Latest on COVID-19</a></li>
-                        <li><a href="">Help center</a></li>
-                        <li><a href="">Contact us</a></li>
-                        <li><a href="">FAQ</a></li>
-                    </ul>
-                </div>
-            </div>
-            <hr>
-            <div class="footer-media">
-                <i class="fa-brands fa-youtube"></i>
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-instagram"></i>
-                <i class="fa-brands fa-pinterest"></i>
-                <i class="fa-brands fa-x-twitter"></i>
-                <i class="fa-brands fa-tiktok"></i>
-            </div>
-            <div class="copyright">
-                <p>Copyright © 2024 HistoScope. All rights reserved.</p>
-            </div>
+        <div class="reveal">
+          <span class="eyebrow">What you get</span>
+          <h2 class="section-title">Everything you need to <span class="accent">ace histology</span></h2>
+          <p class="lead">From your first look at simple squamous epithelium to recognising a renal corpuscle in seconds, we cover the whole syllabus.</p>
+          <ul class="feature-list">
+            <li class="feature">
+              <span class="feature__icon"><i class="fa-solid fa-microscope" aria-hidden="true"></i></span>
+              <div><h3>Histology slides</h3><p>High-resolution micrographs of every tissue and organ.</p></div>
+            </li>
+            <li class="feature">
+              <span class="feature__icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
+              <div><h3>In-depth articles</h3><p>Short, structured explanations that stick.</p></div>
+            </li>
+            <li class="feature">
+              <span class="feature__icon"><i class="fa-solid fa-circle-play" aria-hidden="true"></i></span>
+              <div><h3>Video lessons</h3><p>Experts walk you through each slide.</p></div>
+            </li>
+            <li class="feature">
+              <span class="feature__icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></span>
+              <div><h3>Staining methods</h3><p>20 stains, from H&amp;E and PAS to silver and IHC, for every tissue.</p></div>
+            </li>
+            <li class="feature">
+              <span class="feature__icon"><i class="fa-solid fa-user-doctor" aria-hidden="true"></i></span>
+              <div><h3>Expert reviewed</h3><p>Every page is checked by practising specialists.</p></div>
+            </li>
+            <li class="feature">
+              <span class="feature__icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+              <div><h3>Quizzes</h3><p>Test yourself with image-based questions.</p></div>
+            </li>
+          </ul>
         </div>
-    </footer>
-    <script src="js/index.js"></script>
-    <script type="module" src="js/all.js"></script>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="team">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Our experts</span>
+          <h2 class="section-title">The people behind <span class="accent">HistoScope</span></h2>
+          <p class="lead">Our team of histologists, clinicians and illustrators brings an interdisciplinary perspective to histology education.</p>
+        </div>
+        <div class="team-grid" id="team-grid"></div>
+        <div class="team-more"><button type="button" class="btn btn--outline" id="team-toggle" aria-controls="team-grid" aria-expanded="false">Meet the whole team</button></div>
+      </div>
+    </section>
+
+    <section class="section" id="stories">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Student stories</span>
+          <h2 class="section-title">Students use HistoScope to excel <span class="accent">in exams and on the wards</span></h2>
+        </div>
+        <div class="testimonials">
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p>I used to stare at pink blobs and guess. The side-by-side explanations finally made epithelia click, and my practical exam score jumped from a pass to a distinction.</p></blockquote>
+            <figcaption>
+              <span class="avatar" style="--a:#6200ff;--b:#00e69a" aria-hidden="true">SK</span>
+              <div><cite>Salome K.</cite><span>2nd-year medical student</span></div>
+            </figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p>The quiz is addictive. Ten slides on the bus every morning and I walked into my exam actually recognising tissues instead of memorising captions.</p></blockquote>
+            <figcaption>
+              <span class="avatar" style="--a:#ff4fa0;--b:#6200ff" aria-hidden="true">DM</span>
+              <div><cite>Daniel M.</cite><span>Biomedical science student</span></div>
+            </figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p>I send my students here before every lab session. The explanations are short, accurate and the images are exactly what they will see down the microscope.</p></blockquote>
+            <figcaption>
+              <span class="avatar" style="--a:#00b37a;--b:#3a00a8" aria-hidden="true">AR</span>
+              <div><cite>Dr. Ana R.</cite><span>Histology tutor</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted" id="faq">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title">Questions? <span class="accent">Answers.</span></h2>
+        </div>
+        <div class="faq">
+          <details class="reveal" open>
+            <summary>What exactly is histology?</summary>
+            <p>Histology is the study of tissues under the microscope: how cells are arranged, what they produce and how structure relates to function. It is the bridge between anatomy and physiology, and the foundation for understanding pathology.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do I need my own microscope?</summary>
+            <p>No. Every slide in the Slide Lab is a digitised micrograph, so you can study on your laptop or phone. If you do have lab sessions, HistoScope is a great way to prepare beforehand and revise afterwards.</p>
+          </details>
+          <details class="reveal">
+            <summary>Why is almost everything pink and purple?</summary>
+            <p>Most slides use H&amp;E staining. Hematoxylin colours acidic structures such as DNA in the nucleus blue-purple, while eosin colours proteins in the cytoplasm and extracellular matrix pink. Learning to read those two colours is half of histology.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is the Free plan really free?</summary>
+            <p>Yes. The Free plan includes all histology articles with no time limit and no credit card. You can upgrade later if you want videos, quizzes or exam preparation.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can I cancel or switch plans?</summary>
+            <p>Any time. Paid plans can be upgraded, downgraded or cancelled from your account settings, and you keep access until the end of the billing period.</p>
+          </details>
+          <details class="reveal">
+            <summary>Who writes the content?</summary>
+            <p>Our content team is made up of histologists, pathologists and medical educators. Every article is peer reviewed before it is published and updated as curricula change.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Ready to see tissues differently?</h2>
+            <p>Start free today: no credit card, no time limit.</p>
+          </div>
+          <a href="register.html" class="btn btn--mint btn--lg">Get started for free</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo logo--footer" aria-label="HistoScope home"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/><path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/></g><circle cx="31" cy="29" r="9" fill="currentColor"/><circle cx="31" cy="29" r="3.5" class="logo__nucleus"/></svg><span class="logo__word">Histo<b>Scope</b></span></a>
+          <p>Learn microscopic anatomy with real slides, clear explanations and quick quizzes.</p>
+        </div>
+        <div>
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="chapters.html">Chapters &amp; clinical notes</a></li>
+            <li><a href="lab.html">Slide Lab</a></li>
+            <li><a href="quiz.html">Quizzes</a></li>
+            <li><a href="stains.html">Staining methods</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>HistoScope</h2>
+          <ul>
+            <li><a href="index.html#team">Our experts</a></li>
+            <li><a href="index.html#stories">Student stories</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Account</h2>
+          <ul>
+            <li><a href="login.html">Log in</a></li>
+            <li><a href="register.html">Create an account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2024</span> HistoScope · A student project by Tamuna Javakhadze. Team, quotes and prices are demo content; no payments are taken.</p>
+        <p><a href="https://github.com/tamuna-javakhadze/HistoscopeClaude">Source on GitHub</a></p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

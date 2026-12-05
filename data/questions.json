@@ -1,0 +1,4308 @@
+[
+  {
+    "id": 1,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "In H&E staining, which structures stain blue-purple with hematoxylin?",
+    "options": [
+      "Nuclei and other acidic (basophilic) structures",
+      "Collagen fibres",
+      "Cytoplasmic proteins of muscle",
+      "Red blood cells"
+    ],
+    "answer": 0,
+    "explanation": "Hematoxylin is a basic dye that binds acidic structures such as DNA and RNA (basophilia). Eosin stains basic proteins pink (eosinophilia).",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 2,
+    "year": 1,
+    "topic": "Ch 2 · The cytoplasm",
+    "question": "Strong cytoplasmic basophilia in a cell usually indicates abundant…",
+    "options": [
+      "Rough endoplasmic reticulum (ribosomes)",
+      "Mitochondria",
+      "Lipid droplets",
+      "Glycogen"
+    ],
+    "answer": 0,
+    "explanation": "Ribosomal RNA is acidic, so cells rich in rough ER (plasma cells, pancreatic acinar cells) have blue cytoplasm.",
+    "chapter": 2,
+    "kind": "theory"
+  },
+  {
+    "id": 3,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Which stain is used to demonstrate glycogen, mucins and basement membranes (magenta colour)?",
+    "options": [
+      "Periodic acid–Schiff (PAS)",
+      "Sudan black",
+      "Silver impregnation",
+      "Orcein"
+    ],
+    "answer": 0,
+    "explanation": "PAS reacts with carbohydrate-rich molecules, colouring glycogen, goblet-cell mucin and basement membranes magenta.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 4,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Why do adipocytes and goblet cells look 'empty' in routine paraffin sections?",
+    "options": [
+      "Lipid and mucin are lost or poorly preserved during processing",
+      "They have no cytoplasm",
+      "They are dead cells",
+      "Eosin cannot penetrate them"
+    ],
+    "answer": 0,
+    "explanation": "Alcohols and xylene used in paraffin embedding dissolve lipid, and mucin stains poorly with H&E, leaving clear spaces.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 5,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Which fixative is used most often for routine light microscopy?",
+    "options": [
+      "10% neutral buffered formalin",
+      "Glutaraldehyde",
+      "Osmium tetroxide",
+      "Ethanol 100%"
+    ],
+    "answer": 0,
+    "explanation": "Formalin cross-links proteins and is the standard fixative for light microscopy. Glutaraldehyde and osmium are used for electron microscopy.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 6,
+    "year": 1,
+    "topic": "Ch 2 · The cytoplasm",
+    "question": "Which organelle is the main site of ATP production and has its own DNA?",
+    "options": [
+      "Mitochondrion",
+      "Golgi apparatus",
+      "Lysosome",
+      "Peroxisome"
+    ],
+    "answer": 0,
+    "explanation": "Mitochondria generate ATP by oxidative phosphorylation on their inner membrane cristae and contain circular mitochondrial DNA.",
+    "chapter": 2,
+    "kind": "theory"
+  },
+  {
+    "id": 7,
+    "year": 1,
+    "topic": "Ch 2 · The cytoplasm",
+    "question": "Cells that produce steroid hormones are characterised by abundant…",
+    "options": [
+      "Smooth endoplasmic reticulum and lipid droplets",
+      "Rough endoplasmic reticulum",
+      "Secretory zymogen granules",
+      "Cilia"
+    ],
+    "answer": 0,
+    "explanation": "Steroid synthesis occurs in smooth ER and mitochondria, using cholesterol stored in lipid droplets, which gives these cells pale, foamy cytoplasm.",
+    "chapter": 2,
+    "kind": "theory"
+  },
+  {
+    "id": 8,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Metachromasia, where a dye changes colour when bound to tissue, is typical of the granules of…",
+    "options": [
+      "Mast cells",
+      "Neutrophils",
+      "Fibroblasts",
+      "Plasma cells"
+    ],
+    "answer": 0,
+    "explanation": "Heparin in mast-cell granules turns toluidine blue purple-red: a classic example of metachromasia.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 9,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Masson's trichrome stains collagen…",
+    "options": [
+      "Blue or green",
+      "Red",
+      "Black",
+      "Orange"
+    ],
+    "answer": 0,
+    "explanation": "Trichrome stains show collagen blue (aniline blue) or green (light green), with muscle and cytoplasm red and nuclei dark.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 10,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Which stain is used to demonstrate reticular fibres?",
+    "options": [
+      "Silver impregnation (reticulin stain)",
+      "Masson's trichrome",
+      "Sudan III",
+      "Toluidine blue"
+    ],
+    "answer": 0,
+    "explanation": "Reticular (type III collagen) fibres are argyrophilic and appear black after silver impregnation.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 11,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Elastic fibres are best demonstrated with…",
+    "options": [
+      "Verhoeff–Van Gieson or orcein",
+      "PAS",
+      "Oil Red O",
+      "Giemsa"
+    ],
+    "answer": 0,
+    "explanation": "Verhoeff's iron hematoxylin stains elastic fibres black; orcein stains them brown-purple. Both are used for arteries and elastic cartilage.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 12,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "To show neutral fat (lipid) in tissue you must use frozen sections stained with…",
+    "options": [
+      "Oil Red O or Sudan dyes",
+      "H&E on paraffin sections",
+      "PAS",
+      "Alcian blue"
+    ],
+    "answer": 0,
+    "explanation": "Paraffin processing dissolves lipid. Frozen sections preserve it so that lysochrome dyes (Oil Red O, Sudan III/IV, Sudan black) can colour it.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 13,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Peripheral blood smears are routinely stained with…",
+    "options": [
+      "Romanowsky stains (Wright or Giemsa)",
+      "H&E",
+      "Masson's trichrome",
+      "Silver stain"
+    ],
+    "answer": 0,
+    "explanation": "Romanowsky stains combine eosin with methylene-blue derivatives, staining nuclei purple and showing the granules that identify each leukocyte.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 14,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Alcian blue at pH 2.5 stains…",
+    "options": [
+      "Acidic mucins and glycosaminoglycans",
+      "Glycogen only",
+      "Elastic fibres",
+      "Iron"
+    ],
+    "answer": 0,
+    "explanation": "Alcian blue binds acidic mucins (e.g. intestinal goblet cells, cartilage matrix). PAS stains neutral mucins and glycogen.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 15,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Luxol fast blue is used in neurohistology to stain…",
+    "options": [
+      "Myelin",
+      "Nissl bodies",
+      "Neurofibrils",
+      "Microglia"
+    ],
+    "answer": 0,
+    "explanation": "Luxol fast blue colours myelin blue, separating white matter from grey matter; it is often combined with cresyl violet for Nissl substance.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 16,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Nissl staining (cresyl violet or toluidine blue) shows neuron…",
+    "options": [
+      "Cell bodies, by staining rough ER and nuclei",
+      "Myelin sheaths",
+      "Axon terminals only",
+      "Astrocyte processes"
+    ],
+    "answer": 0,
+    "explanation": "Basic dyes bind the RNA of rough ER (Nissl bodies), outlining neuronal cell bodies.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 17,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Prussian blue (Perls') reaction detects…",
+    "options": [
+      "Ferric iron (haemosiderin)",
+      "Calcium",
+      "Glycogen",
+      "Amyloid"
+    ],
+    "answer": 0,
+    "explanation": "Potassium ferrocyanide reacts with ferric iron to form blue ferric ferrocyanide, e.g. in bone marrow iron stores or haemosiderin-laden macrophages.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 18,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Immunohistochemistry identifies cells by…",
+    "options": [
+      "Antibodies binding specific antigens, made visible by a coloured product",
+      "Their affinity for acidic dyes",
+      "Silver reduction",
+      "Their lipid content"
+    ],
+    "answer": 0,
+    "explanation": "An antibody against a protein (e.g. insulin, cytokeratin, CD20) is linked to an enzyme such as peroxidase, which produces a brown (DAB) deposit.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 19,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Glycogen in hepatocytes appears magenta with PAS. Which control proves the staining is glycogen?",
+    "options": [
+      "Loss of staining after diastase digestion",
+      "Staining with eosin",
+      "Silver impregnation",
+      "Staining at pH 1.0"
+    ],
+    "answer": 0,
+    "explanation": "Diastase (amylase) digests glycogen. PAS-positive material that disappears after digestion is glycogen; mucins remain.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 20,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Van Gieson's stain colours collagen…",
+    "options": [
+      "Red/pink, with muscle and cytoplasm yellow",
+      "Blue, with muscle red",
+      "Black",
+      "Green, with nuclei red"
+    ],
+    "answer": 0,
+    "explanation": "Picric acid and acid fuchsin stain collagen red and other tissue yellow. It is combined with Verhoeff's stain to show elastic fibres black.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 21,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Toluidine blue stains cartilage matrix and mast-cell granules…",
+    "options": [
+      "Purple-red (metachromatically)",
+      "Bright green",
+      "Yellow",
+      "Not at all"
+    ],
+    "answer": 0,
+    "explanation": "Sulphated glycosaminoglycans shift toluidine blue from blue to purple-red (metachromasia).",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 22,
+    "year": 1,
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "Congo red, viewed under polarised light, gives apple-green birefringence with…",
+    "options": [
+      "Amyloid",
+      "Collagen",
+      "Glycogen",
+      "Fat"
+    ],
+    "answer": 0,
+    "explanation": "Amyloid deposits bind Congo red in a regular arrangement, producing the classic apple-green birefringence.",
+    "chapter": 1,
+    "kind": "theory"
+  },
+  {
+    "id": 23,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Which epithelium lines the urinary bladder?",
+    "options": [
+      "Transitional epithelium (urothelium)",
+      "Stratified squamous non-keratinised",
+      "Simple columnar",
+      "Pseudostratified columnar"
+    ],
+    "answer": 0,
+    "explanation": "Urothelium has dome-shaped umbrella cells that flatten as the bladder fills, allowing stretch while staying impermeable to urine.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 24,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Which epithelium lines the trachea?",
+    "options": [
+      "Pseudostratified ciliated columnar with goblet cells",
+      "Simple squamous",
+      "Stratified cuboidal",
+      "Simple cuboidal"
+    ],
+    "answer": 0,
+    "explanation": "Respiratory epithelium traps particles in mucus from goblet cells and moves it upward with cilia.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 25,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "The lining of blood vessels (endothelium) is an example of…",
+    "options": [
+      "Simple squamous epithelium",
+      "Simple cuboidal epithelium",
+      "Transitional epithelium",
+      "Stratified squamous epithelium"
+    ],
+    "answer": 0,
+    "explanation": "Endothelium and mesothelium are simple squamous epithelia, ideal for diffusion and smooth surfaces.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 26,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Which epithelium lines the oesophagus in humans?",
+    "options": [
+      "Stratified squamous non-keratinised",
+      "Stratified squamous keratinised",
+      "Simple columnar",
+      "Transitional"
+    ],
+    "answer": 0,
+    "explanation": "The oesophagus needs protection from abrasion by food but stays moist, so it is non-keratinised. Skin is keratinised.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 27,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Which junction forms a seal that prevents molecules passing between epithelial cells?",
+    "options": [
+      "Tight junction (zonula occludens)",
+      "Gap junction",
+      "Desmosome (macula adherens)",
+      "Hemidesmosome"
+    ],
+    "answer": 0,
+    "explanation": "Tight junctions, formed by claudins and occludin, seal the paracellular space near the apical surface.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 28,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Which junction attaches epithelial cells to the basement membrane?",
+    "options": [
+      "Hemidesmosome",
+      "Desmosome",
+      "Zonula adherens",
+      "Gap junction"
+    ],
+    "answer": 0,
+    "explanation": "Hemidesmosomes link intermediate filaments to the basal lamina through integrins.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 29,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Microvilli differ from cilia because microvilli…",
+    "options": [
+      "Have an actin core and increase surface area",
+      "Have a 9+2 microtubule axoneme",
+      "Beat to move mucus",
+      "Arise from basal bodies"
+    ],
+    "answer": 0,
+    "explanation": "Microvilli are short, actin-supported projections for absorption. Cilia have a 9+2 microtubule axoneme and are motile.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 30,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Glands that release their secretion by exocytosis without losing cytoplasm are called…",
+    "options": [
+      "Merocrine",
+      "Holocrine",
+      "Apocrine",
+      "Endocrine"
+    ],
+    "answer": 0,
+    "explanation": "Most glands are merocrine (e.g. salivary, pancreatic). Sebaceous glands are holocrine (the whole cell is shed); apocrine glands lose apical cytoplasm.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 31,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Sebaceous glands secrete by which mechanism?",
+    "options": [
+      "Holocrine",
+      "Merocrine",
+      "Apocrine",
+      "Paracrine"
+    ],
+    "answer": 0,
+    "explanation": "In holocrine secretion the entire cell fills with product, dies and disintegrates to form the secretion (sebum).",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 32,
+    "year": 1,
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "Which epithelium lines the proximal convoluted tubule of the kidney?",
+    "options": [
+      "Simple cuboidal with a brush border",
+      "Simple squamous",
+      "Transitional",
+      "Pseudostratified columnar"
+    ],
+    "answer": 0,
+    "explanation": "PCT cells are cuboidal with a prominent microvillous brush border and many mitochondria for active reabsorption.",
+    "chapter": 4,
+    "kind": "theory"
+  },
+  {
+    "id": 33,
+    "year": 1,
+    "topic": "Ch 5 · Connective tissue",
+    "question": "Which cell synthesises collagen and ground substance in connective tissue proper?",
+    "options": [
+      "Fibroblast",
+      "Macrophage",
+      "Mast cell",
+      "Plasma cell"
+    ],
+    "answer": 0,
+    "explanation": "Fibroblasts are the resident cells that make collagen, elastic and reticular fibres and the ground substance.",
+    "chapter": 5,
+    "kind": "theory"
+  },
+  {
+    "id": 34,
+    "year": 1,
+    "topic": "Ch 5 · Connective tissue",
+    "question": "Reticular fibres are composed of which collagen type?",
+    "options": [
+      "Type III",
+      "Type I",
+      "Type II",
+      "Type IV"
+    ],
+    "answer": 0,
+    "explanation": "Reticular fibres are thin type III collagen fibres, demonstrated with silver stains (argyrophilic).",
+    "chapter": 5,
+    "kind": "theory"
+  },
+  {
+    "id": 35,
+    "year": 1,
+    "topic": "Ch 5 · Connective tissue",
+    "question": "Type II collagen is the main collagen of…",
+    "options": [
+      "Hyaline and elastic cartilage",
+      "Tendons",
+      "Basement membranes",
+      "Skin dermis"
+    ],
+    "answer": 0,
+    "explanation": "Type II forms fine fibrils in cartilage matrix. Type I is in bone, tendon and skin; type IV in basement membranes.",
+    "chapter": 5,
+    "kind": "theory"
+  },
+  {
+    "id": 36,
+    "year": 1,
+    "topic": "Ch 5 · Connective tissue",
+    "question": "Which type of collagen forms the lamina densa of basement membranes?",
+    "options": [
+      "Type IV",
+      "Type I",
+      "Type II",
+      "Type III"
+    ],
+    "answer": 0,
+    "explanation": "Type IV collagen forms a sheet-like network rather than fibrils, the scaffold of the basal lamina.",
+    "chapter": 5,
+    "kind": "theory"
+  },
+  {
+    "id": 37,
+    "year": 1,
+    "topic": "Ch 5 · Connective tissue",
+    "question": "Tendons are made of…",
+    "options": [
+      "Dense regular connective tissue",
+      "Dense irregular connective tissue",
+      "Loose areolar tissue",
+      "Reticular tissue"
+    ],
+    "answer": 0,
+    "explanation": "Parallel collagen bundles in dense regular CT give great tensile strength along one axis.",
+    "chapter": 5,
+    "kind": "theory"
+  },
+  {
+    "id": 38,
+    "year": 1,
+    "topic": "Ch 6 · Adipose tissue",
+    "question": "A cell with an eccentric 'clock-face' nucleus and a pale perinuclear Golgi area is a…",
+    "options": [
+      "Plasma cell",
+      "Mast cell",
+      "Fibroblast",
+      "Adipocyte"
+    ],
+    "answer": 0,
+    "explanation": "Plasma cells (antibody-producing B cells) have coarse peripheral chromatin and a negative Golgi image next to the nucleus.",
+    "chapter": 6,
+    "kind": "theory"
+  },
+  {
+    "id": 39,
+    "year": 1,
+    "topic": "Ch 6 · Adipose tissue",
+    "question": "Brown adipose tissue differs from white adipose tissue because its cells…",
+    "options": [
+      "Contain many small lipid droplets and many mitochondria",
+      "Have one large lipid droplet",
+      "Store glycogen instead of fat",
+      "Have no blood supply"
+    ],
+    "answer": 0,
+    "explanation": "Multilocular brown fat cells are packed with mitochondria containing thermogenin (UCP1) for heat production.",
+    "chapter": 6,
+    "kind": "theory"
+  },
+  {
+    "id": 40,
+    "year": 1,
+    "topic": "Ch 5 · Connective tissue",
+    "question": "Vitamin C deficiency (scurvy) impairs which step of collagen synthesis?",
+    "options": [
+      "Hydroxylation of proline and lysine",
+      "Transcription of collagen genes",
+      "Secretion of tropocollagen",
+      "Glycosylation in the Golgi"
+    ],
+    "answer": 0,
+    "explanation": "Prolyl and lysyl hydroxylases need vitamin C; without it collagen is unstable, causing bleeding gums and poor wound healing.",
+    "chapter": 5,
+    "kind": "theory"
+  },
+  {
+    "id": 41,
+    "year": 1,
+    "topic": "Ch 5 · Connective tissue",
+    "question": "Which connective tissue forms the stroma of lymph nodes, spleen and bone marrow?",
+    "options": [
+      "Reticular connective tissue",
+      "Dense regular connective tissue",
+      "Elastic tissue",
+      "Mucous connective tissue"
+    ],
+    "answer": 0,
+    "explanation": "A network of reticular fibres and reticular cells supports the free cells of lymphoid and haematopoietic organs.",
+    "chapter": 5,
+    "kind": "theory"
+  },
+  {
+    "id": 42,
+    "year": 1,
+    "topic": "Ch 6 · Adipose tissue",
+    "question": "Wharton's jelly of the umbilical cord is an example of…",
+    "options": [
+      "Mucous connective tissue",
+      "Dense irregular connective tissue",
+      "Reticular tissue",
+      "Adipose tissue"
+    ],
+    "answer": 0,
+    "explanation": "Mucous CT has abundant gel-like ground substance (hyaluronan) with scattered fibroblasts.",
+    "chapter": 6,
+    "kind": "theory"
+  },
+  {
+    "id": 43,
+    "year": 1,
+    "topic": "Ch 7 · Cartilage",
+    "question": "Which cartilage type lacks a perichondrium?",
+    "options": [
+      "Fibrocartilage",
+      "Hyaline cartilage of the trachea",
+      "Elastic cartilage",
+      "Hyaline cartilage of the larynx"
+    ],
+    "answer": 0,
+    "explanation": "Fibrocartilage (and articular hyaline cartilage) has no perichondrium. Fibrocartilage merges with dense connective tissue.",
+    "chapter": 7,
+    "kind": "theory"
+  },
+  {
+    "id": 44,
+    "year": 1,
+    "topic": "Ch 7 · Cartilage",
+    "question": "The external ear (auricle) is supported by…",
+    "options": [
+      "Elastic cartilage",
+      "Hyaline cartilage",
+      "Fibrocartilage",
+      "Bone"
+    ],
+    "answer": 0,
+    "explanation": "Elastic fibres allow the auricle and epiglottis to bend and recoil.",
+    "chapter": 7,
+    "kind": "theory"
+  },
+  {
+    "id": 45,
+    "year": 1,
+    "topic": "Ch 7 · Cartilage",
+    "question": "Intervertebral discs (annulus fibrosus) contain…",
+    "options": [
+      "Fibrocartilage",
+      "Elastic cartilage",
+      "Hyaline cartilage",
+      "Reticular tissue"
+    ],
+    "answer": 0,
+    "explanation": "Fibrocartilage withstands compression and tension, which is ideal for discs, menisci and the pubic symphysis.",
+    "chapter": 7,
+    "kind": "theory"
+  },
+  {
+    "id": 46,
+    "year": 1,
+    "topic": "Ch 7 · Cartilage",
+    "question": "Small groups of chondrocytes in one lacuna, derived from a single cell, are called…",
+    "options": [
+      "Isogenous groups",
+      "Osteons",
+      "Howship's lacunae",
+      "Haversian systems"
+    ],
+    "answer": 0,
+    "explanation": "Interstitial growth produces isogenous (cell-nest) groups of daughter chondrocytes.",
+    "chapter": 7,
+    "kind": "theory"
+  },
+  {
+    "id": 47,
+    "year": 1,
+    "topic": "Ch 8 · Bone",
+    "question": "The central canal of an osteon contains…",
+    "options": [
+      "Blood vessels and nerves",
+      "Bone marrow",
+      "Cartilage",
+      "Synovial fluid"
+    ],
+    "answer": 0,
+    "explanation": "Haversian canals carry vessels and nerves. Volkmann's canals connect them perpendicularly.",
+    "chapter": 8,
+    "kind": "theory"
+  },
+  {
+    "id": 48,
+    "year": 1,
+    "topic": "Ch 8 · Bone",
+    "question": "Osteoclasts are…",
+    "options": [
+      "Multinucleated cells derived from the monocyte–macrophage lineage",
+      "Mesenchymal cells that form bone",
+      "Mature osteoblasts trapped in lacunae",
+      "Chondrocytes in the growth plate"
+    ],
+    "answer": 0,
+    "explanation": "Osteoclasts fuse from monocyte precursors and resorb bone in Howship's lacunae using acid and enzymes.",
+    "chapter": 8,
+    "kind": "theory"
+  },
+  {
+    "id": 49,
+    "year": 1,
+    "topic": "Ch 8 · Bone",
+    "question": "Osteocytes communicate with each other through…",
+    "options": [
+      "Gap junctions between processes in canaliculi",
+      "Haversian canals",
+      "Volkmann's canals only",
+      "Synapses"
+    ],
+    "answer": 0,
+    "explanation": "Osteocyte processes run in tiny canaliculi and connect via gap junctions, sensing mechanical load.",
+    "chapter": 8,
+    "kind": "theory"
+  },
+  {
+    "id": 50,
+    "year": 1,
+    "topic": "Ch 8 · Bone",
+    "question": "In the epiphyseal growth plate, chondrocytes stacked in columns are found in the zone of…",
+    "options": [
+      "Proliferation",
+      "Resting (reserve) cartilage",
+      "Ossification",
+      "Calcified cartilage"
+    ],
+    "answer": 0,
+    "explanation": "Proliferating chondrocytes divide and line up in columns, pushing the epiphysis away from the shaft.",
+    "chapter": 8,
+    "kind": "theory"
+  },
+  {
+    "id": 51,
+    "year": 1,
+    "topic": "Ch 8 · Bone",
+    "question": "Flat bones of the skull form mainly by…",
+    "options": [
+      "Intramembranous ossification",
+      "Endochondral ossification",
+      "Appositional cartilage growth",
+      "Interstitial cartilage growth"
+    ],
+    "answer": 0,
+    "explanation": "In intramembranous ossification mesenchymal cells differentiate directly into osteoblasts without a cartilage model.",
+    "chapter": 8,
+    "kind": "theory"
+  },
+  {
+    "id": 52,
+    "year": 1,
+    "topic": "Ch 8 · Bone",
+    "question": "Which hormone stimulates osteoclast activity (indirectly, via osteoblasts) to raise blood calcium?",
+    "options": [
+      "Parathyroid hormone",
+      "Calcitonin",
+      "Insulin",
+      "Oxytocin"
+    ],
+    "answer": 0,
+    "explanation": "PTH acts on osteoblasts, which express RANKL to activate osteoclasts. Calcitonin inhibits osteoclasts.",
+    "chapter": 8,
+    "kind": "theory"
+  },
+  {
+    "id": 53,
+    "year": 1,
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "Intercalated discs are found in…",
+    "options": [
+      "Cardiac muscle",
+      "Skeletal muscle",
+      "Smooth muscle",
+      "Myoepithelial cells"
+    ],
+    "answer": 0,
+    "explanation": "Intercalated discs join cardiac muscle cells end to end with desmosomes, adherens junctions and gap junctions.",
+    "chapter": 10,
+    "kind": "theory"
+  },
+  {
+    "id": 54,
+    "year": 1,
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "Skeletal muscle fibres have nuclei located…",
+    "options": [
+      "At the periphery, under the sarcolemma",
+      "In the centre of the cell",
+      "Only at the ends of the fibre",
+      "Outside the fibre in satellite cells only"
+    ],
+    "answer": 0,
+    "explanation": "Peripheral nuclei distinguish skeletal muscle from cardiac and smooth muscle, which have central nuclei.",
+    "chapter": 10,
+    "kind": "theory"
+  },
+  {
+    "id": 55,
+    "year": 1,
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "Which band of the sarcomere does NOT change length during contraction?",
+    "options": [
+      "A band",
+      "I band",
+      "H zone",
+      "Sarcomere (Z to Z)"
+    ],
+    "answer": 0,
+    "explanation": "The A band equals the length of the myosin filaments. I band and H zone shorten as filaments slide.",
+    "chapter": 10,
+    "kind": "theory"
+  },
+  {
+    "id": 56,
+    "year": 1,
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "The connective tissue surrounding an individual skeletal muscle fibre is the…",
+    "options": [
+      "Endomysium",
+      "Perimysium",
+      "Epimysium",
+      "Perineurium"
+    ],
+    "answer": 0,
+    "explanation": "Endomysium surrounds each fibre, perimysium each fascicle and epimysium the whole muscle.",
+    "chapter": 10,
+    "kind": "theory"
+  },
+  {
+    "id": 57,
+    "year": 1,
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "The triad of skeletal muscle consists of…",
+    "options": [
+      "One T-tubule flanked by two terminal cisternae of sarcoplasmic reticulum",
+      "Three myofibrils",
+      "Two T-tubules and one cisterna",
+      "Actin, myosin and titin"
+    ],
+    "answer": 0,
+    "explanation": "Triads (at the A–I junction) couple membrane depolarisation to calcium release from the SR.",
+    "chapter": 10,
+    "kind": "theory"
+  },
+  {
+    "id": 58,
+    "year": 1,
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "Smooth muscle cells are best described as…",
+    "options": [
+      "Spindle-shaped with a single central nucleus and no striations",
+      "Branched and striated with intercalated discs",
+      "Multinucleated cylinders with peripheral nuclei",
+      "Striated with central nuclei"
+    ],
+    "answer": 0,
+    "explanation": "Smooth muscle lacks sarcomeres; actin and myosin are anchored to dense bodies, so no striations are seen.",
+    "chapter": 10,
+    "kind": "theory"
+  },
+  {
+    "id": 59,
+    "year": 1,
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "Which muscle type can regenerate best after injury in adults?",
+    "options": [
+      "Smooth muscle",
+      "Cardiac muscle",
+      "Skeletal muscle without satellite cells",
+      "All equally"
+    ],
+    "answer": 0,
+    "explanation": "Smooth muscle cells can divide. Skeletal muscle regenerates partly through satellite cells; cardiac muscle hardly at all (it scars).",
+    "chapter": 10,
+    "kind": "theory"
+  },
+  {
+    "id": 60,
+    "year": 1,
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "Satellite cells are…",
+    "options": [
+      "Stem cells of skeletal muscle located beneath the basal lamina",
+      "Glial cells around ganglion neurons only",
+      "Cardiac pacemaker cells",
+      "Smooth muscle precursors in vessels"
+    ],
+    "answer": 0,
+    "explanation": "Muscle satellite cells sit between the sarcolemma and basal lamina and form new fibres after injury. (Satellite cells in ganglia are a different, glial cell type.)",
+    "chapter": 10,
+    "kind": "theory"
+  },
+  {
+    "id": 61,
+    "year": 1,
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "Myelin in the peripheral nervous system is formed by…",
+    "options": [
+      "Schwann cells",
+      "Oligodendrocytes",
+      "Astrocytes",
+      "Microglia"
+    ],
+    "answer": 0,
+    "explanation": "One Schwann cell myelinates one internode of one axon in the PNS. Oligodendrocytes myelinate several axons in the CNS.",
+    "chapter": 9,
+    "kind": "theory"
+  },
+  {
+    "id": 62,
+    "year": 1,
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "Basophilic clumps of rough ER in neuron cell bodies are called…",
+    "options": [
+      "Nissl bodies",
+      "Herring bodies",
+      "Lewy bodies",
+      "Barr bodies"
+    ],
+    "answer": 0,
+    "explanation": "Nissl substance is rough ER and ribosomes. It is found in the soma and dendrites but not the axon hillock or axon.",
+    "chapter": 9,
+    "kind": "theory"
+  },
+  {
+    "id": 63,
+    "year": 1,
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "Which glial cells are the resident immune (phagocytic) cells of the CNS?",
+    "options": [
+      "Microglia",
+      "Astrocytes",
+      "Ependymal cells",
+      "Oligodendrocytes"
+    ],
+    "answer": 0,
+    "explanation": "Microglia derive from yolk-sac macrophage precursors and act as the brain's immune cells.",
+    "chapter": 9,
+    "kind": "theory"
+  },
+  {
+    "id": 64,
+    "year": 1,
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "The connective tissue layer that surrounds each nerve fascicle and forms a blood–nerve barrier is the…",
+    "options": [
+      "Perineurium",
+      "Endoneurium",
+      "Epineurium",
+      "Pia mater"
+    ],
+    "answer": 0,
+    "explanation": "Perineurial cells are joined by tight junctions, isolating the nerve fibres in each fascicle.",
+    "chapter": 9,
+    "kind": "theory"
+  },
+  {
+    "id": 65,
+    "year": 1,
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "Neurons of the dorsal root ganglion are…",
+    "options": [
+      "Pseudounipolar",
+      "Multipolar",
+      "Bipolar",
+      "Anaxonic"
+    ],
+    "answer": 0,
+    "explanation": "Sensory neurons in spinal ganglia have a single process that splits into a peripheral and a central branch.",
+    "chapter": 9,
+    "kind": "theory"
+  },
+  {
+    "id": 66,
+    "year": 1,
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "Gaps in the myelin sheath where saltatory conduction occurs are called…",
+    "options": [
+      "Nodes of Ranvier",
+      "Schmidt–Lanterman clefts",
+      "Internodes",
+      "Synaptic clefts"
+    ],
+    "answer": 0,
+    "explanation": "Action potentials jump from node to node, greatly increasing conduction velocity.",
+    "chapter": 9,
+    "kind": "theory"
+  },
+  {
+    "id": 67,
+    "year": 1,
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "Which cells line the ventricles of the brain and central canal of the spinal cord?",
+    "options": [
+      "Ependymal cells",
+      "Astrocytes",
+      "Schwann cells",
+      "Satellite cells"
+    ],
+    "answer": 0,
+    "explanation": "Ependymal cells are ciliated cuboidal–columnar glial cells; modified ependyma forms the choroid plexus epithelium.",
+    "chapter": 9,
+    "kind": "theory"
+  },
+  {
+    "id": 68,
+    "year": 1,
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "Purkinje cells are the large, flask-shaped neurons of the…",
+    "options": [
+      "Cerebellar cortex",
+      "Cerebral cortex",
+      "Spinal cord grey matter",
+      "Dorsal root ganglion"
+    ],
+    "answer": 0,
+    "explanation": "Purkinje cells form a single layer between the molecular and granular layers of the cerebellum.",
+    "chapter": 9,
+    "kind": "theory"
+  },
+  {
+    "id": 69,
+    "year": 1,
+    "topic": "Ch 12 · Blood",
+    "question": "Which is the most common white blood cell in normal adult blood?",
+    "options": [
+      "Neutrophil",
+      "Lymphocyte",
+      "Monocyte",
+      "Eosinophil"
+    ],
+    "answer": 0,
+    "explanation": "Neutrophils make up about 55–70% of leukocytes, lymphocytes about 20–40%.",
+    "chapter": 12,
+    "kind": "theory"
+  },
+  {
+    "id": 70,
+    "year": 1,
+    "topic": "Ch 12 · Blood",
+    "question": "A leukocyte with a bilobed nucleus and large orange-red granules is a(n)…",
+    "options": [
+      "Eosinophil",
+      "Basophil",
+      "Neutrophil",
+      "Monocyte"
+    ],
+    "answer": 0,
+    "explanation": "Eosinophil granules contain major basic protein; numbers rise in parasitic infections and allergy.",
+    "chapter": 12,
+    "kind": "theory"
+  },
+  {
+    "id": 71,
+    "year": 1,
+    "topic": "Ch 12 · Blood",
+    "question": "Which leukocyte contains histamine and heparin and has granules that obscure the nucleus?",
+    "options": [
+      "Basophil",
+      "Eosinophil",
+      "Lymphocyte",
+      "Neutrophil"
+    ],
+    "answer": 0,
+    "explanation": "Basophils are the rarest leukocytes (under 1%) and take part in allergic reactions.",
+    "chapter": 12,
+    "kind": "theory"
+  },
+  {
+    "id": 72,
+    "year": 1,
+    "topic": "Ch 12 · Blood",
+    "question": "The largest leukocyte, with a kidney-shaped nucleus, which becomes a macrophage in tissues, is the…",
+    "options": [
+      "Monocyte",
+      "Lymphocyte",
+      "Neutrophil",
+      "Basophil"
+    ],
+    "answer": 0,
+    "explanation": "Monocytes leave the blood and differentiate into tissue macrophages.",
+    "chapter": 12,
+    "kind": "theory"
+  },
+  {
+    "id": 73,
+    "year": 1,
+    "topic": "Ch 13 · Hemopoiesis",
+    "question": "Platelets are produced by fragmentation of…",
+    "options": [
+      "Megakaryocytes",
+      "Erythroblasts",
+      "Monocytes",
+      "Plasma cells"
+    ],
+    "answer": 0,
+    "explanation": "Large, polyploid megakaryocytes in the bone marrow shed cytoplasmic fragments (platelets) into sinusoids.",
+    "chapter": 13,
+    "kind": "theory"
+  },
+  {
+    "id": 74,
+    "year": 1,
+    "topic": "Ch 12 · Blood",
+    "question": "Mature human red blood cells…",
+    "options": [
+      "Lack a nucleus and organelles",
+      "Contain a small nucleus",
+      "Have abundant mitochondria",
+      "Are produced in the spleen in adults"
+    ],
+    "answer": 0,
+    "explanation": "Erythrocytes are anucleate biconcave discs that rely on glycolysis; they live about 120 days.",
+    "chapter": 12,
+    "kind": "theory"
+  },
+  {
+    "id": 75,
+    "year": 1,
+    "topic": "Ch 13 · Hemopoiesis",
+    "question": "A reticulocyte is…",
+    "options": [
+      "An immature red cell with residual ribosomal RNA",
+      "A lymphocyte precursor",
+      "A type of platelet",
+      "A reticular fibre cell"
+    ],
+    "answer": 0,
+    "explanation": "Reticulocytes still contain ribosomes, seen as a reticulum with supravital stains; they make up about 1% of red cells.",
+    "chapter": 13,
+    "kind": "theory"
+  },
+  {
+    "id": 76,
+    "year": 1,
+    "topic": "Ch 13 · Hemopoiesis",
+    "question": "Which hormone, produced mainly by the kidney, stimulates erythropoiesis?",
+    "options": [
+      "Erythropoietin",
+      "Thrombopoietin",
+      "Renin",
+      "Aldosterone"
+    ],
+    "answer": 0,
+    "explanation": "Interstitial cells of the renal cortex release erythropoietin in response to hypoxia.",
+    "chapter": 13,
+    "kind": "theory"
+  },
+  {
+    "id": 77,
+    "year": 1,
+    "topic": "Ch 13 · Hemopoiesis",
+    "question": "In adults, active (red) haematopoietic marrow is found mainly in…",
+    "options": [
+      "Flat bones such as the sternum, pelvis and vertebrae",
+      "The diaphyses of long bones",
+      "The liver",
+      "The spleen"
+    ],
+    "answer": 0,
+    "explanation": "With age, red marrow in long-bone shafts is replaced by yellow (fatty) marrow.",
+    "chapter": 13,
+    "kind": "theory"
+  },
+  {
+    "id": 78,
+    "year": 2,
+    "topic": "Ch 11 · The circulatory system",
+    "question": "The thickest layer of a muscular (medium) artery is the…",
+    "options": [
+      "Tunica media",
+      "Tunica intima",
+      "Tunica adventitia",
+      "Internal elastic lamina"
+    ],
+    "answer": 0,
+    "explanation": "Muscular arteries have a thick media of smooth muscle, bounded by prominent internal and external elastic laminae.",
+    "chapter": 11,
+    "kind": "theory"
+  },
+  {
+    "id": 79,
+    "year": 2,
+    "topic": "Ch 11 · The circulatory system",
+    "question": "The thickest layer of a large vein is usually the…",
+    "options": [
+      "Tunica adventitia",
+      "Tunica media",
+      "Tunica intima",
+      "Endothelium"
+    ],
+    "answer": 0,
+    "explanation": "Veins have a thin media and a thick adventitia, often with longitudinal smooth muscle bundles.",
+    "chapter": 11,
+    "kind": "theory"
+  },
+  {
+    "id": 80,
+    "year": 2,
+    "topic": "Ch 11 · The circulatory system",
+    "question": "Elastic arteries such as the aorta are characterised by…",
+    "options": [
+      "Many concentric fenestrated elastic lamellae in the media",
+      "A media of only smooth muscle without elastin",
+      "Valves",
+      "A thick adventitia and thin media"
+    ],
+    "answer": 0,
+    "explanation": "Elastic lamellae let the aorta stretch in systole and recoil in diastole, smoothing blood flow.",
+    "chapter": 11,
+    "kind": "theory"
+  },
+  {
+    "id": 81,
+    "year": 2,
+    "topic": "Ch 11 · The circulatory system",
+    "question": "Which capillary type, with large gaps and a discontinuous basal lamina, is found in the liver, spleen and bone marrow?",
+    "options": [
+      "Sinusoidal (discontinuous) capillaries",
+      "Continuous capillaries",
+      "Fenestrated capillaries",
+      "Lymphatic capillaries"
+    ],
+    "answer": 0,
+    "explanation": "Sinusoids allow cells and large molecules to pass between blood and tissue.",
+    "chapter": 11,
+    "kind": "theory"
+  },
+  {
+    "id": 82,
+    "year": 2,
+    "topic": "Ch 11 · The circulatory system",
+    "question": "Continuous capillaries with tight junctions form the barrier in the…",
+    "options": [
+      "Brain (blood–brain barrier)",
+      "Renal glomerulus",
+      "Liver",
+      "Endocrine glands"
+    ],
+    "answer": 0,
+    "explanation": "Continuous endothelium with tight junctions, supported by astrocyte end-feet, forms the blood–brain barrier.",
+    "chapter": 11,
+    "kind": "theory"
+  },
+  {
+    "id": 83,
+    "year": 2,
+    "topic": "Ch 11 · The circulatory system",
+    "question": "Purkinje fibres of the heart are…",
+    "options": [
+      "Modified cardiac muscle cells that conduct impulses",
+      "Neurons of the vagus nerve",
+      "Smooth muscle cells",
+      "Cerebellar neurons"
+    ],
+    "answer": 0,
+    "explanation": "Large, pale, glycogen-rich cardiac muscle cells in the subendocardium conduct impulses rapidly to the ventricles.",
+    "chapter": 11,
+    "kind": "theory"
+  },
+  {
+    "id": 84,
+    "year": 2,
+    "topic": "Ch 11 · The circulatory system",
+    "question": "Weibel–Palade bodies, containing von Willebrand factor, are found in…",
+    "options": [
+      "Endothelial cells",
+      "Cardiac muscle cells",
+      "Fibroblasts",
+      "Pericytes"
+    ],
+    "answer": 0,
+    "explanation": "These rod-shaped granules store vWF and P-selectin for clotting and leukocyte adhesion.",
+    "chapter": 11,
+    "kind": "theory"
+  },
+  {
+    "id": 85,
+    "year": 2,
+    "topic": "Ch 11 · The circulatory system",
+    "question": "Atrial cardiac muscle cells secrete…",
+    "options": [
+      "Atrial natriuretic peptide",
+      "Renin",
+      "Aldosterone",
+      "Angiotensin II"
+    ],
+    "answer": 0,
+    "explanation": "ANP is released when the atria stretch and promotes sodium and water loss by the kidney.",
+    "chapter": 11,
+    "kind": "theory"
+  },
+  {
+    "id": 86,
+    "year": 2,
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "Hassall's corpuscles are characteristic of the…",
+    "options": [
+      "Thymic medulla",
+      "Spleen",
+      "Lymph node cortex",
+      "Palatine tonsil"
+    ],
+    "answer": 0,
+    "explanation": "Concentric whorls of keratinised epithelial reticular cells in the medulla are diagnostic of the thymus.",
+    "chapter": 14,
+    "kind": "theory"
+  },
+  {
+    "id": 87,
+    "year": 2,
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "The T-cell zone of a lymph node is the…",
+    "options": [
+      "Paracortex",
+      "Outer cortex follicles",
+      "Medullary cords",
+      "Subcapsular sinus"
+    ],
+    "answer": 0,
+    "explanation": "The paracortex contains T cells and high endothelial venules where lymphocytes enter the node.",
+    "chapter": 14,
+    "kind": "theory"
+  },
+  {
+    "id": 88,
+    "year": 2,
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "Germinal centres in lymphoid follicles are sites of…",
+    "options": [
+      "B-cell proliferation and maturation",
+      "T-cell selection",
+      "Red cell destruction",
+      "Platelet production"
+    ],
+    "answer": 0,
+    "explanation": "Secondary follicles with pale germinal centres form when B cells are activated by antigen.",
+    "chapter": 14,
+    "kind": "theory"
+  },
+  {
+    "id": 89,
+    "year": 2,
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "The periarteriolar lymphoid sheath (PALS) of the spleen contains mainly…",
+    "options": [
+      "T lymphocytes",
+      "B lymphocytes",
+      "Red blood cells",
+      "Plasma cells"
+    ],
+    "answer": 0,
+    "explanation": "PALS around central arterioles is the T-cell zone of the white pulp. Follicles hold B cells.",
+    "chapter": 14,
+    "kind": "theory"
+  },
+  {
+    "id": 90,
+    "year": 2,
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "The red pulp of the spleen is responsible for…",
+    "options": [
+      "Filtering blood and removing old red blood cells",
+      "T-cell maturation",
+      "Producing lymph",
+      "Antibody class switching only"
+    ],
+    "answer": 0,
+    "explanation": "Splenic cords and sinusoids of the red pulp trap aged, damaged red cells, which macrophages destroy.",
+    "chapter": 14,
+    "kind": "theory"
+  },
+  {
+    "id": 91,
+    "year": 2,
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "Which lymphoid organ has afferent lymphatic vessels?",
+    "options": [
+      "Lymph node",
+      "Spleen",
+      "Thymus",
+      "Palatine tonsil"
+    ],
+    "answer": 0,
+    "explanation": "Only lymph nodes filter lymph arriving via afferent vessels. The spleen filters blood, and the thymus and tonsils have efferent lymphatics only.",
+    "chapter": 14,
+    "kind": "theory"
+  },
+  {
+    "id": 92,
+    "year": 2,
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "The palatine tonsil is covered by…",
+    "options": [
+      "Stratified squamous non-keratinised epithelium with crypts",
+      "Pseudostratified ciliated epithelium",
+      "Simple columnar epithelium",
+      "Transitional epithelium"
+    ],
+    "answer": 0,
+    "explanation": "Deep crypts lined by stratified squamous epithelium increase contact with antigens. The pharyngeal tonsil has respiratory epithelium.",
+    "chapter": 14,
+    "kind": "theory"
+  },
+  {
+    "id": 93,
+    "year": 2,
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "Positive and negative selection of T cells takes place in the…",
+    "options": [
+      "Thymus",
+      "Bone marrow",
+      "Lymph node",
+      "Spleen"
+    ],
+    "answer": 0,
+    "explanation": "Thymic epithelial cells test developing thymocytes, deleting self-reactive cells and keeping useful ones.",
+    "chapter": 14,
+    "kind": "theory"
+  },
+  {
+    "id": 94,
+    "year": 2,
+    "topic": "Ch 17 · The respiratory system",
+    "question": "Which airway is the first to lack cartilage?",
+    "options": [
+      "Bronchiole",
+      "Main bronchus",
+      "Segmental bronchus",
+      "Trachea"
+    ],
+    "answer": 0,
+    "explanation": "Bronchioles (under about 1 mm) have no cartilage or glands and rely on smooth muscle.",
+    "chapter": 17,
+    "kind": "theory"
+  },
+  {
+    "id": 95,
+    "year": 2,
+    "topic": "Ch 17 · The respiratory system",
+    "question": "Type II pneumocytes…",
+    "options": [
+      "Secrete surfactant and act as progenitors for type I cells",
+      "Form most of the alveolar gas-exchange surface",
+      "Are alveolar macrophages",
+      "Produce mucus"
+    ],
+    "answer": 0,
+    "explanation": "Cuboidal type II cells contain lamellar bodies with surfactant; type I cells are thin and cover about 95% of the surface.",
+    "chapter": 17,
+    "kind": "theory"
+  },
+  {
+    "id": 96,
+    "year": 2,
+    "topic": "Ch 17 · The respiratory system",
+    "question": "Club (Clara) cells are found in…",
+    "options": [
+      "Bronchioles",
+      "Trachea",
+      "Nasal cavity",
+      "Alveolar sacs"
+    ],
+    "answer": 0,
+    "explanation": "Dome-shaped, non-ciliated club cells protect the bronchiolar epithelium and detoxify inhaled substances.",
+    "chapter": 17,
+    "kind": "theory"
+  },
+  {
+    "id": 97,
+    "year": 2,
+    "topic": "Ch 17 · The respiratory system",
+    "question": "Alveolar macrophages that contain phagocytosed particles are also called…",
+    "options": [
+      "Dust cells",
+      "Club cells",
+      "Goblet cells",
+      "Brush cells"
+    ],
+    "answer": 0,
+    "explanation": "Dust cells engulf inhaled particles and are cleared via the mucociliary escalator or lymphatics.",
+    "chapter": 17,
+    "kind": "theory"
+  },
+  {
+    "id": 98,
+    "year": 2,
+    "topic": "Ch 17 · The respiratory system",
+    "question": "The blood–air barrier consists of…",
+    "options": [
+      "Type I pneumocyte, fused basal laminae and capillary endothelium",
+      "Type II pneumocyte and smooth muscle",
+      "Ciliated epithelium and cartilage",
+      "Macrophages and surfactant only"
+    ],
+    "answer": 0,
+    "explanation": "This barrier is only about 0.2–0.5 µm thick, which allows rapid gas diffusion.",
+    "chapter": 17,
+    "kind": "theory"
+  },
+  {
+    "id": 99,
+    "year": 2,
+    "topic": "Ch 17 · The respiratory system",
+    "question": "The olfactory epithelium contains…",
+    "options": [
+      "Bipolar olfactory neurons, supporting cells and basal cells",
+      "Goblet cells and cilia only",
+      "Stratified squamous cells",
+      "Type I and II pneumocytes"
+    ],
+    "answer": 0,
+    "explanation": "Olfactory receptor neurons are bipolar and are replaced throughout life from basal stem cells.",
+    "chapter": 17,
+    "kind": "theory"
+  },
+  {
+    "id": 100,
+    "year": 2,
+    "topic": "Ch 17 · The respiratory system",
+    "question": "The epiglottis is supported by…",
+    "options": [
+      "Elastic cartilage",
+      "Hyaline cartilage",
+      "Fibrocartilage",
+      "Bone"
+    ],
+    "answer": 0,
+    "explanation": "Most laryngeal cartilages are hyaline, but the epiglottis contains elastic cartilage.",
+    "chapter": 17,
+    "kind": "theory"
+  },
+  {
+    "id": 101,
+    "year": 2,
+    "topic": "Ch 17 · The respiratory system",
+    "question": "A respiratory bronchiole is identified by…",
+    "options": [
+      "Alveoli opening directly from its wall",
+      "C-shaped cartilage rings",
+      "Seromucous glands",
+      "Pseudostratified epithelium with goblet cells"
+    ],
+    "answer": 0,
+    "explanation": "Respiratory bronchioles are the first part of the respiratory (gas-exchange) zone.",
+    "chapter": 17,
+    "kind": "theory"
+  },
+  {
+    "id": 102,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "Brunner's glands in the submucosa identify the…",
+    "options": [
+      "Duodenum",
+      "Jejunum",
+      "Ileum",
+      "Colon"
+    ],
+    "answer": 0,
+    "explanation": "Submucosal mucous glands that secrete alkaline mucus are found only in the duodenum.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 103,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "Peyer's patches are characteristic of the…",
+    "options": [
+      "Ileum",
+      "Duodenum",
+      "Stomach",
+      "Oesophagus"
+    ],
+    "answer": 0,
+    "explanation": "Large aggregates of lymphoid follicles in the ileal mucosa and submucosa are part of GALT.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 104,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "Parietal cells of the stomach secrete…",
+    "options": [
+      "Hydrochloric acid and intrinsic factor",
+      "Pepsinogen",
+      "Gastrin",
+      "Mucus only"
+    ],
+    "answer": 0,
+    "explanation": "Pink parietal cells, rich in mitochondria and intracellular canaliculi, produce HCl and intrinsic factor for vitamin B12 absorption.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 105,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "Chief cells of the gastric glands secrete…",
+    "options": [
+      "Pepsinogen",
+      "Hydrochloric acid",
+      "Intrinsic factor",
+      "Histamine"
+    ],
+    "answer": 0,
+    "explanation": "Basophilic chief cells at the base of fundic glands secrete pepsinogen and gastric lipase.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 106,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "Paneth cells, with large eosinophilic granules at the base of intestinal crypts, secrete…",
+    "options": [
+      "Antimicrobial proteins such as lysozyme and defensins",
+      "Mucus",
+      "Gastrin",
+      "Bile"
+    ],
+    "answer": 0,
+    "explanation": "Paneth cells protect the crypt stem cells by releasing antimicrobial peptides.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 107,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "The colon is distinguished from the small intestine by…",
+    "options": [
+      "No villi and abundant goblet cells in straight crypts",
+      "Tall villi",
+      "Brunner's glands",
+      "Plicae circulares with villi"
+    ],
+    "answer": 0,
+    "explanation": "The large intestine absorbs water and secretes mucus. It has crypts but no villi.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 108,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "The myenteric (Auerbach's) plexus lies…",
+    "options": [
+      "Between the inner circular and outer longitudinal muscle layers",
+      "In the submucosa",
+      "In the lamina propria",
+      "In the serosa"
+    ],
+    "answer": 0,
+    "explanation": "The myenteric plexus controls peristalsis. The submucosal (Meissner's) plexus regulates secretion and blood flow.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 109,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "Lacteals in the core of intestinal villi are…",
+    "options": [
+      "Lymphatic capillaries that absorb fat (chylomicrons)",
+      "Arterioles",
+      "Smooth muscle cells",
+      "Goblet cells"
+    ],
+    "answer": 0,
+    "explanation": "Chylomicrons are too large for blood capillaries and enter the lymphatic lacteals.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 110,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "The upper third of the oesophagus contains which type of muscle in its muscularis externa?",
+    "options": [
+      "Skeletal muscle",
+      "Smooth muscle",
+      "Cardiac muscle",
+      "No muscle"
+    ],
+    "answer": 0,
+    "explanation": "The upper third is skeletal, the middle third mixed and the lower third smooth muscle.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 111,
+    "year": 2,
+    "topic": "Ch 15 · Digestive tract",
+    "question": "Gut-associated enteroendocrine cells (e.g. G cells secreting gastrin) are found…",
+    "options": [
+      "Scattered within the epithelium of glands",
+      "Only in the pancreas",
+      "In the serosa",
+      "In Peyer's patches only"
+    ],
+    "answer": 0,
+    "explanation": "These diffuse neuroendocrine cells release hormones such as gastrin, CCK and secretin into the lamina propria.",
+    "chapter": 15,
+    "kind": "theory"
+  },
+  {
+    "id": 112,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "The portal triad contains…",
+    "options": [
+      "A branch of the portal vein, a hepatic artery branch and a bile duct",
+      "A central vein, sinusoids and hepatocytes",
+      "Two arteries and a vein",
+      "Lymphatics only"
+    ],
+    "answer": 0,
+    "explanation": "Portal triads sit at the corners of the classic hepatic lobule (lymphatics and nerves are also present).",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 113,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "Kupffer cells are…",
+    "options": [
+      "Macrophages lining hepatic sinusoids",
+      "Fat-storing stellate cells",
+      "Bile duct cells",
+      "Endocrine cells of the pancreas"
+    ],
+    "answer": 0,
+    "explanation": "Kupffer cells phagocytose old red cells, bacteria and debris from portal blood.",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 114,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "Vitamin A is stored in the liver by…",
+    "options": [
+      "Hepatic stellate (Ito) cells in the space of Disse",
+      "Kupffer cells",
+      "Hepatocytes only",
+      "Cholangiocytes"
+    ],
+    "answer": 0,
+    "explanation": "Stellate cells store vitamin A in lipid droplets. When activated they produce collagen and cause fibrosis in cirrhosis.",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 115,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "Which hepatic zone (acinus) is most vulnerable to ischaemia?",
+    "options": [
+      "Zone 3, around the central vein",
+      "Zone 1, around the portal tract",
+      "Zone 2",
+      "All zones equally"
+    ],
+    "answer": 0,
+    "explanation": "Zone 3 receives the least oxygenated blood, so it is damaged first in hypoxia.",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 116,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "The most numerous cells in pancreatic islets secrete…",
+    "options": [
+      "Insulin (beta cells)",
+      "Glucagon (alpha cells)",
+      "Somatostatin (delta cells)",
+      "Pancreatic polypeptide"
+    ],
+    "answer": 0,
+    "explanation": "Beta cells make up about 70% of islet cells, mostly in the islet centre.",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 117,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "Centroacinar cells are characteristic of the…",
+    "options": [
+      "Exocrine pancreas",
+      "Parotid gland",
+      "Liver",
+      "Thyroid gland"
+    ],
+    "answer": 0,
+    "explanation": "Centroacinar cells are the start of the intercalated duct inside the acinus; they secrete bicarbonate.",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 118,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "Which salivary gland is purely serous?",
+    "options": [
+      "Parotid gland",
+      "Submandibular gland",
+      "Sublingual gland",
+      "Minor palatine glands"
+    ],
+    "answer": 0,
+    "explanation": "The parotid produces watery, amylase-rich saliva. The submandibular is mixed (mostly serous) and the sublingual mostly mucous.",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 119,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "Serous demilunes are…",
+    "options": [
+      "Caps of serous cells on mucous acini",
+      "Duct segments with striations",
+      "Myoepithelial cells",
+      "Fat cells in salivary glands"
+    ],
+    "answer": 0,
+    "explanation": "In routine sections serous cells appear as crescents capping mucous tubules (partly a fixation artefact).",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 120,
+    "year": 2,
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "The gallbladder mucosa lacks…",
+    "options": [
+      "Goblet cells and a muscularis mucosae",
+      "Simple columnar epithelium",
+      "Smooth muscle",
+      "A lamina propria"
+    ],
+    "answer": 0,
+    "explanation": "Its tall columnar cells absorb water to concentrate bile; there are no goblet cells and no muscularis mucosae.",
+    "chapter": 16,
+    "kind": "theory"
+  },
+  {
+    "id": 121,
+    "year": 2,
+    "topic": "Ch 19 · The urinary system",
+    "question": "Podocytes are found in the…",
+    "options": [
+      "Visceral layer of Bowman's capsule",
+      "Proximal convoluted tubule",
+      "Collecting duct",
+      "Urinary bladder"
+    ],
+    "answer": 0,
+    "explanation": "Podocyte foot processes and slit diaphragms form part of the glomerular filtration barrier.",
+    "chapter": 19,
+    "kind": "theory"
+  },
+  {
+    "id": 122,
+    "year": 2,
+    "topic": "Ch 19 · The urinary system",
+    "question": "The macula densa is a specialised part of the…",
+    "options": [
+      "Distal convoluted tubule",
+      "Proximal convoluted tubule",
+      "Glomerulus",
+      "Collecting duct"
+    ],
+    "answer": 0,
+    "explanation": "Densely packed DCT cells sense NaCl in the tubular fluid as part of the juxtaglomerular apparatus.",
+    "chapter": 19,
+    "kind": "theory"
+  },
+  {
+    "id": 123,
+    "year": 2,
+    "topic": "Ch 19 · The urinary system",
+    "question": "Renin is secreted by…",
+    "options": [
+      "Juxtaglomerular cells of the afferent arteriole",
+      "Macula densa cells",
+      "Podocytes",
+      "Mesangial cells"
+    ],
+    "answer": 0,
+    "explanation": "JG cells are modified smooth muscle cells containing renin granules.",
+    "chapter": 19,
+    "kind": "theory"
+  },
+  {
+    "id": 124,
+    "year": 2,
+    "topic": "Ch 19 · The urinary system",
+    "question": "A tubule with a prominent brush border, eosinophilic cytoplasm and indistinct cell borders is the…",
+    "options": [
+      "Proximal convoluted tubule",
+      "Distal convoluted tubule",
+      "Collecting duct",
+      "Thin limb of Henle"
+    ],
+    "answer": 0,
+    "explanation": "PCT cells have many mitochondria and microvilli because they reabsorb about 65% of the filtrate.",
+    "chapter": 19,
+    "kind": "theory"
+  },
+  {
+    "id": 125,
+    "year": 2,
+    "topic": "Ch 19 · The urinary system",
+    "question": "Collecting ducts are identified by…",
+    "options": [
+      "Pale cuboidal to columnar cells with distinct lateral borders",
+      "A dense brush border",
+      "Simple squamous lining",
+      "Transitional epithelium"
+    ],
+    "answer": 0,
+    "explanation": "Principal cells respond to ADH (aquaporin-2), and intercalated cells regulate acid–base balance.",
+    "chapter": 19,
+    "kind": "theory"
+  },
+  {
+    "id": 126,
+    "year": 2,
+    "topic": "Ch 19 · The urinary system",
+    "question": "The ureter has a muscular wall that in its upper two-thirds is arranged as…",
+    "options": [
+      "Inner longitudinal and outer circular layers",
+      "Inner circular and outer longitudinal layers",
+      "Skeletal muscle",
+      "No muscle"
+    ],
+    "answer": 0,
+    "explanation": "This is the reverse of the gut. A third, outer longitudinal layer is added in the lower third.",
+    "chapter": 19,
+    "kind": "theory"
+  },
+  {
+    "id": 127,
+    "year": 2,
+    "topic": "Ch 19 · The urinary system",
+    "question": "Mesangial cells in the glomerulus…",
+    "options": [
+      "Support capillaries, phagocytose trapped material and can contract",
+      "Secrete renin",
+      "Form the parietal layer of Bowman's capsule",
+      "Line the collecting ducts"
+    ],
+    "answer": 0,
+    "explanation": "Intraglomerular mesangial cells clear the filtration barrier and produce matrix.",
+    "chapter": 19,
+    "kind": "theory"
+  },
+  {
+    "id": 128,
+    "year": 2,
+    "topic": "Ch 19 · The urinary system",
+    "question": "Umbrella cells with thick plaques of uroplakins are found in the…",
+    "options": [
+      "Urothelium of the bladder",
+      "Proximal tubule",
+      "Glomerulus",
+      "Prostate"
+    ],
+    "answer": 0,
+    "explanation": "Uroplakin plaques make the luminal membrane impermeable to urine and can fold when the bladder empties.",
+    "chapter": 19,
+    "kind": "theory"
+  },
+  {
+    "id": 129,
+    "year": 2,
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "Thyroid follicles are filled with colloid that consists mainly of…",
+    "options": [
+      "Thyroglobulin",
+      "Calcitonin",
+      "Thyroxine-binding globulin",
+      "Mucin"
+    ],
+    "answer": 0,
+    "explanation": "Thyroglobulin is the iodinated storage form from which T3 and T4 are released.",
+    "chapter": 20,
+    "kind": "theory"
+  },
+  {
+    "id": 130,
+    "year": 2,
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "Parafollicular (C) cells of the thyroid secrete…",
+    "options": [
+      "Calcitonin",
+      "Thyroxine",
+      "Parathyroid hormone",
+      "TSH"
+    ],
+    "answer": 0,
+    "explanation": "C cells lie between follicles and lower blood calcium by inhibiting osteoclasts.",
+    "chapter": 20,
+    "kind": "theory"
+  },
+  {
+    "id": 131,
+    "year": 2,
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "The zona fasciculata of the adrenal cortex produces mainly…",
+    "options": [
+      "Glucocorticoids (cortisol)",
+      "Mineralocorticoids (aldosterone)",
+      "Androgens",
+      "Adrenaline"
+    ],
+    "answer": 0,
+    "explanation": "Remember 'salt, sugar, sex': glomerulosa → aldosterone, fasciculata → cortisol, reticularis → androgens.",
+    "chapter": 20,
+    "kind": "theory"
+  },
+  {
+    "id": 132,
+    "year": 2,
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "Chromaffin cells of the adrenal medulla are modified…",
+    "options": [
+      "Postganglionic sympathetic neurons",
+      "Smooth muscle cells",
+      "Epithelial cells of the cortex",
+      "Macrophages"
+    ],
+    "answer": 0,
+    "explanation": "They derive from neural crest and release adrenaline and noradrenaline when stimulated by preganglionic fibres.",
+    "chapter": 20,
+    "kind": "theory"
+  },
+  {
+    "id": 133,
+    "year": 2,
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "The posterior pituitary (pars nervosa) contains…",
+    "options": [
+      "Unmyelinated axons from the hypothalamus and pituicytes",
+      "Acidophils and basophils",
+      "Follicles with colloid",
+      "Chief and oxyphil cells"
+    ],
+    "answer": 0,
+    "explanation": "ADH and oxytocin are made in hypothalamic nuclei, carried down axons and stored in Herring bodies.",
+    "chapter": 20,
+    "kind": "theory"
+  },
+  {
+    "id": 134,
+    "year": 2,
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "Pituitary acidophils produce…",
+    "options": [
+      "Growth hormone and prolactin",
+      "TSH and ACTH",
+      "FSH and LH",
+      "ADH and oxytocin"
+    ],
+    "answer": 0,
+    "explanation": "Acidophils (somatotrophs and lactotrophs) secrete protein hormones; basophils secrete glycoprotein hormones and ACTH.",
+    "chapter": 20,
+    "kind": "theory"
+  },
+  {
+    "id": 135,
+    "year": 2,
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "Chief cells of the parathyroid gland secrete…",
+    "options": [
+      "Parathyroid hormone",
+      "Calcitonin",
+      "Pepsinogen",
+      "Cortisol"
+    ],
+    "answer": 0,
+    "explanation": "PTH raises blood calcium. (Do not confuse them with gastric chief cells, which make pepsinogen.)",
+    "chapter": 20,
+    "kind": "theory"
+  },
+  {
+    "id": 136,
+    "year": 2,
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "The pineal gland contains calcified concretions called…",
+    "options": [
+      "Corpora arenacea (brain sand)",
+      "Corpora amylacea",
+      "Hassall's corpuscles",
+      "Herring bodies"
+    ],
+    "answer": 0,
+    "explanation": "Pinealocytes produce melatonin; 'brain sand' increases with age and is visible on imaging.",
+    "chapter": 20,
+    "kind": "theory"
+  },
+  {
+    "id": 137,
+    "year": 2,
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "Testosterone is produced by…",
+    "options": [
+      "Leydig (interstitial) cells",
+      "Sertoli cells",
+      "Spermatogonia",
+      "Myoid cells"
+    ],
+    "answer": 0,
+    "explanation": "Leydig cells between the seminiferous tubules respond to LH. Some contain crystals of Reinke.",
+    "chapter": 21,
+    "kind": "theory"
+  },
+  {
+    "id": 138,
+    "year": 2,
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "Sertoli cells…",
+    "options": [
+      "Support germ cells and form the blood–testis barrier",
+      "Produce testosterone",
+      "Are mature sperm",
+      "Contract the tubule"
+    ],
+    "answer": 0,
+    "explanation": "Tight junctions between Sertoli cells isolate developing sperm from the immune system. Sertoli cells also secrete inhibin and ABP.",
+    "chapter": 21,
+    "kind": "theory"
+  },
+  {
+    "id": 139,
+    "year": 2,
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "Stereocilia on a pseudostratified epithelium with sperm in the lumen indicate the…",
+    "options": [
+      "Epididymis",
+      "Seminiferous tubule",
+      "Prostate",
+      "Seminal vesicle"
+    ],
+    "answer": 0,
+    "explanation": "The epididymis has a regular, smooth luminal outline and long stereocilia (microvilli).",
+    "chapter": 21,
+    "kind": "theory"
+  },
+  {
+    "id": 140,
+    "year": 2,
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "Corpora amylacea are typical of the…",
+    "options": [
+      "Prostate gland",
+      "Testis",
+      "Seminal vesicle",
+      "Ductus deferens"
+    ],
+    "answer": 0,
+    "explanation": "These concentric, eosinophilic concretions accumulate in prostatic acini with age.",
+    "chapter": 21,
+    "kind": "theory"
+  },
+  {
+    "id": 141,
+    "year": 2,
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "A small star-shaped lumen surrounded by a very thick, three-layered smooth muscle wall is the…",
+    "options": [
+      "Ductus (vas) deferens",
+      "Ureter",
+      "Epididymis",
+      "Urethra"
+    ],
+    "answer": 0,
+    "explanation": "The vas deferens has inner longitudinal, middle circular and outer longitudinal muscle.",
+    "chapter": 21,
+    "kind": "theory"
+  },
+  {
+    "id": 142,
+    "year": 2,
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "Which germ cells are found next to the basement membrane of the seminiferous tubule?",
+    "options": [
+      "Spermatogonia",
+      "Spermatids",
+      "Spermatozoa",
+      "Secondary spermatocytes"
+    ],
+    "answer": 0,
+    "explanation": "Spermatogonia lie in the basal compartment; later stages move towards the lumen.",
+    "chapter": 21,
+    "kind": "theory"
+  },
+  {
+    "id": 143,
+    "year": 2,
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "The seminal vesicle is recognised by…",
+    "options": [
+      "Highly folded, branching mucosa and a fructose-rich secretion",
+      "Corpora amylacea",
+      "Stereocilia",
+      "Germ cells"
+    ],
+    "answer": 0,
+    "explanation": "Its honeycomb-like folds give a complex lumen; the secretion supplies energy (fructose) for sperm.",
+    "chapter": 21,
+    "kind": "theory"
+  },
+  {
+    "id": 144,
+    "year": 2,
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "A follicle with a fluid-filled antrum and an oocyte on the cumulus oophorus is a…",
+    "options": [
+      "Graafian (mature) follicle",
+      "Primordial follicle",
+      "Primary follicle",
+      "Corpus luteum"
+    ],
+    "answer": 0,
+    "explanation": "Antrum formation marks secondary (antral) follicles; the largest is the Graafian follicle that ovulates.",
+    "chapter": 22,
+    "kind": "theory"
+  },
+  {
+    "id": 145,
+    "year": 2,
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "Primordial follicles consist of…",
+    "options": [
+      "A primary oocyte surrounded by a single layer of flat follicular cells",
+      "A secondary oocyte and antrum",
+      "Granulosa lutein cells",
+      "Theca cells only"
+    ],
+    "answer": 0,
+    "explanation": "Primordial follicles are arrested in prophase I and form the ovarian reserve.",
+    "chapter": 22,
+    "kind": "theory"
+  },
+  {
+    "id": 146,
+    "year": 2,
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "The zona pellucida is…",
+    "options": [
+      "A glycoprotein layer around the oocyte",
+      "The outer layer of the ovary",
+      "The theca externa",
+      "A layer of the endometrium"
+    ],
+    "answer": 0,
+    "explanation": "It is secreted by the oocyte and granulosa cells and contains the sperm-binding protein ZP3.",
+    "chapter": 22,
+    "kind": "theory"
+  },
+  {
+    "id": 147,
+    "year": 2,
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "After ovulation, the corpus luteum mainly produces…",
+    "options": [
+      "Progesterone (and oestrogen)",
+      "FSH",
+      "Inhibin only",
+      "Testosterone"
+    ],
+    "answer": 0,
+    "explanation": "Granulosa lutein and theca lutein cells secrete progesterone to prepare the endometrium.",
+    "chapter": 22,
+    "kind": "theory"
+  },
+  {
+    "id": 148,
+    "year": 2,
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "Coiled, sawtooth glands with secretions in the lumen indicate the endometrium is in the…",
+    "options": [
+      "Secretory (luteal) phase",
+      "Proliferative phase",
+      "Menstrual phase",
+      "Postmenopausal state"
+    ],
+    "answer": 0,
+    "explanation": "Progesterone makes the glands tortuous and secretory, ready for implantation.",
+    "chapter": 22,
+    "kind": "theory"
+  },
+  {
+    "id": 149,
+    "year": 2,
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "The uterine tube is lined by…",
+    "options": [
+      "Simple columnar epithelium with ciliated and peg (secretory) cells",
+      "Stratified squamous epithelium",
+      "Transitional epithelium",
+      "Pseudostratified epithelium with stereocilia"
+    ],
+    "answer": 0,
+    "explanation": "Cilia beat towards the uterus and help transport the oocyte or embryo.",
+    "chapter": 22,
+    "kind": "theory"
+  },
+  {
+    "id": 150,
+    "year": 2,
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "The ectocervix and vagina are lined by…",
+    "options": [
+      "Stratified squamous non-keratinised epithelium rich in glycogen",
+      "Simple columnar mucous epithelium",
+      "Transitional epithelium",
+      "Pseudostratified ciliated epithelium"
+    ],
+    "answer": 0,
+    "explanation": "The glycogen-rich epithelium supports lactobacilli that keep the vaginal pH acidic. The endocervix is mucous columnar.",
+    "chapter": 22,
+    "kind": "theory"
+  },
+  {
+    "id": 151,
+    "year": 2,
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "The placental barrier in the chorionic villus is covered by an outer layer of…",
+    "options": [
+      "Syncytiotrophoblast",
+      "Cytotrophoblast only",
+      "Decidual cells",
+      "Amnion"
+    ],
+    "answer": 0,
+    "explanation": "The multinucleated syncytiotrophoblast also produces hCG and other hormones.",
+    "chapter": 22,
+    "kind": "theory"
+  },
+  {
+    "id": 152,
+    "year": 2,
+    "topic": "Ch 18 · Skin",
+    "question": "Which layer of the epidermis is present only in thick skin?",
+    "options": [
+      "Stratum lucidum",
+      "Stratum basale",
+      "Stratum spinosum",
+      "Stratum corneum"
+    ],
+    "answer": 0,
+    "explanation": "The clear stratum lucidum lies between the granulosum and corneum in the palms and soles.",
+    "chapter": 18,
+    "kind": "theory"
+  },
+  {
+    "id": 153,
+    "year": 2,
+    "topic": "Ch 18 · Skin",
+    "question": "Melanocytes are located in the…",
+    "options": [
+      "Stratum basale",
+      "Stratum corneum",
+      "Dermis only",
+      "Stratum granulosum"
+    ],
+    "answer": 0,
+    "explanation": "Neural-crest-derived melanocytes sit among basal keratinocytes and transfer melanin to them.",
+    "chapter": 18,
+    "kind": "theory"
+  },
+  {
+    "id": 154,
+    "year": 2,
+    "topic": "Ch 18 · Skin",
+    "question": "Langerhans cells of the epidermis are…",
+    "options": [
+      "Antigen-presenting dendritic cells",
+      "Mechanoreceptors",
+      "Melanin-producing cells",
+      "Stem cells"
+    ],
+    "answer": 0,
+    "explanation": "They contain Birbeck granules and carry antigens to lymph nodes.",
+    "chapter": 18,
+    "kind": "theory"
+  },
+  {
+    "id": 155,
+    "year": 2,
+    "topic": "Ch 18 · Skin",
+    "question": "Merkel cells function as…",
+    "options": [
+      "Mechanoreceptors for light touch",
+      "Antigen-presenting cells",
+      "Pigment cells",
+      "Sweat-producing cells"
+    ],
+    "answer": 0,
+    "explanation": "Merkel cells in the stratum basale synapse with sensory nerve endings.",
+    "chapter": 18,
+    "kind": "theory"
+  },
+  {
+    "id": 156,
+    "year": 2,
+    "topic": "Ch 18 · Skin",
+    "question": "Pacinian (lamellated) corpuscles detect…",
+    "options": [
+      "Deep pressure and vibration",
+      "Light touch",
+      "Temperature",
+      "Pain"
+    ],
+    "answer": 0,
+    "explanation": "Onion-like layers surround a nerve ending in the deep dermis and hypodermis.",
+    "chapter": 18,
+    "kind": "theory"
+  },
+  {
+    "id": 157,
+    "year": 2,
+    "topic": "Ch 18 · Skin",
+    "question": "Keratohyalin granules are characteristic of the…",
+    "options": [
+      "Stratum granulosum",
+      "Stratum basale",
+      "Stratum lucidum",
+      "Papillary dermis"
+    ],
+    "answer": 0,
+    "explanation": "Basophilic keratohyalin granules aggregate keratin filaments as cells begin to die.",
+    "chapter": 18,
+    "kind": "theory"
+  },
+  {
+    "id": 158,
+    "year": 2,
+    "topic": "Ch 18 · Skin",
+    "question": "Eccrine sweat glands differ from apocrine glands because eccrine glands…",
+    "options": [
+      "Open directly onto the skin surface and occur almost everywhere",
+      "Open into hair follicles",
+      "Are found only in the axilla",
+      "Secrete by holocrine secretion"
+    ],
+    "answer": 0,
+    "explanation": "Apocrine glands (axilla, groin) open into hair follicles and become active at puberty.",
+    "chapter": 18,
+    "kind": "theory"
+  },
+  {
+    "id": 159,
+    "year": 2,
+    "topic": "Ch 18 · Skin",
+    "question": "The papillary dermis is composed of…",
+    "options": [
+      "Loose connective tissue",
+      "Dense regular connective tissue",
+      "Adipose tissue",
+      "Cartilage"
+    ],
+    "answer": 0,
+    "explanation": "The thin papillary layer interdigitates with the epidermis; the deeper reticular dermis is dense irregular CT.",
+    "chapter": 18,
+    "kind": "theory"
+  },
+  {
+    "id": 160,
+    "year": 2,
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "The transparent cornea is avascular and its stroma consists of…",
+    "options": [
+      "Regularly arranged collagen lamellae",
+      "Elastic cartilage",
+      "Loose connective tissue",
+      "Smooth muscle"
+    ],
+    "answer": 0,
+    "explanation": "The precise spacing of collagen fibrils and the endothelial pump that keeps the stroma dehydrated make the cornea transparent.",
+    "chapter": 23,
+    "kind": "theory"
+  },
+  {
+    "id": 161,
+    "year": 2,
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "Photoreceptor nuclei are found in which retinal layer?",
+    "options": [
+      "Outer nuclear layer",
+      "Inner nuclear layer",
+      "Ganglion cell layer",
+      "Inner plexiform layer"
+    ],
+    "answer": 0,
+    "explanation": "Rods and cones have their nuclei in the outer nuclear layer; bipolar, horizontal and amacrine cells form the inner nuclear layer.",
+    "chapter": 23,
+    "kind": "theory"
+  },
+  {
+    "id": 162,
+    "year": 2,
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "The fovea centralis contains…",
+    "options": [
+      "Only cones, with displaced inner layers",
+      "Only rods",
+      "No photoreceptors (blind spot)",
+      "Ganglion cells only"
+    ],
+    "answer": 0,
+    "explanation": "The fovea gives the sharpest vision. The optic disc is the blind spot.",
+    "chapter": 23,
+    "kind": "theory"
+  },
+  {
+    "id": 163,
+    "year": 2,
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "Aqueous humour is produced by the…",
+    "options": [
+      "Ciliary processes",
+      "Lens",
+      "Cornea",
+      "Iris sphincter"
+    ],
+    "answer": 0,
+    "explanation": "Ciliary epithelium secretes aqueous humour, which drains through the trabecular meshwork into the canal of Schlemm.",
+    "chapter": 23,
+    "kind": "theory"
+  },
+  {
+    "id": 164,
+    "year": 2,
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "The organ of Corti rests on the…",
+    "options": [
+      "Basilar membrane",
+      "Tectorial membrane",
+      "Vestibular (Reissner's) membrane",
+      "Tympanic membrane"
+    ],
+    "answer": 0,
+    "explanation": "Hair cells sit on the basilar membrane, with their stereocilia contacting the tectorial membrane.",
+    "chapter": 23,
+    "kind": "theory"
+  },
+  {
+    "id": 165,
+    "year": 2,
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "The retinal pigment epithelium…",
+    "options": [
+      "Absorbs stray light and phagocytoses shed photoreceptor discs",
+      "Contains rods and cones",
+      "Forms the optic nerve",
+      "Produces aqueous humour"
+    ],
+    "answer": 0,
+    "explanation": "RPE cells also store vitamin A derivatives for the visual cycle.",
+    "chapter": 23,
+    "kind": "theory"
+  },
+  {
+    "id": 166,
+    "year": 1,
+    "chapter": 3,
+    "kind": "theory",
+    "topic": "Ch 3 · The nucleus",
+    "question": "During which phase of the cell cycle is DNA replicated?",
+    "options": [
+      "S phase",
+      "G1 phase",
+      "G2 phase",
+      "M phase"
+    ],
+    "answer": 0,
+    "explanation": "DNA synthesis occurs in S phase; G1 and G2 are growth and preparation phases.",
+    "generated": true
+  },
+  {
+    "id": 167,
+    "year": 1,
+    "chapter": 3,
+    "kind": "theory",
+    "topic": "Ch 3 · The nucleus",
+    "question": "Crossing-over between homologous chromosomes occurs during…",
+    "options": [
+      "Prophase I of meiosis",
+      "Anaphase of mitosis",
+      "Metaphase II of meiosis",
+      "Telophase of mitosis"
+    ],
+    "answer": 0,
+    "explanation": "Homologous chromosomes pair (synapsis) and exchange segments in prophase I, creating genetic diversity.",
+    "generated": true
+  },
+  {
+    "id": 168,
+    "year": 1,
+    "chapter": 3,
+    "kind": "theory",
+    "topic": "Ch 3 · The nucleus",
+    "question": "Which feature distinguishes apoptosis from necrosis?",
+    "options": [
+      "Cell shrinkage and fragmentation without inflammation",
+      "Cell swelling and rupture",
+      "Inflammation with neutrophils",
+      "Loss of membrane integrity early"
+    ],
+    "answer": 0,
+    "explanation": "Apoptosis is an orderly, caspase-driven process; fragments are phagocytosed without triggering inflammation.",
+    "generated": true
+  },
+  {
+    "id": 169,
+    "year": 1,
+    "chapter": 3,
+    "kind": "theory",
+    "topic": "Ch 3 · The nucleus",
+    "question": "The nucleolus is the site of…",
+    "options": [
+      "Ribosomal RNA synthesis and ribosome assembly",
+      "DNA replication",
+      "Protein glycosylation",
+      "Lipid synthesis"
+    ],
+    "answer": 0,
+    "explanation": "Nucleolar organiser regions contain rRNA genes; the nucleolus is prominent in cells making much protein.",
+    "generated": true
+  },
+  {
+    "id": 170,
+    "year": 1,
+    "chapter": 3,
+    "kind": "theory",
+    "topic": "Ch 3 · The nucleus",
+    "question": "Heterochromatin is best described as…",
+    "options": [
+      "Condensed, transcriptionally inactive chromatin",
+      "Open, actively transcribed chromatin",
+      "Ribosomal RNA",
+      "The nuclear lamina"
+    ],
+    "answer": 0,
+    "explanation": "Heterochromatin stains darkly (basophilic); euchromatin is dispersed and active.",
+    "generated": true
+  },
+  {
+    "id": 171,
+    "year": 1,
+    "chapter": 1,
+    "kind": "clinical",
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "During a breast lumpectomy the surgeon needs to know within minutes whether the margins contain tumour. Which preparation is used?",
+    "options": [
+      "A frozen section cut on a cryostat",
+      "A paraffin section after overnight processing",
+      "Transmission electron microscopy",
+      "Autoradiography"
+    ],
+    "answer": 0,
+    "explanation": "Freezing hardens the tissue immediately, so sections can be cut and stained during the operation. Paraffin processing takes many hours.",
+    "generated": true
+  },
+  {
+    "id": 172,
+    "year": 1,
+    "chapter": 1,
+    "kind": "clinical",
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "A bone marrow biopsy is stained to assess iron stores in a patient with suspected iron-deficiency anaemia. Which stain is used?",
+    "options": [
+      "Perls' Prussian blue",
+      "PAS",
+      "Masson's trichrome",
+      "Oil Red O"
+    ],
+    "answer": 0,
+    "explanation": "Prussian blue forms a blue precipitate with ferric iron in haemosiderin; absent staining supports iron deficiency.",
+    "generated": true
+  },
+  {
+    "id": 173,
+    "year": 1,
+    "chapter": 1,
+    "kind": "clinical",
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "A metastatic tumour in the liver is poorly differentiated. Staining shows strong cytokeratin and no vimentin or CD45. The tumour most likely originates from…",
+    "options": [
+      "An epithelium (a carcinoma)",
+      "A lymphocyte (a lymphoma)",
+      "Smooth muscle (a sarcoma)",
+      "Astrocytes"
+    ],
+    "answer": 0,
+    "explanation": "Cytokeratins are the intermediate filaments of epithelial cells, so a cytokeratin-positive tumour is a carcinoma; CD45 would indicate leukocytes.",
+    "generated": true
+  },
+  {
+    "id": 174,
+    "year": 1,
+    "chapter": 1,
+    "kind": "clinical",
+    "topic": "Ch 1 · Histology & its methods of study",
+    "question": "A pathologist wants to show human papillomavirus DNA inside the cells of a genital wart. Which method is appropriate?",
+    "options": [
+      "In situ hybridisation",
+      "Silver impregnation",
+      "Enzyme histochemistry for phosphatase",
+      "Phase-contrast microscopy"
+    ],
+    "answer": 0,
+    "explanation": "In situ hybridisation uses a labelled complementary probe to locate a specific nucleic acid sequence in tissue sections.",
+    "generated": true
+  },
+  {
+    "id": 175,
+    "year": 1,
+    "chapter": 2,
+    "kind": "clinical",
+    "topic": "Ch 2 · The cytoplasm",
+    "question": "An infant develops progressive neurological decline and a cherry-red spot on the retina. Neurons are swollen with lipid-filled lysosomes. The basic defect is…",
+    "options": [
+      "A missing lysosomal enzyme (a lysosomal storage disease)",
+      "A defective mitochondrial genome",
+      "Abnormal keratin filaments",
+      "Faulty microtubule assembly"
+    ],
+    "answer": 0,
+    "explanation": "This picture fits Tay-Sachs disease, where hexosaminidase A deficiency lets gangliosides accumulate in neuronal lysosomes.",
+    "generated": true
+  },
+  {
+    "id": 176,
+    "year": 1,
+    "chapter": 2,
+    "kind": "clinical",
+    "topic": "Ch 2 · The cytoplasm",
+    "question": "A patient with epilepsy and muscle weakness has a muscle biopsy showing 'ragged red fibres'. His mother has similar milder symptoms. Which organelle is affected?",
+    "options": [
+      "Mitochondria",
+      "Peroxisomes",
+      "Golgi apparatus",
+      "Lysosomes"
+    ],
+    "answer": 0,
+    "explanation": "Ragged red fibres are muscle cells packed with abnormal mitochondria (MERRF); maternal inheritance points to mitochondrial DNA.",
+    "generated": true
+  },
+  {
+    "id": 177,
+    "year": 1,
+    "chapter": 2,
+    "kind": "clinical",
+    "topic": "Ch 2 · The cytoplasm",
+    "question": "A cancer patient receives vincristine and develops hair loss and peripheral neuropathy. The drug acts by…",
+    "options": [
+      "Preventing microtubule polymerisation",
+      "Blocking actin filaments",
+      "Inhibiting ribosomes",
+      "Dissolving intermediate filaments"
+    ],
+    "answer": 0,
+    "explanation": "Vinca alkaloids stop microtubule assembly, halting the mitotic spindle; axonal transport along microtubules is also impaired, causing neuropathy.",
+    "generated": true
+  },
+  {
+    "id": 178,
+    "year": 1,
+    "chapter": 2,
+    "kind": "clinical",
+    "topic": "Ch 2 · The cytoplasm",
+    "question": "A patient with repeated blood transfusions develops liver and heart damage. Golden-brown granules in many cells stain blue with Prussian blue. This is…",
+    "options": [
+      "Haemosiderosis (iron overload)",
+      "Lipofuscin accumulation",
+      "Glycogen storage disease",
+      "Melanin deposition"
+    ],
+    "answer": 0,
+    "explanation": "Excess iron is stored as haemosiderin, a Prussian blue-positive inclusion; widespread deposits damage organs.",
+    "generated": true
+  },
+  {
+    "id": 179,
+    "year": 1,
+    "chapter": 3,
+    "kind": "clinical",
+    "topic": "Ch 3 · The nucleus",
+    "question": "Prenatal karyotyping of fetal cells shows three copies of chromosome 21. The usual mechanism is…",
+    "options": [
+      "Non-disjunction during maternal meiosis",
+      "A mitochondrial mutation",
+      "Excess apoptosis in the embryo",
+      "A point mutation in a lamin gene"
+    ],
+    "answer": 0,
+    "explanation": "Failure of chromosomes to separate in meiosis I or II (more common with advanced maternal age) produces a gamete with an extra chromosome 21.",
+    "generated": true
+  },
+  {
+    "id": 180,
+    "year": 1,
+    "chapter": 3,
+    "kind": "clinical",
+    "topic": "Ch 3 · The nucleus",
+    "question": "A child develops a malignant tumour of the eye; his father had the same tumour. The responsible gene normally…",
+    "options": [
+      "Blocks progression from G1 to S phase",
+      "Promotes apoptosis by activating caspases directly",
+      "Builds the nuclear lamina",
+      "Codes for a mitotic spindle protein"
+    ],
+    "answer": 0,
+    "explanation": "The RB tumour-suppressor protein holds cells at the G1/S checkpoint; inheriting one mutated copy predisposes to retinoblastoma.",
+    "generated": true
+  },
+  {
+    "id": 181,
+    "year": 1,
+    "chapter": 3,
+    "kind": "clinical",
+    "topic": "Ch 3 · The nucleus",
+    "question": "A tumour biopsy shows cells with enlarged, irregular, very dark nuclei, large nucleoli and abnormal mitoses. These features suggest…",
+    "options": [
+      "Malignancy",
+      "Normal cell renewal",
+      "Apoptosis",
+      "Cell quiescence (G0)"
+    ],
+    "answer": 0,
+    "explanation": "Nuclear pleomorphism, hyperchromasia, prominent nucleoli and atypical mitoses are classic signs of malignant cells.",
+    "generated": true
+  },
+  {
+    "id": 182,
+    "year": 1,
+    "chapter": 3,
+    "kind": "clinical",
+    "topic": "Ch 3 · The nucleus",
+    "question": "A child shows features of premature ageing (progeria). A mutation is found in a gene for a nuclear envelope protein. Which protein?",
+    "options": [
+      "Lamin A",
+      "Histone H1",
+      "Tubulin",
+      "Cyclin D"
+    ],
+    "answer": 0,
+    "explanation": "Lamins form the nuclear lamina beneath the inner nuclear membrane; mutations in lamin A cause Hutchinson-Gilford progeria.",
+    "generated": true
+  },
+  {
+    "id": 183,
+    "year": 1,
+    "chapter": 4,
+    "kind": "clinical",
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "A 50-year-old has painful oral erosions and flaccid skin blisters that rupture easily. Biopsy shows separation of epidermal cells from each other above the basal layer. The autoantibodies target…",
+    "options": [
+      "Desmosomal cadherins (desmoglein)",
+      "Hemidesmosomes",
+      "Type IV collagen",
+      "Gap junction connexins"
+    ],
+    "answer": 0,
+    "explanation": "Pemphigus vulgaris: loss of cell-cell adhesion within the epidermis (acantholysis) because antibodies attack desmogleins.",
+    "generated": true
+  },
+  {
+    "id": 184,
+    "year": 1,
+    "chapter": 4,
+    "kind": "clinical",
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "A man has chronic sinusitis, bronchiectasis and infertility. Chest X-ray shows the heart on the right. Electron microscopy of cilia would show…",
+    "options": [
+      "Missing dynein arms",
+      "Extra microvilli",
+      "Absent tight junctions",
+      "Abnormal keratin filaments"
+    ],
+    "answer": 0,
+    "explanation": "Kartagener syndrome (primary ciliary dyskinesia): defective dynein makes cilia and sperm flagella immotile; situs inversus is common.",
+    "generated": true
+  },
+  {
+    "id": 185,
+    "year": 1,
+    "chapter": 4,
+    "kind": "clinical",
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "A heavy smoker's bronchial biopsy shows stratified squamous epithelium instead of ciliated columnar epithelium. This change is called…",
+    "options": [
+      "Squamous metaplasia",
+      "Dysplasia",
+      "Hyperplasia of goblet cells only",
+      "Carcinoma in situ"
+    ],
+    "answer": 0,
+    "explanation": "Metaplasia is replacement of one mature epithelium by another, here a tougher but non-ciliated squamous lining; it is potentially reversible.",
+    "generated": true
+  },
+  {
+    "id": 186,
+    "year": 1,
+    "chapter": 4,
+    "kind": "clinical",
+    "topic": "Ch 4 · Epithelial tissue",
+    "question": "A cervical biopsy shows disordered, atypical cells throughout the epithelium, but the basement membrane is intact. This lesion is…",
+    "options": [
+      "Carcinoma in situ (high-grade dysplasia)",
+      "Invasive carcinoma",
+      "Metastatic carcinoma",
+      "Normal regeneration"
+    ],
+    "answer": 0,
+    "explanation": "Once atypical cells breach the basement membrane the tumour becomes invasive; while it is intact the lesion is in situ.",
+    "generated": true
+  },
+  {
+    "id": 187,
+    "year": 1,
+    "chapter": 5,
+    "kind": "clinical",
+    "topic": "Ch 5 · Connective tissue",
+    "question": "A sailor on a long voyage without fresh food develops bleeding gums, loose teeth and wounds that will not heal. Which step fails?",
+    "options": [
+      "Hydroxylation of proline and lysine in procollagen",
+      "Secretion of elastin",
+      "Glycosylation of proteoglycans",
+      "Cross-linking of fibrillin"
+    ],
+    "answer": 0,
+    "explanation": "Vitamin C is a cofactor for prolyl and lysyl hydroxylases; without it collagen triple helices are unstable (scurvy).",
+    "generated": true
+  },
+  {
+    "id": 188,
+    "year": 1,
+    "chapter": 5,
+    "kind": "clinical",
+    "topic": "Ch 5 · Connective tissue",
+    "question": "A tall young man with long fingers and a dislocated lens is found to have a dilated aortic root. The defective protein is…",
+    "options": [
+      "Fibrillin-1",
+      "Type I collagen",
+      "Laminin",
+      "Dystrophin"
+    ],
+    "answer": 0,
+    "explanation": "Marfan syndrome: fibrillin-1 mutations weaken elastic fibres in the aorta, suspensory ligaments of the lens and other tissues.",
+    "generated": true
+  },
+  {
+    "id": 189,
+    "year": 1,
+    "chapter": 5,
+    "kind": "clinical",
+    "topic": "Ch 5 · Connective tissue",
+    "question": "Within minutes of a bee sting, a woman develops hives, facial swelling and wheezing. Which cell's mediators are mainly responsible?",
+    "options": [
+      "Mast cells",
+      "Fibroblasts",
+      "Plasma cells",
+      "Adipocytes"
+    ],
+    "answer": 0,
+    "explanation": "Antigen cross-linking IgE on mast cells releases histamine and leukotrienes, which increase vascular permeability and contract bronchial smooth muscle.",
+    "generated": true
+  },
+  {
+    "id": 190,
+    "year": 1,
+    "chapter": 5,
+    "kind": "clinical",
+    "topic": "Ch 5 · Connective tissue",
+    "question": "A patient with liver cirrhosis and low plasma albumin develops swollen ankles. The swelling is due to fluid accumulating in…",
+    "options": [
+      "The ground substance of connective tissue",
+      "Lymphocytes",
+      "Collagen fibres",
+      "Adipocytes"
+    ],
+    "answer": 0,
+    "explanation": "Low albumin reduces plasma oncotic pressure, so more fluid leaves capillaries and accumulates in connective tissue (oedema).",
+    "generated": true
+  },
+  {
+    "id": 191,
+    "year": 1,
+    "chapter": 6,
+    "kind": "clinical",
+    "topic": "Ch 6 · Adipose tissue",
+    "question": "A soft, mobile, slowly growing lump under the skin of the back is removed. Histology shows mature unilocular fat cells in a thin capsule. The diagnosis is…",
+    "options": [
+      "Lipoma",
+      "Liposarcoma",
+      "Brown fat hyperplasia",
+      "Fibrosarcoma"
+    ],
+    "answer": 0,
+    "explanation": "Lipomas are common benign tumours of mature white adipocytes; malignant liposarcomas are rare.",
+    "generated": true
+  },
+  {
+    "id": 192,
+    "year": 1,
+    "chapter": 6,
+    "kind": "clinical",
+    "topic": "Ch 6 · Adipose tissue",
+    "question": "A premature newborn struggles to maintain body temperature. Which tissue normally produces heat without shivering in neonates?",
+    "options": [
+      "Brown adipose tissue",
+      "White adipose tissue",
+      "Skeletal muscle",
+      "Hyaline cartilage"
+    ],
+    "answer": 0,
+    "explanation": "Brown adipocytes contain many mitochondria with thermogenin (UCP1), which uncouples oxidation from ATP synthesis to produce heat.",
+    "generated": true
+  },
+  {
+    "id": 193,
+    "year": 1,
+    "chapter": 6,
+    "kind": "clinical",
+    "topic": "Ch 6 · Adipose tissue",
+    "question": "An obese patient has very high blood leptin levels yet continues to overeat. This is best explained by…",
+    "options": [
+      "Resistance of the hypothalamus to leptin",
+      "Absence of leptin production",
+      "Excess brown fat",
+      "Lack of lipoprotein lipase"
+    ],
+    "answer": 0,
+    "explanation": "Most obese people produce plenty of leptin from enlarged adipocytes but are resistant to its satiety signal.",
+    "generated": true
+  },
+  {
+    "id": 194,
+    "year": 1,
+    "chapter": 7,
+    "kind": "clinical",
+    "topic": "Ch 7 · Cartilage",
+    "question": "A 70-year-old has painful, stiff knees that are worse after activity. Arthroscopy shows thinned, fissured articular surfaces. The tissue primarily affected is…",
+    "options": [
+      "Hyaline cartilage",
+      "Elastic cartilage",
+      "Fibrocartilage of the menisci only",
+      "Synovial fat"
+    ],
+    "answer": 0,
+    "explanation": "Osteoarthritis involves progressive loss of proteoglycans and breakdown of articular hyaline cartilage.",
+    "generated": true
+  },
+  {
+    "id": 195,
+    "year": 1,
+    "chapter": 7,
+    "kind": "clinical",
+    "topic": "Ch 7 · Cartilage",
+    "question": "A footballer tears the articular cartilage of his knee. Why does it heal so poorly?",
+    "options": [
+      "Cartilage is avascular and chondrocytes are trapped in lacunae",
+      "Cartilage has too many blood vessels",
+      "Chondrocytes divide too rapidly",
+      "Cartilage contains no collagen"
+    ],
+    "answer": 0,
+    "explanation": "Without blood vessels, repair cells cannot reach the defect; healing is slow and produces inferior fibrocartilage.",
+    "generated": true
+  },
+  {
+    "id": 196,
+    "year": 1,
+    "chapter": 7,
+    "kind": "clinical",
+    "topic": "Ch 7 · Cartilage",
+    "question": "A child with very short limbs but a normal-sized trunk has a mutation in FGFR3. Which process is disturbed?",
+    "options": [
+      "Proliferation of chondrocytes in the growth plate",
+      "Osteoclast resorption",
+      "Elastic fibre formation",
+      "Intramembranous ossification of the skull"
+    ],
+    "answer": 0,
+    "explanation": "Activating FGFR3 mutations (achondroplasia) slow chondrocyte proliferation in growth plates, shortening long bones.",
+    "generated": true
+  },
+  {
+    "id": 197,
+    "year": 1,
+    "chapter": 8,
+    "kind": "clinical",
+    "topic": "Ch 8 · Bone",
+    "question": "A 68-year-old woman fractures her hip after a minor fall. Bone density is low and trabeculae are thin, but the bone that is present is normally mineralised. The diagnosis is…",
+    "options": [
+      "Osteoporosis",
+      "Osteomalacia",
+      "Osteopetrosis",
+      "Osteogenesis imperfecta"
+    ],
+    "answer": 0,
+    "explanation": "Osteoporosis is reduced bone mass with normal mineralisation, often after menopause when oestrogen no longer restrains resorption.",
+    "generated": true
+  },
+  {
+    "id": 198,
+    "year": 1,
+    "chapter": 8,
+    "kind": "clinical",
+    "topic": "Ch 8 · Bone",
+    "question": "A child has bowed legs, a widened, irregular growth plate and lots of unmineralised osteoid. The most likely cause is deficiency of…",
+    "options": [
+      "Vitamin D",
+      "Vitamin C",
+      "Growth hormone",
+      "Calcitonin"
+    ],
+    "answer": 0,
+    "explanation": "Rickets: without vitamin D, calcium is poorly absorbed and osteoid and growth-plate cartilage fail to mineralise.",
+    "generated": true
+  },
+  {
+    "id": 199,
+    "year": 1,
+    "chapter": 8,
+    "kind": "clinical",
+    "topic": "Ch 8 · Bone",
+    "question": "A child has many fractures from minor injuries, blue sclerae and hearing loss. The defect is in…",
+    "options": [
+      "Type I collagen",
+      "Type II collagen",
+      "Fibrillin",
+      "Osteoclast carbonic anhydrase"
+    ],
+    "answer": 0,
+    "explanation": "Osteogenesis imperfecta results from mutations in type I collagen genes, the main organic component of bone, sclera and dentin.",
+    "generated": true
+  },
+  {
+    "id": 200,
+    "year": 1,
+    "chapter": 8,
+    "kind": "clinical",
+    "topic": "Ch 8 · Bone",
+    "question": "A young patient has extremely dense bones on X-ray, anaemia and frequent infections. Osteoclasts are present but lack ruffled borders. Why the anaemia?",
+    "options": [
+      "Dense bone fills the marrow cavity, reducing haemopoiesis",
+      "Osteoclasts destroy red cells",
+      "Excess calcium lyses erythrocytes",
+      "The spleen is absent"
+    ],
+    "answer": 0,
+    "explanation": "In osteopetrosis bone is not resorbed, so medullary cavities are crowded out and blood formation shifts elsewhere.",
+    "generated": true
+  },
+  {
+    "id": 201,
+    "year": 1,
+    "chapter": 9,
+    "kind": "clinical",
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "A 65-year-old has a resting tremor, rigidity and slow movements. Which neurons are lost?",
+    "options": [
+      "Dopaminergic neurons of the substantia nigra",
+      "Motor neurons of the anterior horn",
+      "Purkinje cells",
+      "Sensory neurons of dorsal root ganglia"
+    ],
+    "answer": 0,
+    "explanation": "Parkinson disease: degeneration of pigmented dopaminergic neurons, often with Lewy body inclusions.",
+    "generated": true
+  },
+  {
+    "id": 202,
+    "year": 1,
+    "chapter": 9,
+    "kind": "clinical",
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "A 28-year-old woman has episodes of blurred vision and leg weakness separated by months. MRI shows patches in the white matter. The primary target of the disease is…",
+    "options": [
+      "Myelin made by oligodendrocytes",
+      "Schwann cell myelin",
+      "Neuronal cell bodies in the cortex",
+      "Astrocytes of the blood-brain barrier"
+    ],
+    "answer": 0,
+    "explanation": "Multiple sclerosis is an autoimmune demyelinating disease of the CNS, where myelin is formed by oligodendrocytes.",
+    "generated": true
+  },
+  {
+    "id": 203,
+    "year": 1,
+    "chapter": 9,
+    "kind": "clinical",
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "A dentist injects lidocaine before filling a tooth. The drug prevents pain by…",
+    "options": [
+      "Blocking voltage-gated sodium channels in the axon",
+      "Destroying myelin",
+      "Blocking acetylcholine receptors",
+      "Stimulating GABA release"
+    ],
+    "answer": 0,
+    "explanation": "Local anaesthetics bind sodium channels so action potentials cannot be generated or conducted along sensory axons.",
+    "generated": true
+  },
+  {
+    "id": 204,
+    "year": 1,
+    "chapter": 9,
+    "kind": "clinical",
+    "topic": "Ch 9 · Nerve tissue & the nervous system",
+    "question": "A brain tumour biopsy shows neoplastic cells strongly positive for GFAP. The tumour arises from…",
+    "options": [
+      "Astrocytes",
+      "Neurons",
+      "Microglia",
+      "Schwann cells"
+    ],
+    "answer": 0,
+    "explanation": "GFAP is the intermediate filament of astrocytes; astrocytomas are the most common primary brain tumours.",
+    "generated": true
+  },
+  {
+    "id": 205,
+    "year": 1,
+    "chapter": 10,
+    "kind": "clinical",
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "A 30-year-old woman has drooping eyelids and double vision that worsen through the day and improve with rest. The underlying problem is…",
+    "options": [
+      "Antibodies against acetylcholine receptors",
+      "Loss of dystrophin",
+      "Demyelination of motor nerves",
+      "Defective calcium release from the SR"
+    ],
+    "answer": 0,
+    "explanation": "Myasthenia gravis: autoantibodies reduce functional acetylcholine receptors at the neuromuscular junction, so muscles fatigue with use.",
+    "generated": true
+  },
+  {
+    "id": 206,
+    "year": 1,
+    "chapter": 10,
+    "kind": "clinical",
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "A 5-year-old boy has difficulty climbing stairs and enlarged calves; his blood creatine kinase is very high. Which protein is missing?",
+    "options": [
+      "Dystrophin",
+      "Troponin C",
+      "Titin",
+      "Myosin heavy chain"
+    ],
+    "answer": 0,
+    "explanation": "Duchenne muscular dystrophy: X-linked loss of dystrophin leaves the sarcolemma fragile; fibres degenerate and are replaced by fat and fibrous tissue.",
+    "generated": true
+  },
+  {
+    "id": 207,
+    "year": 1,
+    "chapter": 10,
+    "kind": "clinical",
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "Six weeks after a myocardial infarction, the damaged area of the ventricle consists of…",
+    "options": [
+      "Dense collagenous scar tissue",
+      "Regenerated cardiac muscle",
+      "New smooth muscle",
+      "Cartilage"
+    ],
+    "answer": 0,
+    "explanation": "Cardiac muscle cells cannot regenerate effectively, so the infarct heals by fibrosis.",
+    "generated": true
+  },
+  {
+    "id": 208,
+    "year": 1,
+    "chapter": 10,
+    "kind": "clinical",
+    "topic": "Ch 10 · Muscle tissue",
+    "question": "A woman with heavy menstrual bleeding has an enlarged uterus with several firm, round, whorled nodules. They are…",
+    "options": [
+      "Leiomyomas (fibroids)",
+      "Rhabdomyosarcomas",
+      "Endometrial polyps",
+      "Lipomas"
+    ],
+    "answer": 0,
+    "explanation": "Leiomyomas are benign tumours of smooth muscle, extremely common in the uterine wall.",
+    "generated": true
+  },
+  {
+    "id": 209,
+    "year": 2,
+    "chapter": 11,
+    "kind": "clinical",
+    "topic": "Ch 11 · The circulatory system",
+    "question": "A 60-year-old smoker has chest pain on exertion. Coronary arteries show intimal plaques with lipid-laden macrophages and a fibrous cap. The disease is…",
+    "options": [
+      "Atherosclerosis",
+      "Arteriolosclerosis from diabetes only",
+      "Vasculitis",
+      "Varicose veins"
+    ],
+    "answer": 0,
+    "explanation": "Atherosclerotic plaques form in the intima of large and medium arteries; foam cells are macrophages full of lipid.",
+    "generated": true
+  },
+  {
+    "id": 210,
+    "year": 2,
+    "chapter": 11,
+    "kind": "clinical",
+    "topic": "Ch 11 · The circulatory system",
+    "question": "A man with long-standing diabetes has failing vision and protein in his urine. Small vessels throughout his body show…",
+    "options": [
+      "Thickened capillary basement membranes",
+      "Absent endothelial cells",
+      "Increased elastic lamellae",
+      "Calcified valves"
+    ],
+    "answer": 0,
+    "explanation": "Diabetic microangiopathy thickens basement membranes of capillaries in the retina, glomeruli and nerves.",
+    "generated": true
+  },
+  {
+    "id": 211,
+    "year": 2,
+    "chapter": 11,
+    "kind": "clinical",
+    "topic": "Ch 11 · The circulatory system",
+    "question": "After breast cancer surgery with removal of axillary lymph nodes, a woman's arm becomes chronically swollen. The cause is…",
+    "options": [
+      "Impaired lymphatic drainage (lymphoedema)",
+      "Venous valve failure",
+      "Arterial occlusion",
+      "Low plasma albumin"
+    ],
+    "answer": 0,
+    "explanation": "Removing or scarring lymphatics prevents interstitial fluid from returning to the blood, so it accumulates.",
+    "generated": true
+  },
+  {
+    "id": 212,
+    "year": 2,
+    "chapter": 11,
+    "kind": "clinical",
+    "topic": "Ch 11 · The circulatory system",
+    "question": "In acute inflammation, leukocytes leave the circulation mainly through…",
+    "options": [
+      "Postcapillary venules",
+      "Elastic arteries",
+      "Arterioles",
+      "Large veins"
+    ],
+    "answer": 0,
+    "explanation": "Postcapillary venules have the loosest endothelial junctions and express adhesion molecules for leukocyte emigration.",
+    "generated": true
+  },
+  {
+    "id": 213,
+    "year": 1,
+    "chapter": 12,
+    "kind": "clinical",
+    "topic": "Ch 12 · Blood",
+    "question": "A young man of African descent has painful episodes in his bones and chest. His smear shows elongated, crescent-shaped red cells. The defect is in…",
+    "options": [
+      "The beta chain of haemoglobin",
+      "The red cell membrane spectrin",
+      "Iron absorption",
+      "Vitamin B12 absorption"
+    ],
+    "answer": 0,
+    "explanation": "Sickle cell disease: haemoglobin S polymerises at low oxygen, deforming red cells, which block small vessels and haemolyse.",
+    "generated": true
+  },
+  {
+    "id": 214,
+    "year": 1,
+    "chapter": 12,
+    "kind": "clinical",
+    "topic": "Ch 12 · Blood",
+    "question": "A child with a parasitic worm infection has a high count of a leukocyte with a bilobed nucleus and large orange-red granules. Which cell?",
+    "options": [
+      "Eosinophil",
+      "Basophil",
+      "Neutrophil",
+      "Monocyte"
+    ],
+    "answer": 0,
+    "explanation": "Eosinophilia is typical of helminth infections and allergic disease.",
+    "generated": true
+  },
+  {
+    "id": 215,
+    "year": 1,
+    "chapter": 12,
+    "kind": "clinical",
+    "topic": "Ch 12 · Blood",
+    "question": "A boy has repeated severe bacterial infections. His neutrophils ingest bacteria normally but cannot kill them because they lack an oxidative burst. The condition is…",
+    "options": [
+      "Chronic granulomatous disease",
+      "Leukocyte adhesion deficiency",
+      "Agranulocytosis",
+      "Eosinophilia"
+    ],
+    "answer": 0,
+    "explanation": "Defective NADPH oxidase prevents neutrophils from generating reactive oxygen species to kill ingested microbes.",
+    "generated": true
+  },
+  {
+    "id": 216,
+    "year": 1,
+    "chapter": 12,
+    "kind": "clinical",
+    "topic": "Ch 12 · Blood",
+    "question": "A patient taking low-dose aspirin bleeds longer than usual after dental extraction. Why?",
+    "options": [
+      "Aspirin irreversibly inhibits platelet cyclooxygenase",
+      "Aspirin destroys megakaryocytes",
+      "Aspirin blocks fibrinogen synthesis in the liver",
+      "Aspirin lyses red cells"
+    ],
+    "answer": 0,
+    "explanation": "Without cyclooxygenase, platelets cannot make thromboxane A2; as they lack a nucleus they cannot make new enzyme.",
+    "generated": true
+  },
+  {
+    "id": 217,
+    "year": 1,
+    "chapter": 13,
+    "kind": "clinical",
+    "topic": "Ch 13 · Hemopoiesis",
+    "question": "A patient with a severe bacterial infection has many band neutrophils in the blood. This 'left shift' means…",
+    "options": [
+      "The marrow is releasing immature neutrophils early",
+      "Neutrophils are being destroyed in the spleen",
+      "The patient has a parasitic infection",
+      "Lymphocyte production has stopped"
+    ],
+    "answer": 0,
+    "explanation": "During acute infection, marrow reserves of band forms are released, increasing immature neutrophils in the circulation.",
+    "generated": true
+  },
+  {
+    "id": 218,
+    "year": 1,
+    "chapter": 13,
+    "kind": "clinical",
+    "topic": "Ch 13 · Hemopoiesis",
+    "question": "A patient on dialysis for chronic kidney failure is anaemic. Which treatment replaces what the kidneys no longer make?",
+    "options": [
+      "Recombinant erythropoietin",
+      "Granulocyte colony-stimulating factor",
+      "Thrombopoietin",
+      "Vitamin C"
+    ],
+    "answer": 0,
+    "explanation": "Interstitial cells of the renal cortex produce erythropoietin; its loss reduces red cell production.",
+    "generated": true
+  },
+  {
+    "id": 219,
+    "year": 1,
+    "chapter": 13,
+    "kind": "clinical",
+    "topic": "Ch 13 · Hemopoiesis",
+    "question": "A child has fatigue, bruising and fevers. The marrow is packed with uniform immature lymphoid blasts and few normal precursors. The diagnosis is…",
+    "options": [
+      "Acute lymphoblastic leukaemia",
+      "Iron-deficiency anaemia",
+      "Infectious mononucleosis",
+      "Aplastic anaemia"
+    ],
+    "answer": 0,
+    "explanation": "Malignant blasts crowd out normal haemopoiesis, causing anaemia, infections and thrombocytopenic bleeding.",
+    "generated": true
+  },
+  {
+    "id": 220,
+    "year": 1,
+    "chapter": 13,
+    "kind": "clinical",
+    "topic": "Ch 13 · Hemopoiesis",
+    "question": "A patient has petechiae and nosebleeds. Platelet count is very low, but marrow megakaryocytes are plentiful. This suggests…",
+    "options": [
+      "Peripheral destruction of platelets",
+      "Failure of megakaryocyte production",
+      "Excess thrombopoietin",
+      "Iron deficiency"
+    ],
+    "answer": 0,
+    "explanation": "Normal or increased megakaryocytes with low platelets point to increased destruction, for example immune thrombocytopenia.",
+    "generated": true
+  },
+  {
+    "id": 221,
+    "year": 2,
+    "chapter": 14,
+    "kind": "clinical",
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "An HIV-positive patient develops Pneumocystis pneumonia. Which cell population has been depleted?",
+    "options": [
+      "CD4 helper T cells",
+      "CD8 cytotoxic T cells",
+      "B cells",
+      "Neutrophils"
+    ],
+    "answer": 0,
+    "explanation": "HIV infects and destroys CD4 helper T lymphocytes, crippling adaptive immunity.",
+    "generated": true
+  },
+  {
+    "id": 222,
+    "year": 2,
+    "chapter": 14,
+    "kind": "clinical",
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "A newborn has low blood calcium with seizures, recurrent viral and fungal infections, and no thymic shadow on X-ray. The developmental defect involves…",
+    "options": [
+      "The third and fourth pharyngeal pouches",
+      "The neural crest of the gut",
+      "The urogenital ridge",
+      "The first pharyngeal arch"
+    ],
+    "answer": 0,
+    "explanation": "DiGeorge syndrome: thymus and parathyroids fail to develop, causing T-cell deficiency and hypocalcaemia.",
+    "generated": true
+  },
+  {
+    "id": 223,
+    "year": 2,
+    "chapter": 14,
+    "kind": "clinical",
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "During breast cancer surgery, a blue dye is injected near the tumour and the first stained axillary node is removed. Why?",
+    "options": [
+      "It is the sentinel node, the first to receive lymph from the tumour",
+      "It contains most B cells",
+      "It produces the dye",
+      "It is the node with high endothelial venules"
+    ],
+    "answer": 0,
+    "explanation": "Lymph from the tumour drains first to the sentinel node; if it is free of cancer, wider node dissection can often be avoided.",
+    "generated": true
+  },
+  {
+    "id": 224,
+    "year": 2,
+    "chapter": 14,
+    "kind": "clinical",
+    "topic": "Ch 14 · The immune system & lymphoid organs",
+    "question": "After splenectomy following a car accident, a patient is vaccinated against encapsulated bacteria. Why are they at risk?",
+    "options": [
+      "The spleen filters blood and makes antibodies against blood-borne encapsulated bacteria",
+      "The spleen produces neutrophils",
+      "The spleen is the site of T-cell selection",
+      "The spleen produces complement"
+    ],
+    "answer": 0,
+    "explanation": "Splenic macrophages and marginal-zone B cells clear opsonised encapsulated bacteria such as pneumococcus from the blood.",
+    "generated": true
+  },
+  {
+    "id": 225,
+    "year": 2,
+    "chapter": 15,
+    "kind": "clinical",
+    "topic": "Ch 15 · Digestive tract",
+    "question": "A newborn fails to pass meconium and develops a distended abdomen. A rectal biopsy shows no ganglion cells in the submucosa. The diagnosis is…",
+    "options": [
+      "Hirschsprung disease",
+      "Celiac disease",
+      "Crohn disease",
+      "Pyloric stenosis"
+    ],
+    "answer": 0,
+    "explanation": "Absent enteric ganglia (failed neural crest migration) leave the distal colon unable to relax, causing functional obstruction.",
+    "generated": true
+  },
+  {
+    "id": 226,
+    "year": 2,
+    "chapter": 15,
+    "kind": "clinical",
+    "topic": "Ch 15 · Digestive tract",
+    "question": "A man with years of heartburn has a biopsy of the lower oesophagus showing columnar epithelium with goblet cells. This finding is…",
+    "options": [
+      "Barrett oesophagus (intestinal metaplasia)",
+      "Normal oesophageal mucosa",
+      "Squamous cell carcinoma",
+      "Achalasia"
+    ],
+    "answer": 0,
+    "explanation": "Chronic acid reflux replaces squamous epithelium with intestinal-type columnar epithelium, increasing adenocarcinoma risk.",
+    "generated": true
+  },
+  {
+    "id": 227,
+    "year": 2,
+    "chapter": 15,
+    "kind": "clinical",
+    "topic": "Ch 15 · Digestive tract",
+    "question": "A woman with autoimmune gastritis develops a megaloblastic anaemia and numb feet. Which cell type has been destroyed?",
+    "options": [
+      "Parietal cells",
+      "Chief cells",
+      "Surface mucous cells",
+      "G cells"
+    ],
+    "answer": 0,
+    "explanation": "Parietal cells secrete intrinsic factor; without it vitamin B12 is not absorbed in the ileum (pernicious anaemia).",
+    "generated": true
+  },
+  {
+    "id": 228,
+    "year": 2,
+    "chapter": 15,
+    "kind": "clinical",
+    "topic": "Ch 15 · Digestive tract",
+    "question": "A young woman with diarrhoea and weight loss has small-intestinal biopsies showing flattened villi and many intraepithelial lymphocytes. Symptoms resolve on a gluten-free diet. The diagnosis is…",
+    "options": [
+      "Celiac disease",
+      "Ulcerative colitis",
+      "Lactose intolerance",
+      "Whipple disease"
+    ],
+    "answer": 0,
+    "explanation": "Gluten-sensitive enteropathy causes villous atrophy and crypt hyperplasia, reducing absorption.",
+    "generated": true
+  },
+  {
+    "id": 229,
+    "year": 2,
+    "chapter": 15,
+    "kind": "clinical",
+    "topic": "Ch 15 · Digestive tract",
+    "question": "A patient has flushing, diarrhoea and wheezing; a liver scan shows metastases from a small ileal tumour. The tumour arises from…",
+    "options": [
+      "Enteroendocrine cells (carcinoid tumour)",
+      "Paneth cells",
+      "Goblet cells",
+      "Smooth muscle cells"
+    ],
+    "answer": 0,
+    "explanation": "Carcinoid tumours secrete serotonin; symptoms appear when liver metastases release it directly into the systemic circulation.",
+    "generated": true
+  },
+  {
+    "id": 230,
+    "year": 2,
+    "chapter": 16,
+    "kind": "clinical",
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "After a heavy alcohol binge a man has severe upper abdominal pain radiating to the back and very high serum lipase. The pathology is…",
+    "options": [
+      "Autodigestion of the pancreas by activated enzymes",
+      "Destruction of beta cells",
+      "Bile duct carcinoma",
+      "Salivary gland inflammation"
+    ],
+    "answer": 0,
+    "explanation": "Acute pancreatitis: proenzymes are activated inside the gland, digesting pancreatic and surrounding fat tissue.",
+    "generated": true
+  },
+  {
+    "id": 231,
+    "year": 2,
+    "chapter": 16,
+    "kind": "clinical",
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "A liver biopsy from a long-term heavy drinker shows bands of collagen surrounding regenerating nodules of hepatocytes. Which cell produced the collagen?",
+    "options": [
+      "Hepatic stellate (Ito) cells",
+      "Kupffer cells",
+      "Cholangiocytes",
+      "Sinusoidal endothelial cells"
+    ],
+    "answer": 0,
+    "explanation": "Activated stellate cells in the space of Disse become myofibroblast-like and lay down collagen in cirrhosis.",
+    "generated": true
+  },
+  {
+    "id": 232,
+    "year": 2,
+    "chapter": 16,
+    "kind": "clinical",
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "A newborn develops yellow skin on day 3; the bilirubin is mainly unconjugated. The cause is immaturity of…",
+    "options": [
+      "Glucuronosyl transferase in hepatocyte smooth ER",
+      "Kupffer cell phagocytosis",
+      "Gallbladder concentration",
+      "Pancreatic secretion"
+    ],
+    "answer": 0,
+    "explanation": "Neonatal hepatocytes have low conjugating enzyme activity, so unconjugated bilirubin accumulates (physiological jaundice).",
+    "generated": true
+  },
+  {
+    "id": 233,
+    "year": 2,
+    "chapter": 16,
+    "kind": "clinical",
+    "topic": "Ch 16 · Organs associated with the digestive tract",
+    "question": "An elderly man develops painless jaundice and weight loss; imaging shows a mass in the head of the pancreas. The tumour most likely arises from…",
+    "options": [
+      "Pancreatic duct cells",
+      "Islet beta cells",
+      "Acinar zymogen granules",
+      "Kupffer cells"
+    ],
+    "answer": 0,
+    "explanation": "Most pancreatic cancers are ductal adenocarcinomas; in the head they compress the common bile duct.",
+    "generated": true
+  },
+  {
+    "id": 234,
+    "year": 2,
+    "chapter": 17,
+    "kind": "clinical",
+    "topic": "Ch 17 · The respiratory system",
+    "question": "A 9-year-old has episodes of wheezing triggered by exercise and pollen. During attacks the airways narrow because of…",
+    "options": [
+      "Constriction of bronchiolar smooth muscle, mucus and inflammation",
+      "Destruction of alveolar walls",
+      "Loss of surfactant",
+      "Collapse of tracheal cartilage"
+    ],
+    "answer": 0,
+    "explanation": "Asthma is chronic airway inflammation with hyper-reactive smooth muscle, mucus plugs and oedema.",
+    "generated": true
+  },
+  {
+    "id": 235,
+    "year": 2,
+    "chapter": 17,
+    "kind": "clinical",
+    "topic": "Ch 17 · The respiratory system",
+    "question": "A baby born at 28 weeks becomes breathless soon after birth; the lungs show collapsed alveoli and hyaline membranes. The main deficiency is…",
+    "options": [
+      "Surfactant from type II pneumocytes",
+      "Type I pneumocytes",
+      "Alveolar macrophages",
+      "Club cells"
+    ],
+    "answer": 0,
+    "explanation": "Infant respiratory distress syndrome results from immature type II cells producing too little surfactant.",
+    "generated": true
+  },
+  {
+    "id": 236,
+    "year": 2,
+    "chapter": 17,
+    "kind": "clinical",
+    "topic": "Ch 17 · The respiratory system",
+    "question": "A 65-year-old smoker has a barrel chest and breathlessness; the lungs show greatly enlarged air spaces with destroyed alveolar walls. The disease is…",
+    "options": [
+      "Emphysema",
+      "Asthma",
+      "Pneumonia",
+      "Pulmonary oedema"
+    ],
+    "answer": 0,
+    "explanation": "Emphysema: protease-mediated destruction of alveolar walls reduces gas-exchange surface and elastic recoil.",
+    "generated": true
+  },
+  {
+    "id": 237,
+    "year": 2,
+    "chapter": 17,
+    "kind": "clinical",
+    "topic": "Ch 17 · The respiratory system",
+    "question": "A patient with congestive heart failure has sputum containing macrophages packed with brown pigment that stains blue with Prussian blue. These cells contain…",
+    "options": [
+      "Haemosiderin from phagocytosed red cells",
+      "Melanin",
+      "Carbon particles only",
+      "Lipofuscin"
+    ],
+    "answer": 0,
+    "explanation": "Leaking red cells in congested lungs are phagocytosed by alveolar macrophages ('heart failure cells').",
+    "generated": true
+  },
+  {
+    "id": 238,
+    "year": 2,
+    "chapter": 18,
+    "kind": "clinical",
+    "topic": "Ch 18 · Skin",
+    "question": "A 70-year-old farmer has a pearly nodule with rolled edges on his nose that has slowly enlarged. It is most likely…",
+    "options": [
+      "Basal cell carcinoma",
+      "Melanoma",
+      "Psoriasis",
+      "Merkel cell carcinoma"
+    ],
+    "answer": 0,
+    "explanation": "Basal cell carcinoma arises from basal keratinocytes in sun-exposed skin; it is locally invasive but rarely metastasises.",
+    "generated": true
+  },
+  {
+    "id": 239,
+    "year": 2,
+    "chapter": 18,
+    "kind": "clinical",
+    "topic": "Ch 18 · Skin",
+    "question": "A patient has thick, silvery-scaled plaques on elbows and knees. Histology shows a thickened epidermis with nuclei retained in the stratum corneum. The cause is…",
+    "options": [
+      "Accelerated keratinocyte proliferation and turnover",
+      "Absent melanocytes",
+      "Antibodies against hemidesmosomes",
+      "Loss of sweat glands"
+    ],
+    "answer": 0,
+    "explanation": "Psoriasis: keratinocytes move from basal layer to surface in days instead of weeks, giving parakeratosis and plaques.",
+    "generated": true
+  },
+  {
+    "id": 240,
+    "year": 2,
+    "chapter": 18,
+    "kind": "clinical",
+    "topic": "Ch 18 · Skin",
+    "question": "An elderly patient develops tense blisters on the trunk; biopsy shows separation of the entire epidermis from the dermis. The autoantibodies target…",
+    "options": [
+      "Hemidesmosomes at the dermal-epidermal junction",
+      "Desmosomes between keratinocytes",
+      "Melanin",
+      "Keratohyalin granules"
+    ],
+    "answer": 0,
+    "explanation": "Bullous pemphigoid causes subepidermal blisters, which are tense because the whole epidermis forms the roof.",
+    "generated": true
+  },
+  {
+    "id": 241,
+    "year": 2,
+    "chapter": 18,
+    "kind": "clinical",
+    "topic": "Ch 18 · Skin",
+    "question": "A child with recurrent chest infections has a sweat chloride test that is markedly raised. The defective protein in the sweat ducts is…",
+    "options": [
+      "CFTR chloride channel",
+      "Tyrosinase",
+      "Filaggrin",
+      "Keratin 14"
+    ],
+    "answer": 0,
+    "explanation": "In cystic fibrosis, sweat duct cells cannot reabsorb chloride and sodium, so sweat is very salty.",
+    "generated": true
+  },
+  {
+    "id": 242,
+    "year": 2,
+    "chapter": 19,
+    "kind": "clinical",
+    "topic": "Ch 19 · The urinary system",
+    "question": "A child develops dark urine, puffy eyes and high blood pressure two weeks after a sore throat. The kidney damage is caused by…",
+    "options": [
+      "Immune complexes deposited in glomeruli",
+      "Bacteria invading the tubules",
+      "Kidney stones",
+      "Cysts replacing the cortex"
+    ],
+    "answer": 0,
+    "explanation": "Post-streptococcal glomerulonephritis: immune complexes trigger glomerular inflammation, haematuria and hypertension.",
+    "generated": true
+  },
+  {
+    "id": 243,
+    "year": 2,
+    "chapter": 19,
+    "kind": "clinical",
+    "topic": "Ch 19 · The urinary system",
+    "question": "A man with 20 years of poorly controlled diabetes has increasing albuminuria. Glomeruli show thickened basement membranes and nodular mesangial expansion. This is…",
+    "options": [
+      "Diabetic glomerulosclerosis",
+      "Acute pyelonephritis",
+      "Polycystic kidney disease",
+      "Renal cell carcinoma"
+    ],
+    "answer": 0,
+    "explanation": "Diabetic nephropathy damages the filtration barrier, letting albumin leak and gradually scarring glomeruli.",
+    "generated": true
+  },
+  {
+    "id": 244,
+    "year": 2,
+    "chapter": 19,
+    "kind": "clinical",
+    "topic": "Ch 19 · The urinary system",
+    "question": "A 40-year-old has hypertension, flank masses and a father who needed dialysis. Ultrasound shows both kidneys enlarged and full of cysts. The diagnosis is…",
+    "options": [
+      "Autosomal dominant polycystic kidney disease",
+      "Glomerulonephritis",
+      "Kidney stones",
+      "Wilms tumour"
+    ],
+    "answer": 0,
+    "explanation": "Inherited polycystic kidney disease replaces normal parenchyma with expanding cysts, leading to renal failure.",
+    "generated": true
+  },
+  {
+    "id": 245,
+    "year": 2,
+    "chapter": 19,
+    "kind": "clinical",
+    "topic": "Ch 19 · The urinary system",
+    "question": "A young woman has burning urination and frequency. Why are such infections more common in women?",
+    "options": [
+      "The female urethra is much shorter",
+      "Women lack urothelium",
+      "Women have more glomeruli",
+      "The female bladder has no umbrella cells"
+    ],
+    "answer": 0,
+    "explanation": "A short urethra close to the perineum makes it easy for bacteria to ascend into the bladder (cystitis).",
+    "generated": true
+  },
+  {
+    "id": 246,
+    "year": 2,
+    "chapter": 20,
+    "kind": "clinical",
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "A 45-year-old notices his hands and feet growing and his jaw protruding; he also has headaches and loss of peripheral vision. The cause is most likely…",
+    "options": [
+      "A growth-hormone-secreting pituitary adenoma",
+      "An adrenal cortical tumour",
+      "Hypothyroidism",
+      "A pinealoma"
+    ],
+    "answer": 0,
+    "explanation": "Excess GH after growth plates close causes acromegaly; a large adenoma presses on the optic chiasm causing bitemporal field loss.",
+    "generated": true
+  },
+  {
+    "id": 247,
+    "year": 2,
+    "chapter": 20,
+    "kind": "clinical",
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "A woman has fatigue, low blood pressure, salt craving and darkening of the skin. Which structure is destroyed?",
+    "options": [
+      "The adrenal cortex",
+      "The adrenal medulla",
+      "The posterior pituitary",
+      "The parathyroid glands"
+    ],
+    "answer": 0,
+    "explanation": "Addison disease: autoimmune destruction of the cortex removes cortisol and aldosterone; high ACTH darkens the skin.",
+    "generated": true
+  },
+  {
+    "id": 248,
+    "year": 2,
+    "chapter": 20,
+    "kind": "clinical",
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "A patient has episodes of pounding headache, sweating, palpitations and very high blood pressure. A tumour is found in the adrenal medulla. It consists of…",
+    "options": [
+      "Chromaffin cells secreting catecholamines",
+      "Zona glomerulosa cells secreting aldosterone",
+      "Islet cells secreting insulin",
+      "C cells secreting calcitonin"
+    ],
+    "answer": 0,
+    "explanation": "Pheochromocytoma: a tumour of chromaffin cells releasing adrenaline and noradrenaline in bursts.",
+    "generated": true
+  },
+  {
+    "id": 249,
+    "year": 2,
+    "chapter": 20,
+    "kind": "clinical",
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "A young woman has weight loss, tremor, heat intolerance and bulging eyes. Antibodies stimulate a receptor on thyroid follicular cells. The disease is…",
+    "options": [
+      "Graves disease",
+      "Hashimoto thyroiditis",
+      "Iodine-deficiency goitre",
+      "Medullary thyroid carcinoma"
+    ],
+    "answer": 0,
+    "explanation": "In Graves disease TSH-receptor-stimulating antibodies cause hyperthyroidism and ophthalmopathy.",
+    "generated": true
+  },
+  {
+    "id": 250,
+    "year": 2,
+    "chapter": 20,
+    "kind": "clinical",
+    "topic": "Ch 20 · Endocrine glands",
+    "question": "After thyroid surgery a patient develops tingling around the mouth and muscle spasms. Which glands were damaged?",
+    "options": [
+      "Parathyroid glands",
+      "Adrenal glands",
+      "Pituitary",
+      "Thymus"
+    ],
+    "answer": 0,
+    "explanation": "Loss of parathyroid hormone lowers blood calcium, causing neuromuscular irritability (tetany).",
+    "generated": true
+  },
+  {
+    "id": 251,
+    "year": 2,
+    "chapter": 21,
+    "kind": "clinical",
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "A 25-year-old man notices a painless, firm swelling of one testis. The most likely cell of origin of a testicular tumour at this age is…",
+    "options": [
+      "A germ cell",
+      "A Sertoli cell",
+      "A Leydig cell",
+      "A smooth muscle cell"
+    ],
+    "answer": 0,
+    "explanation": "About 95% of testicular cancers are germ cell tumours (seminomas and non-seminomas), most common in young men.",
+    "generated": true
+  },
+  {
+    "id": 252,
+    "year": 2,
+    "chapter": 21,
+    "kind": "clinical",
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "A 70-year-old man has difficulty starting urination and a weak stream. Digital examination reveals a smooth, enlarged prostate. The usual cause is…",
+    "options": [
+      "Nodular hyperplasia of the transition (periurethral) zone",
+      "Carcinoma of the peripheral zone",
+      "Seminal vesicle inflammation",
+      "Testicular atrophy"
+    ],
+    "answer": 0,
+    "explanation": "Benign prostatic hyperplasia enlarges the zone around the urethra and obstructs urine flow.",
+    "generated": true
+  },
+  {
+    "id": 253,
+    "year": 2,
+    "chapter": 21,
+    "kind": "clinical",
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "A man asks about permanent contraception. A vasectomy is performed by cutting the…",
+    "options": [
+      "Ductus (vas) deferens in the spermatic cord",
+      "Epididymis inside the testis",
+      "Seminiferous tubules",
+      "Prostatic urethra"
+    ],
+    "answer": 0,
+    "explanation": "The vas deferens is easily reached in the spermatic cord; sperm production continues but sperm cannot reach the ejaculate.",
+    "generated": true
+  },
+  {
+    "id": 254,
+    "year": 2,
+    "chapter": 21,
+    "kind": "clinical",
+    "topic": "Ch 21 · The male reproductive system",
+    "question": "An adult man develops painful testicular swelling a week after parotid gland swelling. Which infection is likely and what is the risk?",
+    "options": [
+      "Mumps orchitis, which can reduce fertility",
+      "Gonorrhoea causing prostatic cancer",
+      "Herpes causing hydrocele",
+      "Tuberculosis causing testicular torsion"
+    ],
+    "answer": 0,
+    "explanation": "Mumps virus can cause orchitis in post-pubertal males, damaging seminiferous tubules.",
+    "generated": true
+  },
+  {
+    "id": 255,
+    "year": 2,
+    "chapter": 22,
+    "kind": "clinical",
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "A 26-year-old has irregular periods, acne and excess hair. Ultrasound shows enlarged ovaries with many small peripheral cysts. The diagnosis is…",
+    "options": [
+      "Polycystic ovary syndrome",
+      "Endometriosis",
+      "Ovarian carcinoma",
+      "Ectopic pregnancy"
+    ],
+    "answer": 0,
+    "explanation": "PCOS combines arrested follicles (cysts), excess androgens and anovulation, and is associated with insulin resistance.",
+    "generated": true
+  },
+  {
+    "id": 256,
+    "year": 2,
+    "chapter": 22,
+    "kind": "clinical",
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "A woman with a history of pelvic infection has sudden severe abdominal pain and bleeding at 7 weeks of pregnancy. The embryo has most likely implanted in…",
+    "options": [
+      "The uterine tube",
+      "The fundus of the uterus",
+      "The cervix only",
+      "The ovary's corpus luteum"
+    ],
+    "answer": 0,
+    "explanation": "Tubal scarring from salpingitis predisposes to ectopic implantation in the tube, which may rupture.",
+    "generated": true
+  },
+  {
+    "id": 257,
+    "year": 2,
+    "chapter": 22,
+    "kind": "clinical",
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "A woman has painful periods and infertility; laparoscopy shows dark brown nodules on the ovaries and peritoneum containing endometrial glands and stroma. The condition is…",
+    "options": [
+      "Endometriosis",
+      "Adenomyosis",
+      "Leiomyoma",
+      "Cervical ectropion"
+    ],
+    "answer": 0,
+    "explanation": "Endometrial tissue outside the uterus responds to hormones and bleeds, causing pain, scarring and infertility.",
+    "generated": true
+  },
+  {
+    "id": 258,
+    "year": 2,
+    "chapter": 22,
+    "kind": "clinical",
+    "topic": "Ch 22 · The female reproductive system",
+    "question": "A routine cervical smear shows dysplastic cells and high-risk HPV. Where in the cervix do such lesions usually begin?",
+    "options": [
+      "The transformation zone where columnar meets squamous epithelium",
+      "The fundus",
+      "The body of the uterus",
+      "The vaginal fornix only"
+    ],
+    "answer": 0,
+    "explanation": "Metaplastic cells in the transformation zone are most susceptible to HPV-driven dysplasia.",
+    "generated": true
+  },
+  {
+    "id": 259,
+    "year": 2,
+    "chapter": 23,
+    "kind": "clinical",
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "A 60-year-old has gradually narrowing peripheral vision and raised intraocular pressure; the optic disc is cupped. The underlying problem is…",
+    "options": [
+      "Impaired drainage of aqueous humour",
+      "Clouding of the lens",
+      "Detachment of the retina",
+      "Inflammation of the conjunctiva"
+    ],
+    "answer": 0,
+    "explanation": "Glaucoma: blocked outflow through the trabecular meshwork raises pressure and damages the optic nerve.",
+    "generated": true
+  },
+  {
+    "id": 260,
+    "year": 2,
+    "chapter": 23,
+    "kind": "clinical",
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "An elderly patient's vision has become blurred and glare is troublesome; the red reflex is dull. Surgery replaces the lens. The diagnosis was…",
+    "options": [
+      "Cataract",
+      "Glaucoma",
+      "Macular degeneration",
+      "Presbyopia"
+    ],
+    "answer": 0,
+    "explanation": "Cataract is opacity of the lens caused by aggregation of denatured crystallin proteins.",
+    "generated": true
+  },
+  {
+    "id": 261,
+    "year": 2,
+    "chapter": 23,
+    "kind": "clinical",
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "A short-sighted man sees flashes, floaters and then a curtain over part of his vision. The neural retina has separated from…",
+    "options": [
+      "The retinal pigment epithelium",
+      "The choroid",
+      "The sclera",
+      "The vitreous only"
+    ],
+    "answer": 0,
+    "explanation": "The neural retina and pigment epithelium develop from the two layers of the optic cup and are only loosely attached.",
+    "generated": true
+  },
+  {
+    "id": 262,
+    "year": 2,
+    "chapter": 23,
+    "kind": "clinical",
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "A 3-year-old with a cold develops ear pain, fever and a bulging red eardrum. The infection reached the middle ear through…",
+    "options": [
+      "The auditory (Eustachian) tube",
+      "The external auditory canal",
+      "The cochlear duct",
+      "The endolymphatic sac"
+    ],
+    "answer": 0,
+    "explanation": "Otitis media usually follows upper respiratory infection spreading along the short, horizontal auditory tube of children.",
+    "generated": true
+  },
+  {
+    "id": 263,
+    "year": 2,
+    "chapter": 23,
+    "kind": "clinical",
+    "topic": "Ch 23 · The eye & ear: special sense organs",
+    "question": "A man has brief spinning vertigo whenever he rolls over in bed. The most likely cause is…",
+    "options": [
+      "Displaced otoconia moving in a semicircular canal",
+      "Damage to cochlear hair cells",
+      "Middle ear fluid",
+      "Optic nerve inflammation"
+    ],
+    "answer": 0,
+    "explanation": "Benign paroxysmal positional vertigo: otoconia from the utricle enter a semicircular canal and stimulate the crista with head movement.",
+    "generated": true
+  }
+]

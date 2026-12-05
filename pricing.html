@@ -1,164 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- meta tags -->
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Tamuna Javakhadze">
-    <meta name="description" content="student accomodation for international students">
-    <meta name="keywords" content="international student accomodation georgia dormitory dorm tbilisi campus">
-    
-    <!-- for facebook -->
-    <meta property="og:url" content="https://tamo23tamuna.github.io/final-project/">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="UniStay Georgia">
-    <meta property="og:description" content="Student accomodation in Tbilisi for international students">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1576495199011-eb94736d05d6?q=80&w=1472&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
-    
-    <title>HistoScope</title>
-    <link rel="icon" href="images/website-logo.png" type="image/png">
-    <link rel="stylesheet" href="./styles/style.css">
-    <link rel="stylesheet" href="./styles/fonts.css">
-    <link rel="stylesheet" href="./styles/reset.css">
-    <link rel="stylesheet" href="./styles/responsive.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing | HistoScope</title>
+  <meta name="description" content="Compare HistoScope plans: Free, Basic and Premium histology learning, billed monthly or yearly.">
+  <meta name="author" content="Tamuna Javakhadze">
+  <meta name="theme-color" content="#6200ff">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HistoScope">
+  <meta property="og:title" content="Pricing | HistoScope">
+  <meta property="og:description" content="Compare HistoScope plans: Free, Basic and Premium histology learning, billed monthly or yearly.">
+  <meta property="og:url" content="https://tamuna-javakhadze.github.io/final-project-3/pricing.html">
+  <meta property="og:image" content="https://tamuna-javakhadze.github.io/final-project-3/images/hero-slider/1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles/main.css">
+  <script>
+    // Apply the saved (or system) theme before the page paints.
+    document.documentElement.dataset.theme = localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pricing.js"></script>
 </head>
 <body>
-    <header class="header" id="header">
-        <div class="width header-wraper" id="header-wraper">
-            <a href="index.html">
-                <img src="images/Logo.png" class="logo-img" alt="logo-img">
-            </a>
-            <nav class="navigation">
-                <ul class="nav-ul" id="nav-ul">
-                    <li><a class="nav-li line-li" href ="index.html">Home</a></li>
-                    <li><a class="nav-li line-li" href ="lab.html">Lab</a></li>
-                    <li><a class="nav-li line-li" href ="pricing.html">Pricing</a></li>
-                    <li><a class="nav-li log-in" href ="login.html">Log In</a></li>
-                    <li><a class="nav-li register" href ="register.html">Register</a></li>
-                </ul>
-            </nav>
-            <div id="burger" class="burger">
-                <div class="line line1"></div>
-                <div class="line line2"></div>
-                <div class="line line3"></div>
-            </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="HistoScope home">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/><path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/></g><circle cx="31" cy="29" r="9" fill="currentColor"/><circle cx="31" cy="29" r="3.5" class="logo__nucleus"/></svg><span class="logo__word">Histo<b>Scope</b></span>
+      </a>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="chapters.html">Chapters</a></li>
+          <li><a class="nav__link" href="lab.html">Slide Lab</a></li>
+          <li><a class="nav__link" href="quiz.html">Quiz</a></li>
+          <li><a class="nav__link" href="stains.html">Stains</a></li>
+          <li><a class="nav__link" href="pricing.html">Pricing</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a class="btn btn--outline" href="login.html">Log in</a>
+          <a class="btn btn--primary" href="register.html">Register</a>
         </div>
-    </header>
+      </nav>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch light/dark theme">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+      </button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-    <main>
+  <main id="main">
+    <section class="page-head">
+      <div class="container center">
+        <span class="eyebrow">Pricing</span>
+        <h1>Simple plans for <span>every student</span></h1>
+        <p class="lead">Start free and upgrade when your exams get closer. Switch or cancel any time.</p>
+      </div>
+    </section>
+    <section class="container center" style="padding-bottom:5rem">
+      <div class="billing-toggle" role="group" aria-label="Billing period">
+        <button type="button" data-billing="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" data-billing="yearly" aria-pressed="false">Yearly <span class="save">−17%</span></button>
+      </div>
+      <div class="plans">
+          <article class="plan reveal">
+            
+            <h2>Free</h2>
+            <p class="plan__desc">Get to know the basics.</p>
+            <p class="plan__price"><strong>$<span data-monthly="0" data-yearly="0">0</span></strong><span>/ month</span></p>
+            <p class="plan__note" data-note-monthly="Forever free" data-note-yearly="Forever free">Forever free</p>
+            <ul>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>All histology articles</span></li>
+              <li class="no"><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Video tutorials</span><span class=visually-hidden> (not included)</span></li>
+              <li class="no"><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Beginner to advanced quizzes</span><span class=visually-hidden> (not included)</span></li>
+              <li class="no"><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Exam preparation quizzes</span><span class=visually-hidden> (not included)</span></li>
+              <li class="no"><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Ask our histology experts</span><span class=visually-hidden> (not included)</span></li>
+            </ul>
+            <a href="register.html?plan=free" class="btn btn--outline btn--block">Start for free</a>
+          </article>
+          <article class="plan reveal">
+            
+            <h2>Basic</h2>
+            <p class="plan__desc">For steady, week-by-week study.</p>
+            <p class="plan__price"><strong>$<span data-monthly="10.50" data-yearly="8.75">10.50</span></strong><span>/ month</span></p>
+            <p class="plan__note" data-note-monthly="Billed monthly, cancel anytime" data-note-yearly="$105 billed yearly: 2 months free">Billed monthly, cancel anytime</p>
+            <ul>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>All histology articles</span></li>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>Video tutorials</span></li>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>Beginner to advanced quizzes</span></li>
+              <li class="no"><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Exam preparation quizzes</span><span class=visually-hidden> (not included)</span></li>
+              <li class="no"><i class="fa-solid fa-xmark" aria-hidden="true"></i><span>Ask our histology experts</span><span class=visually-hidden> (not included)</span></li>
+            </ul>
+            <a href="register.html?plan=basic" class="btn btn--outline btn--block">Choose Basic</a>
+          </article>
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Most popular</span>
+            <h2>Premium</h2>
+            <p class="plan__desc">Everything you need to ace the exam.</p>
+            <p class="plan__price"><strong>$<span data-monthly="15.50" data-yearly="12.92">15.50</span></strong><span>/ month</span></p>
+            <p class="plan__note" data-note-monthly="Billed monthly, cancel anytime" data-note-yearly="$155 billed yearly: 2 months free">Billed monthly, cancel anytime</p>
+            <ul>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>All histology articles</span></li>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>Video tutorials</span></li>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>Beginner to advanced quizzes</span></li>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>Exam preparation quizzes</span></li>
+              <li class="yes"><i class="fa-solid fa-check" aria-hidden="true"></i><span>Ask our histology experts</span></li>
+            </ul>
+            <a href="register.html?plan=premium" class="btn btn--primary btn--block">Choose Premium</a>
+          </article>
+      </div>
+      <div class="trust">
+        <span><i class="fa-solid fa-rotate-left" aria-hidden="true"></i>Cancel anytime</span>
+        <span><i class="fa-solid fa-credit-card" aria-hidden="true"></i>No card needed for Free</span>
+        <span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Built for medical &amp; biomedical students</span>
+      </div>
+    </section>
+  </main>
 
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="logo logo--footer" aria-label="HistoScope home"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M24 28L10 18M24 28L8 32M26 22L20 8M30 34L18 50M36 30l10-14M38 34l20 14"/><path d="M14 22l-6-2M48 22l6-6M50 42l2 8"/></g><circle cx="31" cy="29" r="9" fill="currentColor"/><circle cx="31" cy="29" r="3.5" class="logo__nucleus"/></svg><span class="logo__word">Histo<b>Scope</b></span></a>
+          <p>Learn microscopic anatomy with real slides, clear explanations and quick quizzes.</p>
+        </div>
         <div>
-            <i class="fa-solid fa-circle-up scroll-up" id="scroll-up-button"></i>
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="chapters.html">Chapters &amp; clinical notes</a></li>
+            <li><a href="lab.html">Slide Lab</a></li>
+            <li><a href="quiz.html">Quizzes</a></li>
+            <li><a href="stains.html">Staining methods</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+          </ul>
         </div>
-        
-        <section class="pricing-section">
-            <div class="width">
-                <h1 class="purple-title center pricing-title">Over 100,000 students have aced histology with Kenhub Premium. Now it's your turn.</h1>
-                <div class="pricing-wraper">
-                    <div class="pricing-roof">
-                        <p class="pricing-roof-text center">Pick a plan</p>
-                    </div>
-                    <div class="pricing">
-                        <div class="pricing-plan">
-                            <h2 class="plan-title">Free plan</h2>
-                            <div class="pricing-box"><p>Forever free</p></div>
-                            <ul>
-                                <li class="pricing-li yes">Histological articles</li>
-                                <li class="pricing-li no">video tutorials</li>
-                                <li class="pricing-li no">Beginner to advanced level quizes</li>
-                                <li class="pricing-li no">Exam preparation quizzes</li>
-                                <li class="pricing-li no">Access to our Histology geeks</li>
-                            </ul>
-                            <a href="register.html"><div class="button">Free account</div></a>
-                        </div>
-    
-                        <div class="pricing-plan">
-                            <h2 class="plan-title">Basic</h2>
-                            <div class="pricing-box"><p>$10.50 per month</p></div>
-                            <ul>
-                                <li class="pricing-li yes">Histological articles</li>
-                                <li class="pricing-li yes">video tutorials</li>
-                                <li class="pricing-li yes">Beginner to advanced level quizes</li>
-                                <li class="pricing-li no">Exam preparation quizzes</li>
-                                <li class="pricing-li no">Access to our Histology geeks</li>
-                            </ul>
-                            <a href="register.html"><div class="button">Choose a plan</div></a>
-                        </div>
-    
-                        <div class="pricing-plan">
-                            <h2 class="plan-title">Premium</h2>
-                            <div class="pricing-box"><p>$15.50 per month</p></div>
-                            <ul>
-                                <li class="pricing-li yes">Histological articles</li>
-                                <li class="pricing-li yes">video tutorials</li>
-                                <li class="pricing-li yes">Beginner to advanced level quizes</li>
-                                <li class="pricing-li yes">Exam preparation quizzes</li>
-                                <li class="pricing-li yes">Access to our Histology geeks</li>
-                            </ul>
-                            <a href="register.html"><div class="button">Choose a plan</div></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="width">
-            <div class="footer-wraper">
-                <div class="HistoScope-footer">
-                    <h2 class="footer-title">HistoScope</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">For medical students</a></li>
-                        <li><a href="">For Clinicians</a></li>
-                        <li><a href="">For institutions</a></li>
-                        <li><a href="">Pricing</a></li>
-                    </ul>
-                </div>
-                <div class="company-footer">
-                    <h2 class="footer-title">Company</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">About us</a></li>
-                        <li><a href="">Careers</a></li>
-                        <li><a href="">Blog</a></li>
-                        <li><a href="">Press</a></li>
-                    </ul>
-                </div>
-                <div class="language-footer">
-                    <h2 class="footer-title">HistoScope in</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">Georgian</a></li>
-                        <li><a href="">German</a></li>
-                        <li><a href="">French</a></li>
-                        <li><a href="">Spanish</a></li>
-                    </ul>
-                </div>
-                <div class="support-footer">
-                    <h2 class="footer-title">Support</h2>
-                    <ul class="footer-ul">
-                        <li><a href="">Latest on COVID-19</a></li>
-                        <li><a href="">Help center</a></li>
-                        <li><a href="">Contact us</a></li>
-                        <li><a href="">FAQ</a></li>
-                    </ul>
-                </div>
-            </div>
-            <hr>
-            <div class="footer-media">
-                <i class="fa-brands fa-youtube"></i>
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-instagram"></i>
-                <i class="fa-brands fa-pinterest"></i>
-                <i class="fa-brands fa-x-twitter"></i>
-                <i class="fa-brands fa-tiktok"></i>
-            </div>
-            <div class="copyright">
-                <p>Copyright © 2024 HistoScope. All rights reserved.</p>
-            </div>
+        <div>
+          <h2>HistoScope</h2>
+          <ul>
+            <li><a href="index.html#team">Our experts</a></li>
+            <li><a href="index.html#stories">Student stories</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
         </div>
-    </footer>
-    <script type="module" src="js/all.js"></script>
+        <div>
+          <h2>Account</h2>
+          <ul>
+            <li><a href="login.html">Log in</a></li>
+            <li><a href="register.html">Create an account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2024</span> HistoScope · A student project by Tamuna Javakhadze. Team, quotes and prices are demo content; no payments are taken.</p>
+        <p><a href="https://github.com/tamuna-javakhadze/HistoscopeClaude">Source on GitHub</a></p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
