@@ -2,6 +2,8 @@
 
 **Learn histology the visual way.** HistoScope is a website for students learning microscopic anatomy. It has a searchable library of real histology slides, an image-based "name that tissue" quiz, pricing plans, and real user accounts stored in a SQL database (SQLite). Content covers **first- and second-year histology**: 23 chapters of study notes with clinical correlations, 70 documented slides, 20 staining methods, and 263 quiz questions (170 theory + 93 clinical cases).
 
+**🌐 Live site: [histoscope-8o9k.onrender.com](https://histoscope-8o9k.onrender.com/)** (hosted on Render's free plan: the first visit after a quiet spell can take up to a minute to wake the server, and accounts are reset when it restarts).
+
 > Student project by **Tamuna Javakhadze**. The team members, testimonials and prices are demo content.
 
 ## ✨ Features
